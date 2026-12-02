@@ -648,6 +648,7 @@ def layout(site, title, desc, body_html, canonical_path="/", ld_json=None, body_
   <meta property="og:url" content="{esc(canonical)}" />
   <link rel="icon" type="image/png" href="/assets/favicon.png" />
   <meta name="google-site-verification" content="Jf1EddXbU1SasXWr0PgY8LExEmYtsbLtgVSDlVWWygU" />
+  <meta name="naver-site-verification" content="4fcf6f795740ea2092593ca2f04450d89972ae7c" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <style>{CSS}</style>
   {ld_tag}
