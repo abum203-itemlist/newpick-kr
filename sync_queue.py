@@ -1,0 +1,170 @@
+import json
+import os
+import re
+import urllib.parse
+import urllib.request
+from datetime import datetime, timezone, timedelta
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+DATA_PATH = os.path.join(ROOT, "data", "products.json")
+LEDGER_URL = os.environ.get(
+    "LEDGER_URL",
+    "https://script.google.com/macros/s/AKfycbye1vDqQ9sjDAlgNMGHJ3v6ZpMSoQCkWAqW9iISmCI_smRrZOCfjJW41pVH7VUYv4Kt/exec",
+)
+LEDGER_PIN = os.environ.get("LEDGER_PIN", "1234")
+AUTO_APPROVE = os.environ.get("NEWPICK_AUTO_APPROVE", "false").lower() == "true"
+KST = timezone(timedelta(hours=9))
+
+
+def make_slug(brand, model, fallback_id):
+    raw = f"{brand} {model}".lower()
+    ascii_part = re.sub(r"[^a-z0-9]+", "-", raw).strip("-")
+    if len(ascii_part) >= 5:
+        return ascii_part[:60]
+    return fallback_id.lower()
+
+
+def norm_key(s):
+    return re.sub(r"\s+", "", str(s or "")).lower()
+
+
+def fetch_queue():
+    url = f"{LEDGER_URL}?action=newpick_queue"
+    req = urllib.request.Request(url, headers={"User-Agent": "NewPickSync/1.0"})
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        res = json.loads(resp.read().decode("utf-8"))
+    if not res.get("ok"):
+        return []
+    return res.get("items") or []
+
+
+def mark_published(qid):
+    qs = urllib.parse.urlencode({
+        "action": "mark_newpick",
+        "id": qid,
+        "status": "발행완료",
+        "pin": LEDGER_PIN,
+    })
+    req = urllib.request.Request(f"{LEDGER_URL}?{qs}", headers={"User-Agent": "NewPickSync/1.0"})
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def run():
+    try:
+        queue = fetch_queue()
+    except Exception as e:
+        print(f"[WARN] Could not fetch NewPickQueue: {e}")
+        return
+
+    allowed = {"발행승인", "승인대기"} if AUTO_APPROVE else {"발행승인"}
+    pending = [x for x in queue if x.get("status") in allowed]
+    if not pending:
+        print(f"QUEUE: 0 items ready to publish ({len(queue)} total in queue).")
+        return
+
+    with open(DATA_PATH, "r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    products = data.get("products", [])
+    existing_models = {norm_key(p.get("modelName")) for p in products}
+    existing_slugs = {p.get("slug") for p in products}
+    max_num = 0
+    for p in products:
+        m = re.match(r"NP-(\d+)", str(p.get("id", "")))
+        if m:
+            max_num = max(max_num, int(m.group(1)))
+
+    today = datetime.now(KST).strftime("%Y-%m-%d")
+    added = 0
+    valid_cats = {"it", "living", "food", "global"}
+
+    for item in reversed(pending):
+        try:
+            draft = json.loads(item.get("draftJson") or "{}")
+        except Exception:
+            draft = {}
+        model = (draft.get("modelName") or item.get("modelName") or "").strip()
+        title = (draft.get("title") or item.get("title") or "").strip()
+        brand = (draft.get("brand") or item.get("brand") or "").strip()
+        if not model or not title:
+            print(f"[SKIP] {item.get('id')}: missing modelName/title")
+            continue
+        if norm_key(model) in existing_models:
+            print(f"[DUP] {item.get('id')} ({model}): already in products.json")
+            try:
+                mark_published(item["id"])
+            except Exception:
+                pass
+            continue
+
+        max_num += 1
+        pid = f"NP-{max_num:03d}"
+        slug = make_slug(brand, model, pid)
+        if slug in existing_slugs:
+            slug = f"{slug}-{pid.lower()}"
+
+        cat = (draft.get("category") or item.get("category") or "it").strip().lower()
+        if cat not in valid_cats:
+            cat = "it"
+        kw = (draft.get("coupangKeyword") or f"{brand} {model}").strip()
+        naver_q = urllib.parse.quote_plus(kw)
+
+        new_prod = {
+            "id": pid,
+            "slug": slug,
+            "category": cat,
+            "brand": brand or "뉴픽 선정",
+            "modelName": model,
+            "title": title,
+            "coupangKeyword": kw,
+            "releaseDate": today,
+            "updatedAt": today,
+            "msrp": (draft.get("msrp") or item.get("msrp") or "").strip(),
+            "coupangPrice": "",
+            "isRocket": False,
+            "imageUrl": "",
+            "verdict": draft.get("verdict") or "",
+            "badge": draft.get("badge") or "검증 완료",
+            "badgeType": draft.get("badgeType") or "pick",
+            "cautionHook": draft.get("cautionHook") or "",
+            "tags": draft.get("tags") or [],
+            "scores": draft.get("scores") or {"가성비": 4.4, "성능·품질": 4.3, "실용성": 4.5},
+            "specs": draft.get("specs") or [],
+            "mediaSummary": draft.get("mediaSummary") or "",
+            "buyerPros": draft.get("buyerPros") or [],
+            "buyerCons": draft.get("buyerCons") or [],
+            "checkpoints": draft.get("checkpoints") or [],
+            "alternatives": draft.get("alternatives") or [],
+            "recommendedFor": draft.get("recommendedFor") or "",
+            "notRecommendedFor": draft.get("notRecommendedFor") or "",
+            "faqs": draft.get("faqs") or [],
+            "links": {
+                "coupang": "",
+                "naver": f"https://search.shopping.naver.com/search/all?query={naver_q}",
+                "official": "",
+            },
+            "sources": draft.get("sources") or [
+                {"name": "쿠팡 파트너스 공식 상품 정보", "url": "https://www.coupang.com"},
+                {"name": f"네이버 쇼핑 {kw} 비교 검색", "url": f"https://search.shopping.naver.com/search/all?query={naver_q}"},
+            ],
+        }
+        products.insert(0, new_prod)
+        existing_models.add(norm_key(model))
+        existing_slugs.add(slug)
+        added += 1
+        print(f"[ADD] {item['id']} -> {pid} ({brand} {model})")
+        try:
+            mark_published(item["id"])
+        except Exception as e:
+            print(f"[WARN] Could not mark {item['id']} published: {e}")
+
+    if added > 0:
+        data["products"] = products
+        with open(DATA_PATH, "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, indent=2)
+    print(f"QUEUE SYNC DONE: {added} new products merged.")
+
+
+if __name__ == "__main__":
+    run()

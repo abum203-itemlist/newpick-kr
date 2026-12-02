@@ -1,0 +1,665 @@
+{
+  "site": {
+    "name": "뉴픽",
+    "englishName": "NewPick",
+    "tagline": "신제품의 스펙·실사용 후기·대안 모델을 교차 검증하는 독립 제품 리서치 미디어",
+    "baseUrl": "https://newpick-kr.pages.dev",
+    "contactEmail": "inbeomhan4@gmail.com",
+    "ftcNotice": "뉴픽의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
+    "lastPriceSync": "2026-12-01 14:55"
+  },
+  "categories": [
+    {
+      "id": "it",
+      "name": "IT · 가전",
+      "desc": "모니터·충전기·소형가전 신제품 분석"
+    },
+    {
+      "id": "living",
+      "name": "생활 · 정리",
+      "desc": "청소·수납·주방 실용 신제품 분석"
+    },
+    {
+      "id": "food",
+      "name": "식품 · 간편식",
+      "desc": "저당·단백질·화제 신상 성분 분석"
+    },
+    {
+      "id": "global",
+      "name": "리빙 · 시즌",
+      "desc": "계절가전·차량·아웃도어 신제품 분석"
+    }
+  ],
+  "products": [
+    {
+      "id": "NP-001",
+      "slug": "evic-16-fhd-portable-monitor",
+      "category": "it",
+      "brand": "에비크 (EVIC)",
+      "modelName": "16인치 FHD IPS 포터블 모니터",
+      "title": "에비크 16인치 FHD 포터블 모니터 — 10만원대 재택 듀얼모니터 입문 1순위",
+      "coupangKeyword": "포터블 모니터 16인치",
+      "releaseDate": "2026-11-28",
+      "updatedAt": "2026-12-01",
+      "msrp": "159,000원",
+      "coupangPrice": "139,000원",
+      "isRocket": true,
+      "imageUrl": "https://ads-partners.coupang.com/image1/vlDK_Jq67wy45n_jvibK8i4V1z6MQh-MExGiC3pOd4iMVXV7OpWIfV3_8eOt_PU095cuYR3sH9P8TMukrRqLF0PAC1zR4xSxNgWfq1Dm_IAsnrxkNOYe4CfyDtv-JjvwyGNu959vFgIDRbgjVo4uB2aqsOqhW9h3FJJl82dh7M-VFDcsMrBz5_vsR81Y0yhu4-xnLld0A8gf_HIUf9zpgXV6ileFwCilNq6k1bo310E4FqBkEQkLuZPmqPthct8yMb802MRY00mWRydC4T99gJG1CUmyVZVq2IjGsgW86IG_99gAOJP-WCHd0wB-jEJ2D2KjjDbfruqmMI2FzE3LlM6PVGpbrAyTX6edG9141_DHUtWx6ngPajV272wAUB5t69SG0CYXHv74MZIg1lKZeC69mFV-GrpSbBgzPa37LfxzJJfhKoG_KLTeZIFFsrwqGJzsRT3LCQqC5EI5Cx2KPykXMfxdUuHP3CYkSBScdIVmls9d5qQQCYGmHYURmqCx1Lo9lfRd04gLdbnUxkVQeqaQqz30PoRjqfR8hr-ksA-4V7E=",
+      "verdict": "11만원대 예산에서 16인치 대화면 IPS와 USB-C 단일 케이블 연결을 동시에 챙긴 가성비 균형형 모델. 전문 색보정이 아니라면 재택·카페 듀얼모니터로 충분하다.",
+      "scores": {
+        "가성비": 4.7,
+        "휴대성": 4.5,
+        "화질·마감": 4.1
+      },
+      "specs": [
+        [
+          "화면 크기 / 패널",
+          "16인치 (40.6cm) · IPS 광시야각"
+        ],
+        [
+          "해상도 / 주사율",
+          "FHD (1920×1080) · 60Hz"
+        ],
+        [
+          "연결 단자",
+          "USB-C (영상·전원 동시) × 2, Mini HDMI × 1"
+        ],
+        [
+          "호환 기기",
+          "Windows·Mac 노트북, 갤럭시 DeX, 닌텐도 스위치"
+        ],
+        [
+          "주요 특징",
+          "초슬림 베젤 · 스마트 커버 거치대 포함"
+        ]
+      ],
+      "mediaSummary": "IT 리뷰어와 테크 커뮤니티에서는 15.6인치 대비 세로 작업 영역이 소폭 넓어진 16인치 비율과, 별도 어댑터 없이 노트북 C포트 1개로 바로 켜지는 편의성을 가장 높게 평가합니다. 다만 10만원대 보급형 패널 특성상 sRGB 100%급 전문 색역은 아니므로 문서·웹·코딩 용도로 명확히 선을 긋는 평가가 많습니다.",
+      "buyerPros": [
+        "노트북 옆에 세워두면 엑셀·브라우저 두 창을 동시에 띄우기 편해 작업 속도가 확 체감됨",
+        "커버가 자석 거치대 역할을 해 별도 스탠드 없이 바로 세팅 가능",
+        "10만원 초반대 가격 대비 불량화소·빛샘 이슈가 적은 편"
+      ],
+      "buyerCons": [
+        "내장 스피커 출력이 낮아 영화·유튜브 감상 시 별도 이어폰이나 노트북 스피커 사용 권장",
+        "스마트폰(DeX)에 단독 연결하면 폰 배터리가 빠르게 닳아 보조전원 연결이 필요함",
+        "글레어/반사 코팅 특성상 강한 창가 햇빛 아래에서는 화면 비침이 생김"
+      ],
+      "checkpoints": [
+        "내 노트북 USB-C 포트가 영상 출력(DP Alt Mode)을 지원하는지 먼저 확인하세요. 미지원 노트북은 동봉된 HDMI + USB 전원선 2개를 연결해야 합니다.",
+        "밝기를 80% 이상 올릴 경우 노트북 전원만으로는 깜빡임이 생길 수 있어, 장시간 사용 시 모니터 보조 C포트에 충전기를 함께 꽂는 것이 안정적입니다.",
+        "장시간 목 피로를 줄이려면 기본 커버 대신 각도 조절이 자유로운 접이식 알루미늄 거치대(1만원대)를 함께 쓰는 구매자가 많습니다."
+      ],
+      "alternatives": [
+        [
+          "에비크 16인치 FHD (본 제품)",
+          "약 119,000원",
+          "16인치 FHD · USB-C 단일연결",
+          "가성비 재택·문서 작업 입문"
+        ],
+        [
+          "엠피지오 15.6인치 FHD",
+          "약 95,000원",
+          "15.6인치 · 최저가 진입",
+          "10만원 이하 극가성비 서브화면"
+        ],
+        [
+          "에비크 18인치 4K UHD",
+          "약 379,000원",
+          "18인치 4K · 고해상도",
+          "디자인·영상편집·멀티창 헤비유저"
+        ]
+      ],
+      "recommendedFor": "재택근무·엑셀·웹리서치·노트북 투잡으로 10만원대 듀얼모니터가 필요한 분",
+      "notRecommendedFor": "인쇄·디자인용 정밀 색보정이나 144Hz FPS 게이밍이 목적인 분",
+      "links": {
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8238773437&itemId=23711594437&vendorItemId=96026893751&traceid=V0-153-8d080851425f813c&requestid=20261201145537296239266079&token=31850C%7CMIXED&pt=0&slot=6",
+        "naver": "https://search.shopping.naver.com/search/all?query=%ED%8F%AC%ED%84%B0%EB%B8%94+%EB%AA%A8%EB%8B%88%ED%84%B0+16%EC%9D%B8%EC%B9%98",
+        "official": ""
+      },
+      "sources": [
+        {
+          "name": "쿠팡 파트너스 공식 상품 정보",
+          "url": "https://www.coupang.com"
+        },
+        {
+          "name": "네이버 쇼핑 포터블 모니터 비교 검색",
+          "url": "https://search.shopping.naver.com/search/all?query=%ED%8F%AC%ED%84%B0%EB%B8%94+%EB%AA%A8%EB%8B%88%ED%84%B0+16%EC%9D%B8%EC%B9%98"
+        }
+      ],
+      "badge": "가성비 픽",
+      "badgeType": "pick",
+      "cautionHook": "단, 내장 스피커 약함 · C포트 영상출력 확인 필수",
+      "tags": [
+        "재택·작업 효율"
+      ],
+      "priceCheckedAt": "2026-12-01 14:55",
+      "faqs": [
+        [
+          "노트북 USB-C 케이블 하나만 연결해도 화면과 전원이 동시에 들어오나요?",
+          "노트북 USB-C 포트가 DP Alt Mode(영상 출력)와 PD 전원 공급을 지원하면 C-to-C 케이블 1개로 화면·전원이 동시에 작동합니다. 미지원 구형 노트북은 Mini HDMI + 별도 보조전원(USB-A/C) 연결이 필요합니다."
+        ],
+        [
+          "내장 스피커로 유튜브나 화상회의 소리를 듣기 충분한가요?",
+          "음성 안내나 간단한 회의 용도로는 들리지만 저음이 약해 답답한 편입니다. 영화 감상이나 장시간 작업 시 노트북 스피커 또는 이어폰 사용을 권장합니다."
+        ],
+        [
+          "맥북·갤럭시 덱스(DeX)·닌텐도 스위치와도 호환되나요?",
+          "USB-C 영상 출력을 지원하는 맥북, 갤럭시 S/폴드 시리즈(DeX), 스위치와 호환됩니다. 단, 스위치 직결 시에는 별도 PD 어댑터로 모니터에 보조 전원을 연결해야 안정적으로 출력됩니다."
+        ]
+      ]
+    },
+    {
+      "id": "NP-002",
+      "slug": "gan-65w-3port-charger",
+      "category": "it",
+      "brand": "GaN 65W",
+      "modelName": "65W GaN 3포트 초소형 멀티 고속충전기",
+      "title": "65W GaN 3포트 고속충전기 — 노트북 어댑터·폰 충전기를 주머니 크기 하나로",
+      "coupangKeyword": "65W GaN 3포트 고속충전기",
+      "releaseDate": "2026-11-26",
+      "updatedAt": "2026-12-01",
+      "msrp": "32,000원",
+      "coupangPrice": "22,900원",
+      "isRocket": true,
+      "imageUrl": "https://ads-partners.coupang.com/image1/zTyGmJDZecyNZJQ6zYWH9XIlVVu1Mu1w4UJs4cN2Fgf5qDOv9lA4ofqEkDuUanSUyIKRuMFEIzyfnWxK3QT9xfuyR4mB0jR8dYfQ7VDMOIOrBcjnSPMqkXlGKlTZN5-g4IXZV9VKf0GzAUIyWxUXwykxvVRV6VsmBL3dBB6rMsQ05zoCpgQDI578P29VeJn6pd7ZtOLE4zSJqmnWvEtB-1NkEjCucCTBTPcszuzHY7dgtfaZVbYaamEW53zfsM1P3j1B5KcTXT1AE2wDnw4UqMTTkpL8qATh6RCIOOgPUZGAiCzVA98rNd_z1-ubs3Z3grL8jNZXa4xXNd-jiyQT2E-c0TMlcfFngp-xm6wmiHdfAFclTJ7y9tYYrcnkG7tLw-fGRoI_DzdAJT23_llDD_abSZLPYddm0tRuSFKOzvj88WJF6G7By2iOPCO7r0rK-wAeUIUivvEiWxJGbMHnJkYxGYs-NWCtLgecKtOg8KayVOCIeT5amaLXG7sS8hkBv9RCifrdX6fA9LeFcKL6Y1HQOQQ=",
+      "verdict": "질화갈륨(GaN) 소자로 부피는 절반으로 줄이고 65W PD 출력을 확보해, 울트라북·갤럭시·아이폰을 단 하나의 어댑터로 해결하는 실용 필수템.",
+      "scores": {
+        "가성비": 4.8,
+        "휴대성": 4.9,
+        "발열관리": 4.2
+      },
+      "specs": [
+        [
+          "최대 출력",
+          "단독 사용 시 65W (USB-C PD 3.0 / PPS 2.0)"
+        ],
+        [
+          "포트 구성",
+          "USB-C × 2 + USB-A × 1 (총 3포트)"
+        ],
+        [
+          "적용 소자",
+          "질화갈륨 (GaN) 고효율 회로"
+        ],
+        [
+          "호환 기기",
+          "맥북 에어·그램·갤럭시북·아이폰·갤럭시 초고속충전 2.0"
+        ]
+      ],
+      "mediaSummary": "테크 매체 테스트에서 65W GaN 충전기는 기존 실리콘 어댑터 대비 부피가 40~50% 작아 외근·출장 가방 무게를 줄이는 체감이 가장 큰 아이템으로 꼽힙니다. 단, 2포트 이상 동시 연결 시 45W+20W 등으로 출력이 재분배되는 특성을 이해하고 구매해야 한다는 지적이 공통적입니다.",
+      "buyerPros": [
+        "1~2만원대 가격에 노트북과 스마트폰을 동시에 충전할 수 있어 가성비가 압도적",
+        "정품 벽돌 어댑터 대신 주머니·파우치에 쏙 들어가는 콤팩트 사이즈",
+        "갤럭시 초고속 충전 2.0(45W)이 정상 인식되어 충전 시간이 눈에 띄게 단축"
+      ],
+      "buyerCons": [
+        "다른 기기를 추가로 꽂는 순간 전력 재분배로 기존 기기 충전이 1~2초 끊겼다 재연결됨",
+        "65W 풀로드로 노트북을 오래 충전하면 본체가 따뜻해지는 발열이 있음",
+        "100W 지원 C-to-C 케이블이 별매인 경우가 많아 케이블 스펙을 따로 확인해야 함"
+      ],
+      "checkpoints": [
+        "45W 이상 고속 충전을 쓰려면 일반 3A 케이블이 아니라 '5A / 100W E-Marker 지원 C-to-C 케이블'을 사용해야 제 속도가 나옵니다.",
+        "노트북 정격 어댑터가 100W 이상(게이밍·맥북 프로 16인치)이라면 65W 대신 100W~140W 모델을 선택하세요."
+      ],
+      "alternatives": [
+        [
+          "65W GaN 3포트 (본 제품)",
+          "약 18,900원",
+          "65W · 초소형 3포트",
+          "울트라북·폰 동시 충전 가성비"
+        ],
+        [
+          "100W GaN 4포트 접지형",
+          "약 45,000원",
+          "100W · 접지 지원",
+          "노트북 2대·누설전류 민감한 분"
+        ],
+        [
+          "45W 초미니 1포트",
+          "약 12,000원",
+          "45W · 초경량",
+          "스마트폰 단독 초고속 충전"
+        ]
+      ],
+      "recommendedFor": "노트북·스마트폰·이어폰 충전기를 하나로 통합하려는 직장인·여행자",
+      "notRecommendedFor": "100W 이상 고출력 게이밍 노트북 메인 어댑터 대용",
+      "links": {
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=7772316248&itemId=20986227057&vendorItemId=88050694887&traceid=V0-153-0de31ba3c3679234&requestid=20261201145539018144629217&token=31850C%7CMIXED&pt=0&slot=9",
+        "naver": "https://search.shopping.naver.com/search/all?query=65W+GaN+3%ED%8F%AC%ED%8A%B8+%EA%B3%A0%EC%86%8D%EC%B6%A9%EC%A0%84%EA%B8%B0",
+        "official": ""
+      },
+      "sources": [
+        {
+          "name": "쿠팡 파트너스 공식 상품 정보",
+          "url": "https://www.coupang.com"
+        }
+      ],
+      "badge": "강력 추천",
+      "badgeType": "strong",
+      "cautionHook": "단, 100W 지원 C-to-C 케이블 별도 확인 필요",
+      "tags": [
+        "재택·작업 효율",
+        "1인 가구 필수"
+      ],
+      "priceCheckedAt": "2026-12-01 14:55",
+      "faqs": [
+        [
+          "3개 포트를 동시에 꽂으면 최대 65W가 그대로 유지되나요?",
+          "아닙니다. 단일 C1 포트 단독 사용 시 최대 65W이며, 2~3개 포트 동시 사용 시 45W+20W 또는 45W+15W 등으로 출력이 자동 분배됩니다."
+        ],
+        [
+          "장시간 충전 시 발열이 심하지 않나요?",
+          "GaN 소자 특성상 일반 실리콘 충전기보다 크기가 작은 대신 65W 풀로드 시 본체가 따뜻해집니다. 다만 KC 인증 과열 보호 회로가 내장되어 정상 범위 내로 제어됩니다."
+        ],
+        [
+          "초고속 충전 2.0(45W) 갤럭시 스마트폰도 지원하나요?",
+          "PPS 규격을 지원하는 65W GaN 모델 기준으로 갤럭시 초고속 충전 2.0을 지원합니다. 단, 5A 지원 E-Marker C-to-C 케이블을 함께 사용해야 45W가 정상 출력됩니다."
+        ]
+      ]
+    },
+    {
+      "id": "NP-003",
+      "slug": "wireless-handy-vacuum-airgun",
+      "category": "living",
+      "brand": "핸디 청소기",
+      "modelName": "무선 차량용 핸디 청소기 · 에어건 겸용",
+      "title": "무선 핸디 청소기 + 에어건 2-in-1 — 차량 시트·키보드·창틀 틈새 먼지 해결",
+      "coupangKeyword": "무선 차량용 핸디 청소기 에어건",
+      "releaseDate": "2026-11-25",
+      "updatedAt": "2026-12-01",
+      "msrp": "95,000원",
+      "coupangPrice": "94,500원",
+      "isRocket": true,
+      "imageUrl": "https://ads-partners.coupang.com/image1/XIFQPtQdp9UVNnVJXCgMgb3GdQalXj8vjNnF6ty3giSWbJ93ZfkukiawncppypbAoT_Ey0UuClzPh91dZpMNBfqlgw0RdE-EpfaGs44OeSWNFVi5HUMiROcnwQYN0coV6M7FnG8KoXvBAYwcUZjfVT1OYoinF55wM1_dGk4s27zfbMsx2Gz25v1cELDNpWsBMpAyAu-Z_x0p_KsCriGauCAPvTfUoGTxKOxxQQ-XxWnlj56USBKtf78mvlS8xWR15btTk4bNtj70_czZdXhvX6UNgUD80QBK1oxA9DJ-9ULhGSSHiKZEfDlPW0ahVKW9MpX4ExybJuQMX7L5aRaQWQaaIiDNxqk9ABvK_uzN0SlqeX397SgoCEGTa88Ky7i-zR9oFxa-hE7lHkq7fpYbQvGgQ19I4j7ZDLjfVlHlNgi3HuAYCVR6Fy45ZhANDnv-nnP6dnNVSg0TaDMyfZD5FjVG7W1vFr3zfDszRfP4vjVkPVLDqkLFAjI1Nro22emDgfu3z0PkK9dtf8DbuSr3JOtMvkoeJFg=",
+      "verdict": "단순 흡입만 되는 미니 청소기의 한계를 '에어건(불어내기)' 노즐로 보완한 실용 모델. 차량 내부와 PC 책상 틈새 관리에 가장 효율적이다.",
+      "scores": {
+        "가성비": 4.3,
+        "흡입력": 4.4,
+        "활용도": 4.7
+      },
+      "specs": [
+        [
+          "핵심 기능",
+          "진공 흡입 + 고압 에어건(블로워) 2-in-1"
+        ],
+        [
+          "충전 방식",
+          "USB-C 충전식 (차량·PC 어디서나 충전)"
+        ],
+        [
+          "필터 구조",
+          "물세척 가능 워셔블 HEPA 필터"
+        ],
+        [
+          "주요 용도",
+          "차량 시트·매트, 키보드, 창틀, 에어컨 필터 먼지"
+        ]
+      ],
+      "mediaSummary": "생활가전 리뷰에서는 최근 1~2년 사이 BLDC 모터를 탑재해 크기는 텀블러 수준으로 줄이면서 흡입력을 높인 핸디형 모델이 차량용 청소기 시장의 주류가 되었다고 분석합니다. 에어건 기능이 있으면 좁은 틈새 먼지를 불어낸 뒤 흡입할 수 있어 실사용 만족도가 크게 올라갑니다.",
+      "buyerPros": [
+        "차량 컵홀더나 도어포켓에 쏙 들어가 생각날 때마다 바로 청소 가능",
+        "에어건 노즐로 키보드 틈새·창틀 먼지를 불어내는 성능이 기대 이상",
+        "필터를 물로 씻어 말려 쓸 수 있어 유지비 부담이 적음"
+      ],
+      "buyerCons": [
+        "최대 출력(터보) 모드로 연속 가동 시 배터리 사용 시간이 15~20분 내외로 짧음",
+        "먼지통이 작아 자주 비워줘야 하며, 집안 전체 바닥 청소용으로는 부적합",
+        "강력 모드 작동 시 소음이 드라이기 수준으로 다소 큼"
+      ],
+      "checkpoints": [
+        "저가형 일반 모터 제품보다 흡입력과 수명이 훨씬 긴 'BLDC 모터' 탑재 모델인지 상세페이지에서 확인하세요.",
+        "필터 물세척 후 완전히 건조하지 않고 장착하면 냄새나 모터 고장 원인이 되므로 여분 필터 1~2개 추가 구성을 추천합니다."
+      ],
+      "alternatives": [
+        [
+          "BLDC 무선 핸디+에어건 (본 제품)",
+          "약 87,980원",
+          "고출력 흡입 + 에어건",
+          "차량·책상 겸용 고성능"
+        ],
+        [
+          "보급형 미니 핸디 청소기",
+          "약 29,000원",
+          "기본 흡입 위주",
+          "가벼운 책상 먼지 제거"
+        ],
+        [
+          "유선 차량용 시거잭 청소기",
+          "약 25,000원",
+          "배터리 걱정 없음",
+          "차량 전용 장시간 청소"
+        ]
+      ],
+      "recommendedFor": "차량 내부·책상·키보드·창틀 틈새를 깔끔하게 관리하려는 운전자 및 1인 가구",
+      "notRecommendedFor": "거실·방 전체를 청소하는 메인 스틱 청소기 대용",
+      "links": {
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8436838946&itemId=24401106435&vendorItemId=91434718478&traceid=V0-153-2e400847397cb3ac&clickBeacon=d6e24840-ed4b-11f1-bb7d-8f77be362100%7E3&requestid=20261201145540812079503924&token=31850C%7CMIXED&pt=1&slot=3",
+        "naver": "https://search.shopping.naver.com/search/all?query=%EB%AC%B4%EC%84%A0+%EC%B0%A8%EB%9F%89%EC%9A%A9+%ED%95%B8%EB%94%94+%EC%B2%AD%EC%86%8C%EA%B8%B0+%EC%97%90%EC%96%B4%EA%B1%B4",
+        "official": ""
+      },
+      "sources": [
+        {
+          "name": "쿠팡 파트너스 공식 상품 정보",
+          "url": "https://www.coupang.com"
+        }
+      ],
+      "badge": "조건부 추천",
+      "badgeType": "cond",
+      "cautionHook": "단, 거실 메인용 X · 터보모드 15분 내외",
+      "tags": [
+        "1인 가구 필수"
+      ],
+      "priceCheckedAt": "2026-12-01 14:55",
+      "faqs": [
+        [
+          "차량 매트에 박힌 모래나 반려동물 털도 잘 빨아들이나요?",
+          "일상 먼지·과자 부스러기·가벼운 모래에는 충분하지만, 깊게 박힌 반려동물 털은 브러시 노즐을 끼워 긁어내며 흡입해야 깔끔합니다."
+        ],
+        [
+          "완충 후 실제 연속 사용 시간은 얼마나 되나요?",
+          "일반 모드 기준 약 20~25분, 최대 흡입(터보) 모드 기준 약 10~12분 내외입니다. 승용차 1대 실내 청소는 한 번 충전으로 충분합니다."
+        ],
+        [
+          "필터는 물세척해서 재사용할 수 있나요?",
+          "HEPA 필터 물세척이 가능하지만, 물기가 남은 상태로 장착하면 모터 고장과 냄새 원인이 되므로 최소 24시간 완전 건조 후 사용해야 합니다."
+        ]
+      ]
+    },
+    {
+      "id": "NP-004",
+      "slug": "magnetic-front-door-organizer",
+      "category": "living",
+      "brand": "현관 수납",
+      "modelName": "현관문 강력 자석 멀티 정리함",
+      "title": "현관문 강력 자석 멀티 수납함 — 못질 없이 차키·마스크·택배칼 3초 정리",
+      "coupangKeyword": "현관문 자석 수납함 정리함",
+      "releaseDate": "2026-11-29",
+      "updatedAt": "2026-12-01",
+      "msrp": "9,900원",
+      "coupangPrice": "5,900원",
+      "isRocket": true,
+      "imageUrl": "https://ads-partners.coupang.com/image1/i8HWIdlfbxDbRB7OiyBu9Xh0KZC2guG8_F3LNNIetwxYtH1JPd0u6w-fFOFisXqXPDwoxDBTeLWkfKZVhBto2Bj044f2trZW0XkNpsmRrqeFWDyre9ETk2dNE0K2sVcTAcxWxoqa5uI4Bo-YgQZ0eetKJSCIHIS4YYUcyZ2M9vQ6YVaCR1rDCk_h2AuXj7B2Rs0LlKEX_i0MImeAtCrmOlKwb9Hots_KZMfrUFne3jWxnDCe-nC9_oRsXGKXGs6VdPMEV_3f8tuBIddAS_zPe-gZ5-SBlr5uvDkhwUZcse_DoGemhqm8f8Aepy545HBXqg3BoJL0s1Fl0A8bs4YQExyIHKk6duA9Klfq_5M3EOlOoATKWAxK3ZitWZgFDB1TL8RcRLSCWb2IOJfRLARzkofhgqQsqTSNW9ztL8ZNbtIajejeAeXNcwmkFi9JV9XlZMibscOR3h-S_LFeyxN0P9hlbGmI-F5KSZGHHmI9Zq6NvqTDmYY7orrrlkahX12deR_FrNSGyMaMxe89nLgDMCPXTschFHTPXOFPngfqpyyf9fTj",
+      "verdict": "5천원 미만 부담 없는 가격으로 전세·월세집 현관문 틈새 공간을 수납장으로 바꿔주는 대표 생활 가성비 아이템.",
+      "scores": {
+        "가성비": 4.9,
+        "설치편의": 4.9,
+        "내하중": 4.0
+      },
+      "specs": [
+        [
+          "부착 방식",
+          "후면 강력 자석 (무타공 · 흔적 없음)"
+        ],
+        [
+          "적용 위치",
+          "철제 현관문, 냉장고 측면, 세탁기 옆면"
+        ],
+        [
+          "수납 품목",
+          "차키, 마스크, 택배 커터칼, 도장, 접이식 우산(고리형)"
+        ]
+      ],
+      "mediaSummary": "자취·신혼 인테리어 커뮤니티에서 '가격 대비 체감 만족도 1위 소품'으로 꾸준히 꼽히는 카테고리입니다. 최근 제품은 하단 후크와 칸막이가 추가되어 차키와 우산까지 한 번에 정리할 수 있게 진화했습니다.",
+      "buyerPros": [
+        "부착 3초 만에 현관 신발장 위 어지러운 소품들이 깔끔하게 정리됨",
+        "이사 갈 때 떼어가면 흔적이 전혀 남지 않아 전·월세 거주자에게 최적",
+        "5천원대 가격이라 냉장고 옆면(랩·가위 보관)용으로 2개씩 사도 부담 없음"
+      ],
+      "buyerCons": [
+        "목재·알루미늄·유리문에는 자석이 붙지 않음",
+        "무거운 장우산이나 물병을 넣으면 문 여닫을 때 아래로 조금씩 밀릴 수 있음",
+        "저가 플라스틱 모델은 모서리 마감이 다소 거칠 수 있음"
+      ],
+      "checkpoints": [
+        "구매 전 집에 있는 작은 자석으로 현관문 안쪽에 자석이 붙는지(철제 여부) 반드시 먼저 테스트하세요.",
+        "우산까지 걸 계획이라면 일반 박스형보다 하단 스틸 후크가 달린 2kg 이상 내하중 모델을 고르는 것이 안전합니다."
+      ],
+      "alternatives": [
+        [
+          "기본 자석 수납함 (본 제품)",
+          "약 4,890원",
+          "초가성비 · 마스크/차키용",
+          "가벼운 현관 소품 정리"
+        ],
+        [
+          "스틸 선반형 자석 우산꽂이",
+          "약 14,900원",
+          "고하중 · 우산+선반 겸용",
+          "장우산·택배함까지 한 번에"
+        ]
+      ],
+      "recommendedFor": "외출 전 차키·마스크·택배칼을 자주 찾는 전·월세 및 1인 가구",
+      "notRecommendedFor": "비철제 현관문 사용 세대 또는 2kg 이상 무거운 물건 수납 용도",
+      "links": {
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9283478479&itemId=27487695127&vendorItemId=94452864499&traceid=V0-153-b7b5bba090785e17&requestid=20261201145542502212432470&token=31850C%7CMIXED&pt=0&slot=10",
+        "naver": "https://search.shopping.naver.com/search/all?query=%ED%98%84%EA%B4%80%EB%AC%B8+%EC%9E%90%EC%84%9D+%EC%88%98%EB%82%A9%ED%95%A8",
+        "official": ""
+      },
+      "sources": [
+        {
+          "name": "쿠팡 파트너스 공식 상품 정보",
+          "url": "https://www.coupang.com"
+        }
+      ],
+      "badge": "가성비 픽",
+      "badgeType": "pick",
+      "cautionHook": "단, 철제 현관문 전용 · 목재/유리문 부착 불가",
+      "tags": [
+        "1만원대 가성비",
+        "1인 가구 필수"
+      ],
+      "priceCheckedAt": "2026-12-01 14:55",
+      "faqs": [
+        [
+          "우리 집 현관문에도 자석이 단단하게 붙나요?",
+          "철제 방화문(국내 아파트 대부분)에는 강하게 부착되지만, 알루미늄·스테인리스·목재 마감 현관문에는 자석이 붙지 않습니다. 구매 전 냉장고 자석으로 먼저 테스트해 보세요."
+        ],
+        [
+          "장우산 2~3개나 무거운 택배 가위를 넣어도 떨어지지 않나요?",
+          "후면 대형 네오디뮴/고무 자석 기준으로 1.5~2kg 내외 일상 소품(마스크·차키·가위·접이식 우산)은 안정적입니다. 젖은 장우산 여러 개는 미끄러질 수 있어 가벼운 소품 위주로 권장합니다."
+        ]
+      ]
+    },
+    {
+      "id": "NP-005",
+      "slug": "low-sugar-pouch-protein-shake",
+      "category": "food",
+      "brand": "저당 프로틴",
+      "modelName": "저당 고단백 파우치 단백질 쉐이크",
+      "title": "저당 파우치 프로틴 쉐이크 — 설거지 없이 물만 부어 30초 완성하는 한 끼",
+      "coupangKeyword": "저당 단백질 쉐이크 파우치",
+      "releaseDate": "2026-11-27",
+      "updatedAt": "2026-12-01",
+      "msrp": "24,000원",
+      "coupangPrice": "20,900원",
+      "isRocket": true,
+      "imageUrl": "https://ads-partners.coupang.com/image1/GWWzOTEXyQ4rtHwfGbqZYF4BxQCc5wUpAIdMAUusYghseNrDiIyM3j0zRhdbD7nYeMxXABtx0Ek0gEVB6jdXNVa6XaDX3F00rD0a2j_YWg2FBWkW3KFhQdoOYkH581Ew6Ato0Aly40mncwaogwMsMqNb7HpaOAiNVzSbB7eByXyZJ33wvNHIO4bJpllvg0vxZhgFesQFgnTzCebe18lamLWNE2ji_8IQdkjCWweLJVMpgrB9ixraHOMzcxkZFInRmkInC4LWCCbc-2ClZm7e_WpK5DbMZsIBCWxJwhg-ZguaIwSbBpQSGEqpBYThv24UjGLKcTRniq2n6t02KBjYOiljwMQtp6PVeDz_y77e9lmL2WO7ZVtdTKRRJKrhem8dT7BEhdIxTNnIMIEgplPU94iE-PzTsfR_iuAu_VW6tuPh6d-XypWOCw8YOlM56BIaexwKHwegTyIVhYrFgUc0Zw8XUVimxr71nFmFHOI5NXA1OFd1Qrwsi0ScUEncfK1SRSbixXPtIBw-FvMIPin1rSUe7CuyTR-K",
+      "verdict": "쉐이커 세척의 귀찮음을 없앤 파우치형 + 당류 1~2g대 저당 설계로, 바쁜 출근길이나 야간 근무 중 식사 대용으로 실용성이 높다.",
+      "scores": {
+        "간편성": 4.9,
+        "성분·저당": 4.6,
+        "가성비": 4.1
+      },
+      "specs": [
+        [
+          "섭취 방식",
+          "개별 파우치 (물·우유 150~200ml 주입 후 흔들어 섭취)"
+        ],
+        [
+          "영양 특징",
+          "고단백(약 20g 내외) · 저당 설계 · 크런치 토핑 포함 모델 다수"
+        ],
+        [
+          "보관성",
+          "실온 보관 가능 · 가방 휴대 용이"
+        ]
+      ],
+      "mediaSummary": "식품·헬스케어 트렌드 분석에 따르면 2025~2026년 단백질 시장은 '대용량 통 보충제'에서 '저당 + 바삭한 식감 토핑 + 설거지 없는 파우치형'으로 빠르게 이동 중입니다. 텀블러 세척 부담이 없어 지속 섭취율이 높다는 평가가 많습니다.",
+      "buyerPros": [
+        "텀블러 설거지가 필요 없어 사무실·차량·야간 근무 중에도 부담 없이 섭취",
+        "일반 미숫가루·선식 대비 당류가 현저히 낮아 식곤증이 덜함",
+        "바삭한 그래놀라/프로틴볼 토핑이 들어 있어 씹는 식감과 포만감이 좋음"
+      ],
+      "buyerCons": [
+        "대용량 통 보충제 대비 1회 섭취 단가(약 2,000~2,500원)가 높은 편",
+        "찬물을 먼저 붓지 않거나 충분히 흔들지 않으면 바닥 모서리에 가루가 뭉침",
+        "대체당(에리스리톨·수크랄로스 등) 특유의 단맛에 민감하면 호불호 발생"
+      ],
+      "checkpoints": [
+        "유당불내증이 있다면 유청단백(WPC)보다 분리유청단백(WPI)이나 식물성 대두단백(ISP) 비중이 높은 제품을 선택하세요.",
+        "한 박스 대량 구매 전 5~7포 소량 혼합 맛 세트로 본인 입맛에 맞는 맛을 먼저 확인하는 것이 안전합니다."
+      ],
+      "alternatives": [
+        [
+          "저당 파우치 쉐이크 (본 제품)",
+          "약 16,900원",
+          "설거지 X · 휴대 간편",
+          "바쁜 직장인·외근·야간 근무"
+        ],
+        [
+          "RTD 팩 단백질 음료",
+          "약 22,000원",
+          "물도 불필요 · 바로 마심",
+          "운전 중 즉시 섭취"
+        ],
+        [
+          "2kg 대용량 통 WPC",
+          "약 45,000원",
+          "1회당 최저가",
+          "집에서 매일 마시는 헬스 유저"
+        ]
+      ],
+      "recommendedFor": "아침 거르기 쉬운 직장인, 야간·외근 중 간편하고 든든한 한 끼가 필요한 분",
+      "notRecommendedFor": "1회당 최저 단가만 따지는 대용량 헬스 보충제 사용자",
+      "links": {
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9581436208&itemId=28600725670&vendorItemId=96152150849&traceid=V0-153-841c9adfb51726ec&clickBeacon=d8f23c80-ed4b-11f1-acd1-8376a830fa41%7E3&requestid=20261201145544218114717528&token=31850C%7CMIXED&pt=1&slot=5",
+        "naver": "https://search.shopping.naver.com/search/all?query=%EC%A0%80%EB%8B%B9+%EB%8B%A8%EB%B0%B1%EC%A7%88+%EC%89%90%EC%9D%B4%ED%81%AC+%ED%8C%8C%EC%9A%B0%EC%B9%98",
+        "official": ""
+      },
+      "sources": [
+        {
+          "name": "쿠팡 파트너스 공식 상품 정보",
+          "url": "https://www.coupang.com"
+        }
+      ],
+      "badge": "조건부 추천",
+      "badgeType": "cond",
+      "cautionHook": "단, 대용량 통 제품 대비 1포 단가 다소 높음",
+      "tags": [
+        "재택·작업 효율",
+        "1인 가구 필수"
+      ],
+      "priceCheckedAt": "2026-12-01 14:55",
+      "faqs": [
+        [
+          "우유 대신 물만 넣어도 비리지 않고 잘 섞이나요?",
+          "저당 파우치 제품은 찬물 기준으로도 잘 풀리도록 설계되어 있지만, 우유나 무가당 아몬드유를 넣으면 고소함과 포만감이 훨씬 높아집니다."
+        ],
+        [
+          "식사 대용으로 먹어도 배가 안 고픈가요?",
+          "단백질 20g 이상에 식이섬유가 포함되어 바쁜 아침 대용으로 무난하지만, 점심·저녁을 완전히 대체하기에는 열량이 낮아 삶은 달걀이나 견과류를 곁들이는 편이 좋습니다."
+        ]
+      ]
+    },
+    {
+      "id": "NP-006",
+      "slug": "magnetic-split-hand-warmer",
+      "category": "global",
+      "brand": "겨울 방한",
+      "modelName": "마그네틱 분리형 충전식 손난로",
+      "title": "마그네틱 분리형 충전식 손난로 — 자석으로 나눠 양손 주머니에 넣는 겨울 신상",
+      "coupangKeyword": "마그네틱 분리형 충전식 손난로",
+      "releaseDate": "2026-11-30",
+      "updatedAt": "2026-12-01",
+      "msrp": "39,900원",
+      "coupangPrice": "36,800원",
+      "isRocket": true,
+      "imageUrl": "https://ads-partners.coupang.com/image1/EhgcUcELHnQCYRY7EnQk-AO1_gl6HdcYCMLoLerGAg5aMfcCLhqL-iidlweHEhz2fIIoR4bnTAtDX33ahwYnmhpdIoolj6AJ9f2dtH_W1xoYAB_3WQaTL2oEHUb0z7nYjIwtLJN2hFoDCJdrx6sGWQ_n3MFttSf806paGN2VLB4zkA24w5_Pqz4l1j_3Ziw45O9FT9zqc57uxqb1vdIhTNwrHZHsIuY4moEmw1qZYa9wTQ4H3nw0omy_PqpgkI9QAEQ6eZ6rzX1rzkn2qt7qzw0Rm0Li3IPJ6_8_sDGYXyQAp36weGOWrXL9_k9LD6vjhICHlfQ9rgC7w5d2od5OYxpXdU0IzloJjoQe1fBaPAXJzPDN_b2kabgUxRl3EAaOzi2NBvKxjmHXl2jY-rDRStdXxukbs3vdcjxpI_TohPpLn6b1TIxV6S2tcK5obm_FhyzZaJKGzupCu7AQUH8d7WRDo1LwfhE3gtCQHCPnYC35yVqcfCSeq0xB3vXf8OB1wQr0UDkcoYXmpvPCU7sNUd-qzw==",
+      "verdict": "하나를 둘로 쪼개 양손에 쥘 수 있는 마그네틱 분리 구조가 핵심. 일회용 핫팩을 매일 쓰는 야외·야간 근무자라면 한 달 만에 본전을 뽑는다.",
+      "scores": {
+        "실용성": 4.7,
+        "발열속도": 4.6,
+        "배터리": 4.2
+      },
+      "specs": [
+        [
+          "구조",
+          "자석 결합 / 2개 분리형 (양손 동시 보온)"
+        ],
+        [
+          "발열 성능",
+          "3초 급속 발열 · 3단계 온도 조절 (약 40~55℃)"
+        ],
+        [
+          "충전 방식",
+          "USB-C 충전 · KC 안전인증 확인 필수"
+        ]
+      ],
+      "mediaSummary": "겨울 시즌 가전 리뷰에서 기존 일체형 충전식 손난로의 가장 큰 단점('한 손만 따뜻함')을 해결한 분리형 마그네틱 모델이 올해 가장 높은 재구매율을 기록하고 있습니다. 다만 리튬 배터리 제품이므로 반드시 KC 인증 번호를 확인해야 한다는 조언이 강조됩니다.",
+      "buyerPros": [
+        "양쪽 주머니에 하나씩 넣거나 일행과 나눠 쓸 수 있어 활용도가 압도적",
+        "전원을 켜면 3~5초 만에 바로 따뜻해져 출근길·야간 대기 시 즉시 효과",
+        "일회용 핫팩 쓰레기와 매달 구입 비용을 크게 줄여줌"
+      ],
+      "buyerCons": [
+        "최고 온도(3단계)로 계속 켜두면 실사용 시간이 3~4시간 정도로 짧아짐",
+        "분리형이라 충전 시 두 개를 각각 꽂아야 해 듀얼(Y자) 케이블이 없으면 번거로움",
+        "저온 화상 예방을 위해 맨살에 3단계로 장시간 밀착하면 안 됨"
+      ],
+      "checkpoints": [
+        "배터리 발열 제품이므로 상세페이지 하단에 'KC 전기용품 안전인증 번호'가 명확히 기재된 정식 수입/국내 인증 모델을 고르세요.",
+        "2개를 동시에 충전할 수 있는 '1-to-2 USB-C 듀얼 케이블' 동봉 여부를 확인하면 매일 충전이 훨씬 편합니다."
+      ],
+      "alternatives": [
+        [
+          "마그네틱 분리형 손난로 (본 제품)",
+          "약 36,000원",
+          "양손 분리 · 3단 온도조절",
+          "출퇴근·야간 대기·커플 겸용"
+        ],
+        [
+          "일체형 10,000mAh 대용량 손난로",
+          "약 22,000원",
+          "장시간 발열 · 보조배터리 겸용",
+          "장시간 캠핑·낚시"
+        ],
+        [
+          "일회용 흔드는 핫팩 30매",
+          "약 14,000원",
+          "충전 불필요 · 최고 지속시간",
+          "가끔 야외 활동하는 분"
+        ]
+      ],
+      "recommendedFor": "겨울철 출퇴근·야간 이동·야외 대기가 잦아 양손 보온이 필요한 분",
+      "notRecommendedFor": "하루 12시간 이상 충전 없이 초장시간 발열이 필요한 극한 야외 작업",
+      "links": {
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9196345662&itemId=27146244203&vendorItemId=94114100290&traceid=V0-153-ba096fdda1826649&requestid=20261201145545956007972136&token=31850C%7CMIXED&pt=0&slot=9",
+        "naver": "https://search.shopping.naver.com/search/all?query=%EB%A7%88%EA%B7%B8%EB%84%A4%ED%8B%B1+%EB%B6%84%EB%A6%AC%ED%98%95+%EC%B6%A9%EC%A0%84%EC%8B%9D+%EC%86%90%EB%82%9C%EB%A1%9C",
+        "official": ""
+      },
+      "sources": [
+        {
+          "name": "쿠팡 파트너스 공식 상품 정보",
+          "url": "https://www.coupang.com"
+        }
+      ],
+      "badge": "강력 추천",
+      "badgeType": "strong",
+      "cautionHook": "단, 3단계 연속 사용 시 3~4시간 · KC인증 확인",
+      "tags": [
+        "겨울 방한"
+      ],
+      "priceCheckedAt": "2026-12-01 14:55",
+      "faqs": [
+        [
+          "양쪽 분리했을 때 각각 몇 시간 정도 따뜻한가요?",
+          "1단계(약 40~45℃) 기준 약 6~8시간, 3단계 최고 온도(약 50~55℃) 기준 약 3~4시간 유지됩니다. 출퇴근·야외 대기 용도로 충분합니다."
+        ],
+        [
+          "주머니에 넣고 쓰다가 저온 화상 위험은 없나요?",
+          "최고 온도 모드로 맨살에 오래 대고 있으면 저온 화상 우려가 있습니다. 1~2단계로 사용하거나 얇은 주머니·장갑 위에서 사용하는 것을 권장합니다."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1027 @@
+import html
+import json
+import os
+import re
+import shutil
+from datetime import datetime
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+DATA_PATH = os.path.join(ROOT, "data", "products.json")
+DIST = os.path.join(ROOT, "dist")
+
+SVG_ARROW = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>'
+SVG_SEARCH = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>'
+SVG_CHECK = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#15803d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>'
+SVG_MINUS = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#b91c1c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg>'
+ASSETS_DIR = os.path.join(ROOT, "assets")
+BRAND_LOGO_HTML = '<img src="/assets/logo-np.png" alt="뉴픽 로고" width="30" height="30" style="display:block; object-fit:contain; flex-shrink:0;" />'
+MAGPIE_HERO_HTML = '<img src="/assets/mascot-magpie.png" alt="뉴픽 까치 마스코트" width="56" height="48" style="display:block; object-fit:contain; flex-shrink:0;" />'
+MAGPIE_VERDICT_HTML = '<img src="/assets/mascot-magpie.png" alt="뉴픽 에디터" width="52" height="44" style="display:block; object-fit:contain; flex-shrink:0;" />'
+
+CSS = """
+:root {
+  --bg: #ffffff;
+  --surface: #f8f8f6;
+  --ink: #111111;
+  --ink-2: #3f3f46;
+  --muted: #71717a;
+  --line: #e4e4e7;
+  --accent: #0f766e;
+  --accent-bg: #f0fdfa;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Malgun Gothic", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.7;
+  word-break: keep-all;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+header {
+  background: rgba(255,255,255,0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}
+.head-in {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 60px;
+  padding: 8px 0;
+  gap: 14px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.brand small {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+nav { display: flex; gap: 18px; font-size: 14px; font-weight: 500; color: var(--ink-2); white-space: nowrap; overflow-x: auto; }
+nav a { white-space: nowrap; }
+nav a:hover { color: var(--ink); }
+
+/* Top Editorial Manifesto Hook */
+.manifesto {
+  padding: 28px 0 22px;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.manifesto h1 {
+  margin: 0 0 6px;
+  font-size: 26px;
+  line-height: 1.3;
+  letter-spacing: -0.03em;
+  font-weight: 800;
+}
+.manifesto h1 em { font-style: normal; color: var(--accent); }
+.manifesto p { margin: 0; font-size: 14px; color: var(--muted); }
+.stat-strip { display: flex; gap: 18px; flex-wrap: wrap; }
+.stat-item { border-left: 2px solid var(--line); padding-left: 12px; }
+.stat-item strong { display: block; font-size: 16px; font-weight: 800; color: var(--ink); line-height: 1.2; }
+.stat-item span { font-size: 11.5px; color: var(--muted); }
+
+.verdict-pill {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+  letter-spacing: -0.01em;
+}
+.vp-strong { background: #111111; color: #ffffff; }
+.vp-pick { background: #f0fdfa; color: #0f766e; border: 1px solid #99f6e4; }
+.vp-cond { background: #fffbeb; color: #b45309; border: 1px solid #fde68a; }
+.caution-hook {
+  font-size: 12px;
+  color: #b45309;
+  background: #fffbeb;
+  border-radius: 6px;
+  padding: 6px 10px;
+  margin: 0 0 14px;
+  font-weight: 500;
+}
+.tag-bar { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 18px; align-items: center; }
+.tag-chip {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--ink-2);
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.tag-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+/* Editorial Hero */
+.hero-sec { padding: 24px 0 26px; border-bottom: 1px solid var(--line); }
+.kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+.hero-card {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 32px;
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 28px;
+}
+.hero-card h1 {
+  margin: 0 0 12px;
+  font-size: 28px;
+  line-height: 1.32;
+  letter-spacing: -0.03em;
+  font-weight: 800;
+}
+.hero-verdict {
+  font-size: 15px;
+  color: var(--ink-2);
+  margin: 0 0 18px;
+}
+.hero-meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+.price-tag { font-size: 17px; font-weight: 800; color: var(--ink); }
+.rocket-tag {
+  font-size: 11px;
+  font-weight: 700;
+  color: #1d4ed8;
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+.hero-img {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  height: 270px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 16px;
+}
+.hero-img img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--ink);
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.btn-primary:hover { background: #27272a; }
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #fff;
+  color: var(--ink);
+  border: 1px solid #d4d4d8;
+  padding: 9px 15px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.btn-outline:hover { border-color: var(--ink); background: var(--surface); }
+
+/* Controls & Grid */
+.bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 24px 0 18px;
+}
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.tab {
+  background: transparent;
+  border: 1px solid var(--line);
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-2);
+  cursor: pointer;
+}
+.tab.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 6px 14px;
+  background: #fff;
+  min-width: 240px;
+}
+.search-box input { border: none; outline: none; font-size: 13px; width: 100%; font-family: inherit; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 56px;
+}
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.15s, transform 0.15s;
+}
+.card:hover { border-color: #a1a1aa; transform: translateY(-2px); }
+.card-thumb {
+  height: 200px;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.card-thumb img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.card-body { padding: 18px; display: flex; flex-direction: column; flex: 1; }
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+.card h2 {
+  font-size: 16px;
+  line-height: 1.45;
+  margin: 0 0 8px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.card-desc {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0 0 16px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  flex: 1;
+}
+.card-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid #f4f4f5;
+  font-size: 14px;
+}
+.card-read { font-size: 12px; font-weight: 700; color: var(--accent); white-space: nowrap; }
+.price-block { display: flex; flex-direction: column; gap: 2px; }
+.price-line { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.price-msrp { font-size: 12px; color: #a1a1aa; text-decoration: line-through; font-weight: 500; }
+.price-now { font-size: 15px; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; }
+.price-now.hero-lg { font-size: 20px; }
+.discount-pill {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  color: #dc2626;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  padding: 1px 6px;
+  border-radius: 4px;
+  line-height: 1.3;
+}
+.checked-at { font-size: 11px; color: #a1a1aa; font-weight: 500; }
+.sec-h-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 34px 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--ink);
+}
+.sec-h-row h2 { margin: 0; font-size: 18px; font-weight: 800; letter-spacing: -0.02em; }
+.sec-h-note { font-size: 12px; color: var(--muted); font-weight: 500; }
+
+/* Article Detail */
+.article-wrap { max-width: 820px; margin: 0 auto; padding: 32px 0 64px; }
+.crumb { font-size: 12px; color: var(--muted); margin-bottom: 14px; }
+.article-title { font-size: 30px; line-height: 1.3; letter-spacing: -0.03em; margin: 0 0 12px; font-weight: 800; }
+.verdict-box {
+  background: var(--surface);
+  border-left: 3px solid var(--ink);
+  padding: 16px 20px;
+  margin: 18px 0 24px;
+  font-size: 15px;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.score-row { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
+.score-chip {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+}
+.score-chip strong { color: var(--accent); margin-left: 6px; font-size: 15px; }
+
+.top-split {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 24px;
+  align-items: start;
+  margin-bottom: 32px;
+}
+.detail-img {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 260px;
+}
+.detail-img img { max-width: 100%; max-height: 260px; object-fit: contain; }
+
+.sec-h {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 34px 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--ink);
+}
+table.clean { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+table.wide { min-width: 560px; }
+table.clean th, table.clean td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: middle;
+}
+table.clean th { background: var(--surface); font-weight: 700; color: var(--ink-2); white-space: nowrap; }
+.price-list { display: flex; flex-direction: column; gap: 10px; }
+.price-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 16px;
+  background: #fff;
+}
+.price-item-left { display: flex; flex-direction: column; gap: 3px; }
+.price-item-right { display: flex; align-items: center; gap: 12px; flex-wrap: nowrap; white-space: nowrap; }
+
+.review-prose {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 18px 20px;
+  font-size: 14.5px;
+  color: var(--ink-2);
+  margin-bottom: 16px;
+}
+.pc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 14px 0; }
+.pc-card { border: 1px solid var(--line); border-radius: 10px; padding: 18px; background: #fff; }
+.pc-card h3 { margin: 0 0 12px; font-size: 14px; font-weight: 700; }
+.pc-list { list-style: none; padding: 0; margin: 0; font-size: 13.5px; color: var(--ink-2); }
+.pc-list li { display: flex; gap: 8px; align-items: flex-start; margin-bottom: 9px; }
+.pc-list svg { flex-shrink: 0; margin-top: 3px; }
+
+.chk-list { list-style: none; padding: 0; margin: 0; }
+.chk-list li {
+  display: flex;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  background: #fff;
+}
+.chk-num {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--accent);
+  background: var(--accent-bg);
+  padding: 2px 8px;
+  border-radius: 4px;
+  height: fit-content;
+}
+
+.disclosure {
+  margin-top: 24px;
+  padding: 12px 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Quick-Buy Top Bar */
+.quick-buy {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  background: #fff;
+  border: 1px solid #d4d4d8;
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin: 0 0 22px;
+}
+.quick-buy-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+/* FAQ Accordion */
+.faq-list { display: flex; flex-direction: column; gap: 8px; }
+.faq-item {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  overflow: hidden;
+}
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; font-size: 18px; font-weight: 500; color: var(--muted); flex-shrink: 0; }
+.faq-item[open] summary::after { content: "−"; color: var(--accent); }
+.faq-item[open] summary { border-bottom: 1px solid #f4f4f5; }
+.faq-ans { padding: 13px 16px 15px; font-size: 13.8px; color: var(--ink-2); background: #fcfcfb; line-height: 1.7; }
+
+/* Related Reviews */
+.rel-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 12px; }
+.rel-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  overflow: hidden;
+  transition: border-color 0.15s, transform 0.15s;
+}
+.rel-card:hover { border-color: #a1a1aa; transform: translateY(-2px); }
+.rel-thumb { height: 120px; background: #fff; border-bottom: 1px solid var(--line); display: flex; align-items: center; justify-content: center; padding: 10px; }
+.rel-thumb img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.rel-body { padding: 12px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.rel-title { font-size: 13.5px; font-weight: 700; line-height: 1.4; color: var(--ink); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.rel-price { margin-top: auto; font-size: 13px; font-weight: 800; color: var(--ink); display: flex; align-items: baseline; gap: 5px; }
+
+/* Mobile Sticky Bottom CTA Bar */
+.mobile-sticky-bar { display: none; }
+
+footer {
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+  padding: 28px 0;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.foot-in { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+@media (max-width: 860px) {
+  .hero-card, .top-split, .pc-grid { grid-template-columns: 1fr; }
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .rel-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .head-in { flex-direction: column; align-items: flex-start; gap: 8px; padding: 12px 0; }
+  nav { width: 100%; gap: 14px; font-size: 13px; padding-bottom: 2px; }
+  .grid, .rel-grid { grid-template-columns: 1fr; }
+  .article-title { font-size: 22px; }
+  .hero-card { padding: 18px; gap: 18px; }
+  .hero-card h1 { font-size: 21px; }
+  .price-item { padding: 12px 14px; }
+  .price-item-right { width: 100%; justify-content: space-between; padding-top: 8px; border-top: 1px dashed var(--line); }
+  .quick-buy { padding: 12px 14px; }
+  .quick-buy-actions { width: 100%; }
+  .quick-buy-actions .btn-primary { flex: 1; justify-content: center; }
+  .mobile-sticky-bar {
+    display: flex;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 40;
+    background: rgba(255,255,255,0.97);
+    backdrop-filter: blur(8px);
+    border-top: 1px solid var(--line);
+    padding: 10px 16px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 -4px 16px rgba(0,0,0,0.06);
+  }
+  body.has-sticky footer { padding-bottom: 84px; }
+}
+"""
+
+def esc(s):
+    return html.escape(str(s or ""))
+
+
+def parse_price(val):
+    if not val:
+        return None
+    nums = re.sub(r"[^\d]", "", str(val))
+    return int(nums) if nums else None
+
+
+def fmt_checked(ts):
+    if not ts:
+        return ""
+    s = str(ts).strip()
+    # "2026-12-01 14:55" -> "12.01 14:55"
+    if len(s) >= 16 and s[4] == "-" and s[7] == "-":
+        return f"{s[5:7]}.{s[8:10]} {s[11:16]}"
+    return s
+
+
+def discount_pct(msrp_str, cp_str):
+    m, c = parse_price(msrp_str), parse_price(cp_str)
+    if not m or not c or c >= m:
+        return 0
+    pct = round((m - c) / m * 100)
+    return pct if 3 <= pct <= 75 else 0
+
+
+def render_price_block(p, mode="card"):
+    cp = p.get("coupangPrice") or p.get("msrp", "")
+    msrp = p.get("msrp", "")
+    pct = discount_pct(msrp, p.get("coupangPrice"))
+    checked = fmt_checked(p.get("priceCheckedAt"))
+    rk_label = "로켓배송" if mode == "hero" else "로켓"
+    rk = f'<span class="rocket-tag">{rk_label}</span>' if p.get("isRocket") else ""
+    now_cls = "price-now hero-lg" if mode == "hero" else "price-now"
+    msrp_html = f'<span class="price-msrp">{esc(msrp)}</span>' if pct > 0 else ""
+    pct_html = f'<span class="discount-pill">{pct}%↓</span>' if pct > 0 else ""
+    chk_html = f'<span class="checked-at">{esc(checked)} 확인</span>' if checked else ""
+    return (
+        f'<div class="price-block">'
+        f'<div class="price-line">{msrp_html}<strong class="{now_cls}">{esc(cp)}</strong>{pct_html}{rk}</div>'
+        f'{chk_html}'
+        f'</div>'
+    )
+
+def layout(site, title, desc, body_html, canonical_path="/", ld_json=None, body_cls=""):
+    base = site["baseUrl"].rstrip("/")
+    canonical = base + canonical_path
+    ld_tag = f'<script type="application/ld+json">{json.dumps(ld_json, ensure_ascii=False)}</script>' if ld_json else ""
+    b_attr = f' class="{esc(body_cls)}"' if body_cls else ""
+    return f"""<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{esc(title)}</title>
+  <meta name="description" content="{esc(desc)}" />
+  <link rel="canonical" href="{esc(canonical)}" />
+  <meta property="og:title" content="{esc(title)}" />
+  <meta property="og:description" content="{esc(desc)}" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="{esc(canonical)}" />
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>{CSS}</style>
+  {ld_tag}
+</head>
+<body{b_attr}>
+  <header>
+    <div class="wrap head-in">
+      <a href="/" class="brand">{BRAND_LOGO_HTML}<span>{esc(site["name"])} <small>{esc(site["englishName"])}</small></span></a>
+      <nav>
+        <a href="/">리뷰 전체</a>
+        <a href="/about/">편집 원칙</a>
+        <a href="/privacy/">개인정보처리방침</a>
+        <a href="/contact/">제보 · 문의</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">{body_html}</main>
+  <footer>
+    <div class="wrap foot-in">
+      <div><strong>{esc(site["name"])} ({esc(site["englishName"])})</strong> · {esc(site["tagline"])}</div>
+      <div><a href="/about/">편집 원칙</a> · <a href="/privacy/">개인정보처리방침</a> · <a href="/contact/">문의</a></div>
+    </div>
+    <div class="wrap" style="margin-top:8px; font-size:11.5px; color:#a1a1aa;">{esc(site["ftcNotice"])}</div>
+  </footer>
+</body>
+</html>"""
+
+def build():
+    with open(DATA_PATH, encoding="utf-8") as f:
+        data = json.load(f)
+    site = data["site"]
+    cats = {c["id"]: c for c in data["categories"]}
+    products = data["products"]
+
+    if os.path.exists(DIST):
+        shutil.rmtree(DIST)
+    os.makedirs(DIST, exist_ok=True)
+    if os.path.exists(ASSETS_DIR):
+        shutil.copytree(ASSETS_DIR, os.path.join(DIST, "assets"))
+
+    # Featured Hero (first product)
+    feat = products[0]
+    fc = cats.get(feat["category"], {"name": feat["category"]})
+    feat_price_html = render_price_block(feat, mode="hero")
+    feat_img = f'<img src="{esc(feat["imageUrl"])}" alt="{esc(feat["modelName"])}" />' if feat.get("imageUrl") else ""
+    last_sync_short = fmt_checked(site.get("lastPriceSync") or feat.get("priceCheckedAt")) or "매일"
+
+    cat_btns = ['<button class="tab active" onclick="filterCat(\'all\', this)">전체</button>'] + [
+        f'<button class="tab" onclick="filterCat(\'{esc(c["id"])}\', this)">{esc(c["name"])}</button>'
+        for c in data["categories"]
+    ]
+
+    all_tags = ["전체 고민", "재택·작업 효율", "1만원대 가성비", "1인 가구 필수", "겨울 방한"]
+    tag_btns = [
+        f'<button class="tag-chip{" active" if i == 0 else ""}" onclick="filterTag(\'{esc(t)}\', this)">{"#" + esc(t) if i > 0 else esc(t)}</button>'
+        for i, t in enumerate(all_tags)
+    ]
+
+    cards = []
+    for p in products:
+        c = cats.get(p["category"], {"name": p["category"]})
+        price_html = render_price_block(p, mode="card")
+        img_tag = f'<img src="{esc(p["imageUrl"])}" alt="{esc(p["modelName"])}" loading="lazy" />' if p.get("imageUrl") else ""
+        b_type = p.get("badgeType", "pick")
+        b_cls = "vp-strong" if b_type == "strong" else ("vp-cond" if b_type == "cond" else "vp-pick")
+        badge_html = f'<span class="verdict-pill {b_cls}">{esc(p.get("badge", "검증 완료"))}</span>'
+        caution_html = f'<div class="caution-hook">{esc(p["cautionHook"])}</div>' if p.get("cautionHook") else ""
+        tags_str = "|".join(p.get("tags", []))
+        search_txt = f'{p["title"]} {p["brand"]} {p["modelName"]} {p.get("verdict","")} {tags_str}'.lower()
+        cards.append(f"""
+        <article class="card" data-cat="{esc(p["category"])}" data-tags="{esc(tags_str)}" data-search="{esc(search_txt)}">
+          <a href="/p/{esc(p["slug"])}/" class="card-thumb">{img_tag}</a>
+          <div class="card-body">
+            <div class="card-top"><span>{esc(c["name"])} · {esc(p["releaseDate"])}</span>{badge_html}</div>
+            <h2><a href="/p/{esc(p["slug"])}/">{esc(p["title"])}</a></h2>
+            <p class="card-desc">{esc(p.get("verdict", ""))}</p>
+            {caution_html}
+            <div class="card-foot">
+              {price_html}
+              <a href="/p/{esc(p["slug"])}/" class="card-read">분석 보기</a>
+            </div>
+          </div>
+        </article>""")
+
+    index_body = f"""
+    <section class="manifesto">
+      <div style="display:flex; align-items:center; gap:14px;">
+        {MAGPIE_HERO_HTML}
+        <div>
+          <h1>요즘 뜬 신제품, 사도 될 이유보다 <em>망설일 이유</em>부터 찾습니다.</h1>
+          <p>출시 직후 신상의 스펙 · 매체 평가 · 실구매자 불만을 교차 검증해 살 만한 기준만 남깁니다.</p>
+        </div>
+      </div>
+      <div class="stat-strip">
+        <div class="stat-item"><strong>{len(products)}건</strong><span>교차 검증 완료</span></div>
+        <div class="stat-item"><strong>3단계</strong><span>스펙·후기·대안 비교</span></div>
+        <div class="stat-item"><strong>{esc(last_sync_short)}</strong><span>최근 쿠팡가 확인</span></div>
+      </div>
+    </section>
+
+    <section class="hero-sec">
+      <div class="hero-card">
+        <div>
+          <div class="kicker">EDITOR'S PICK · {esc(fc["name"])} · {esc(feat.get("badge", "추천"))}</div>
+          <h2 style="margin:0 0 12px; font-size:25px; line-height:1.35; letter-spacing:-0.03em; font-weight:800;"><a href="/p/{esc(feat["slug"])}/">{esc(feat["title"])}</a></h2>
+          <p class="hero-verdict">{esc(feat.get("verdict", ""))}</p>
+          {f'<div class="caution-hook" style="display:inline-block;">{esc(feat["cautionHook"])}</div>' if feat.get("cautionHook") else ''}
+          <div class="hero-meta" style="align-items:flex-end;">
+            {feat_price_html}
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a href="/p/{esc(feat["slug"])}/" class="btn-primary">전문 분석 읽기 {SVG_ARROW}</a>
+            {f'<a href="{esc(feat["links"]["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline">쿠팡 판매가 확인 {SVG_ARROW}</a>' if feat.get("links",{}).get("coupang") else ''}
+          </div>
+        </div>
+        <a href="/p/{esc(feat["slug"])}/" class="hero-img">{feat_img}</a>
+      </div>
+    </section>
+
+    <section class="bar" style="padding-bottom:10px;">
+      <div class="tabs">{"".join(cat_btns)}</div>
+      <div class="search-box">
+        {SVG_SEARCH}
+        <input id="q" placeholder="제품명 · 브랜드 검색" oninput="applyFilter()" />
+      </div>
+    </section>
+    <div class="tag-bar">
+      <span style="font-size:12px; color:#71717a; font-weight:600; margin-right:4px;">상황별 찾기:</span>
+      {"".join(tag_btns)}
+    </div>
+
+    <section id="grid" class="grid">{"".join(cards)}</section>
+
+    <script>
+      let activeCat = 'all';
+      let activeTag = '전체 고민';
+      function filterCat(cat, btn) {{
+        activeCat = cat;
+        document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+        if (btn) btn.classList.add('active');
+        applyFilter();
+      }}
+      function filterTag(tag, btn) {{
+        activeTag = tag;
+        document.querySelectorAll('.tag-chip').forEach(b => b.classList.remove('active'));
+        if (btn) btn.classList.add('active');
+        applyFilter();
+      }}
+      function applyFilter() {{
+        const q = (document.getElementById('q').value || '').trim().toLowerCase();
+        document.querySelectorAll('#grid .card').forEach(el => {{
+          const okCat = activeCat === 'all' || el.dataset.cat === activeCat;
+          const okTag = activeTag === '전체 고민' || (el.dataset.tags || '').split('|').includes(activeTag);
+          const okQ = !q || el.dataset.search.includes(q);
+          el.style.display = (okCat && okTag && okQ) ? 'flex' : 'none';
+        }});
+      }}
+    </script>"""
+
+    with open(os.path.join(DIST, "index.html"), "w", encoding="utf-8") as f:
+        f.write(layout(site, f'{site["name"]} ({site["englishName"]}) — 신제품 스펙·후기 교차 분석', site["tagline"], index_body, "/"))
+
+    # Product Detail Pages (6-section expert layout)
+    urls = [site["baseUrl"].rstrip("/") + "/"]
+    for p in products:
+        c = cats.get(p["category"], {"name": p["category"]})
+        pdir = os.path.join(DIST, "p", p["slug"])
+        os.makedirs(pdir, exist_ok=True)
+        scores_html = "".join(f'<div class="score-chip">{esc(k)}<strong>{v} / 5.0</strong></div>' for k, v in p.get("scores", {}).items())
+        specs_rows = "".join(f'<tr><th style="width:34%;">{esc(k)}</th><td>{esc(v)}</td></tr>' for k, v in p.get("specs", []))
+        pros_li = "".join(f'<li>{SVG_CHECK}<span>{esc(x)}</span></li>' for x in p.get("buyerPros", []))
+        cons_li = "".join(f'<li>{SVG_MINUS}<span>{esc(x)}</span></li>' for x in p.get("buyerCons", []))
+        chk_li = "".join(f'<li><span class="chk-num">{str(i).zfill(2)}</span><span>{esc(x)}</span></li>' for i, x in enumerate(p.get("checkpoints", []), 1))
+        alt_rows = "".join(f'<tr><td><strong>{esc(a[0])}</strong></td><td style="white-space:nowrap;">{esc(a[1])}</td><td>{esc(a[2])}</td><td>{esc(a[3])}</td></tr>' for a in p.get("alternatives", []))
+
+        links = p.get("links", {})
+        p_checked = fmt_checked(p.get("priceCheckedAt"))
+        p_pct = discount_pct(p.get("msrp"), p.get("coupangPrice"))
+        price_rows = []
+        if links.get("coupang"):
+            rk = '<span class="rocket-tag" style="margin-left:6px;">로켓배송</span>' if p.get("isRocket") else ""
+            msrp_del = f'<span class="price-msrp">{esc(p.get("msrp"))}</span>' if p_pct > 0 else ""
+            pct_tag = f'<span class="discount-pill">{p_pct}%↓</span>' if p_pct > 0 else ""
+            price_rows.append(f'''<div class="price-item">
+              <div class="price-item-left">
+                <div><strong>쿠팡</strong>{rk}</div>
+                <span style="font-size:12px; color:#71717a;">무료배송 · 익일도착 가능{f" · {esc(p_checked)} 확인" if p_checked else ""}</span>
+              </div>
+              <div class="price-item-right">
+                <div style="display:flex; align-items:baseline; gap:6px;">{msrp_del}<strong style="font-size:16px;">{esc(p.get("coupangPrice") or "실시간 확인")}</strong>{pct_tag}</div>
+                <a href="{esc(links["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-primary" style="padding:8px 14px; white-space:nowrap;">최저가 보기 {SVG_ARROW}</a>
+              </div>
+            </div>''')
+        if links.get("naver"):
+            price_rows.append(f'''<div class="price-item">
+              <div class="price-item-left">
+                <div><strong>네이버 쇼핑</strong></div>
+                <span style="font-size:12px; color:#71717a;">스토어별 적립 · 할인 비교</span>
+              </div>
+              <div class="price-item-right">
+                <span style="font-size:14px; color:#52525b;">실시간 비교</span>
+                <a href="{esc(links["naver"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline" style="padding:8px 14px; white-space:nowrap;">가격 비교 {SVG_ARROW}</a>
+              </div>
+            </div>''')
+        if links.get("official"):
+            price_rows.append(f'''<div class="price-item">
+              <div class="price-item-left">
+                <div><strong>공식몰</strong></div>
+                <span style="font-size:12px; color:#71717a;">정품 보증 · 공식 A/S</span>
+              </div>
+              <div class="price-item-right">
+                <strong style="font-size:15px;">{esc(p.get("msrp", "-"))}</strong>
+                <a href="{esc(links["official"])}" target="_blank" rel="nofollow noopener" class="btn-outline" style="padding:8px 14px; white-space:nowrap;">공식몰 {SVG_ARROW}</a>
+              </div>
+            </div>''')
+
+        src_li = "".join(f'<li><a href="{esc(s["url"])}" target="_blank" rel="nofollow noopener" style="text-decoration:underline; color:#3f3f46;">{esc(s["name"])}</a></li>' for s in p.get("sources", []))
+
+        # 1. Top Quick-Buy Price Bar
+        quick_buy_html = ""
+        sticky_bar_html = ""
+        if links.get("coupang"):
+            qb_price = render_price_block(p, mode="hero")
+            quick_buy_html = f'''
+            <div class="quick-buy">
+              {qb_price}
+              <div class="quick-buy-actions">
+                <a href="{esc(links["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-primary">쿠팡 최저가 보기 {SVG_ARROW}</a>
+                <a href="#price-compare" class="btn-outline">판매처 비교</a>
+              </div>
+            </div>'''
+            st_pct = f'<span class="discount-pill">{p_pct}%↓</span>' if p_pct > 0 else ""
+            st_rk = '<span class="rocket-tag">로켓</span>' if p.get("isRocket") else ""
+            sticky_bar_html = f'''
+            <div class="mobile-sticky-bar">
+              <div style="display:flex; flex-direction:column; gap:2px;">
+                <div style="display:flex; align-items:baseline; gap:5px;">
+                  <strong style="font-size:16px;">{esc(p.get("coupangPrice") or p.get("msrp",""))}</strong>{st_pct}{st_rk}
+                </div>
+                <span class="checked-at">{f"{esc(p_checked)} 확인" if p_checked else "쿠팡 실시간가"}</span>
+              </div>
+              <a href="{esc(links["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-primary" style="padding:9px 16px; white-space:nowrap;">쿠팡 최저가 {SVG_ARROW}</a>
+            </div>'''
+
+        # 2. FAQ Section
+        faqs = p.get("faqs") or []
+        faq_section_html = ""
+        if faqs:
+            faq_items = "".join(
+                f'<details class="faq-item"{" open" if idx == 0 else ""}><summary>Q. {esc(q)}</summary><div class="faq-ans">{esc(a)}</div></details>'
+                for idx, (q, a) in enumerate(faqs)
+            )
+            faq_section_html = f'''
+            <h2 class="sec-h">5. 구매 전 자주 묻는 질문 (FAQ)</h2>
+            <div class="faq-list">{faq_items}</div>'''
+
+        # 3. Related Reviews (same category first, up to 3)
+        others = [x for x in products if x["id"] != p["id"]]
+        others.sort(key=lambda x: (0 if x["category"] == p["category"] else 1))
+        rel_cards = []
+        for r in others[:3]:
+            r_pct = discount_pct(r.get("msrp"), r.get("coupangPrice"))
+            r_pct_html = f'<span class="discount-pill">{r_pct}%↓</span>' if r_pct > 0 else ""
+            r_img = f'<img src="{esc(r["imageUrl"])}" alt="{esc(r["modelName"])}" loading="lazy" />' if r.get("imageUrl") else ""
+            rel_cards.append(f'''
+            <a href="/p/{esc(r["slug"])}/" class="rel-card">
+              <div class="rel-thumb">{r_img}</div>
+              <div class="rel-body">
+                <span style="font-size:11px; color:#71717a; font-weight:600;">{esc(cats.get(r["category"], {"name": r["category"]})["name"])}</span>
+                <div class="rel-title">{esc(r["title"])}</div>
+                <div class="rel-price">{esc(r.get("coupangPrice") or r.get("msrp",""))}{r_pct_html}</div>
+              </div>
+            </a>''')
+        related_html = f'''
+        <h2 class="sec-h">함께 비교해 본 검증 신제품</h2>
+        <div class="rel-grid">{"".join(rel_cards)}</div>''' if rel_cards else ""
+
+        detail_body = f"""
+        <article class="article-wrap">
+          <div class="crumb"><a href="/">홈</a> &nbsp;/&nbsp; {esc(c["name"])} &nbsp;/&nbsp; {esc(p["brand"])}</div>
+          <div class="kicker">{esc(c["name"])} · UPDATED {esc(p.get("updatedAt", p["releaseDate"]))}</div>
+          <h1 class="article-title">{esc(p["title"])}</h1>
+          <div class="verdict-box">{MAGPIE_VERDICT_HTML}<div><strong>에디터 결론</strong> — {esc(p.get("verdict", ""))}</div></div>
+          {quick_buy_html}
+          <div class="score-row">{scores_html}</div>
+
+          <div class="top-split">
+            <div class="detail-img">{f'<img src="{esc(p["imageUrl"])}" alt="{esc(p["modelName"])}" />' if p.get("imageUrl") else ''}</div>
+            <div>
+              <h2 style="margin:0 0 10px; font-size:15px; font-weight:800;">핵심 스펙</h2>
+              <table class="clean"><tbody>{specs_rows}</tbody></table>
+            </div>
+          </div>
+
+          <h2 class="sec-h">1. 전문 매체 · 실구매자 후기 교차 분석</h2>
+          <div class="review-prose"><strong>매체 · 리뷰어 평가 요약:</strong> {esc(p.get("mediaSummary", ""))}</div>
+          <div class="pc-grid">
+            <div class="pc-card">
+              <h3 style="color:#15803d;">실사용자 후기 공통 장점</h3>
+              <ul class="pc-list">{pros_li}</ul>
+            </div>
+            <div class="pc-card">
+              <h3 style="color:#b91c1c;">실사용자 후기 공통 아쉬운 점</h3>
+              <ul class="pc-list">{cons_li}</ul>
+            </div>
+          </div>
+          <div class="review-prose" style="background:#fff;">
+            <div><strong>추천 대상:</strong> {esc(p.get("recommendedFor", ""))}</div>
+            <div style="margin-top:6px;"><strong>비추천 대상:</strong> {esc(p.get("notRecommendedFor", ""))}</div>
+          </div>
+
+          <h2 class="sec-h">2. 구매 전 필수 체크포인트</h2>
+          <ul class="chk-list">{chk_li}</ul>
+
+          <h2 class="sec-h">3. 동급 경쟁 모델 비교</h2>
+          <div style="overflow-x:auto; -webkit-overflow-scrolling:touch;">
+            <table class="clean wide">
+              <thead><tr><th>모델</th><th>참고 가격대</th><th>핵심 특징</th><th>추천 용도</th></tr></thead>
+              <tbody>{alt_rows}</tbody>
+            </table>
+          </div>
+
+          <div id="price-compare" class="sec-h-row">
+            <h2>4. 판매처별 가격 비교</h2>
+            <span class="sec-h-note">{f"{esc(p_checked)} 기준 · " if p_checked else ""}쿠팡 가격 실시간 변동 가능</span>
+          </div>
+          <div class="price-list">{"".join(price_rows)}</div>
+
+          {faq_section_html}
+
+          <div class="disclosure">{esc(site["ftcNotice"])}</div>
+          {f'<div style="margin-top:20px; font-size:12.5px; color:#71717a;"><strong>참고 출처:</strong><ul style="margin:6px 0 0; padding-left:18px;">{src_li}</ul></div>' if src_li else ''}
+
+          {related_html}
+        </article>{sticky_bar_html}"""
+
+        product_ld = {
+            "@type": "Product",
+            "name": p["modelName"],
+            "brand": {"@type": "Brand", "name": p["brand"]},
+            "description": p.get("verdict", "")
+        }
+        graph = [product_ld]
+        if faqs:
+            graph.append({
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                    for q, a in faqs
+                ]
+            })
+        ld = {"@context": "https://schema.org", "@graph": graph}
+        canon = f'/p/{p["slug"]}/'
+        urls.append(site["baseUrl"].rstrip("/") + canon)
+        with open(os.path.join(pdir, "index.html"), "w", encoding="utf-8") as f:
+            f.write(layout(site, f'{p["title"]} — {site["name"]}', p.get("verdict", ""), detail_body, canon, ld, body_cls="has-sticky" if sticky_bar_html else ""))
+
+    static_pages = [
+        ("about", "편집 원칙", f'<article class="article-wrap"><div class="kicker">ABOUT NEWPICK</div><h1 class="article-title">뉴픽 편집 원칙</h1><p>뉴픽(NewPick)은 새롭게 출시되거나 주목받는 소비재·IT·생활 신제품의 공식 스펙, 전문 매체 평가, 실사용자 후기를 교차 검증해 구매 전 꼭 필요한 정보만 정리하는 독립 제품 리서치 미디어입니다.</p><p>광고성 찬사를 배제하고, 모든 리뷰에 장점뿐 아니라 단점·구매 전 체크포인트·동급 대안 모델을 함께 제시합니다.</p></article>'),
+        ("privacy", "개인정보처리방침", f'<article class="article-wrap"><div class="kicker">PRIVACY</div><h1 class="article-title">개인정보처리방침</h1><p>뉴픽은 회원가입을 요구하지 않으며 이용자의 개인정보를 직접 수집·저장하지 않습니다. 제휴 링크(쿠팡 파트너스, 네이버 쇼핑커넥트, 링크프라이스 등) 이동 시 해당 외부 플랫폼의 정책이 적용됩니다.</p><p>문의: {esc(site["contactEmail"])}</p></article>'),
+        ("contact", "제보 · 문의", f'<article class="article-wrap"><div class="kicker">CONTACT</div><h1 class="article-title">신제품 제보 및 정정 문의</h1><p>제품 스펙 정정 요청, 신제품 분석 제보, 제휴 문의는 아래 이메일로 연락해 주세요.</p><p><strong>이메일:</strong> <a href="mailto:{esc(site["contactEmail"])}" style="text-decoration:underline;">{esc(site["contactEmail"])}</a></p></article>')
+    ]
+    for slug, label, body in static_pages:
+        sdir = os.path.join(DIST, slug)
+        os.makedirs(sdir, exist_ok=True)
+        urls.append(f'{site["baseUrl"].rstrip("/")}/{slug}/')
+        with open(os.path.join(sdir, "index.html"), "w", encoding="utf-8") as f:
+            f.write(layout(site, f'{label} — {site["name"]}', f'{site["name"]} {label}', body, f'/{slug}/'))
+
+    today = datetime.now().strftime("%Y-%m-%d")
+    sm_items = "\n".join(f"  <url><loc>{esc(u)}</loc><lastmod>{today}</lastmod></url>" for u in urls)
+    with open(os.path.join(DIST, "sitemap.xml"), "w", encoding="utf-8") as f:
+        f.write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sm_items}\n</urlset>\n')
+    with open(os.path.join(DIST, "robots.txt"), "w", encoding="utf-8") as f:
+        f.write(f'User-agent: *\nAllow: /\nSitemap: {site["baseUrl"].rstrip("/")}/sitemap.xml\n')
+
+    print(f"BUILT {len(products)} editorial reviews + {len(static_pages)} trust pages -> {DIST}")
+
+if __name__ == "__main__":
+    build()
