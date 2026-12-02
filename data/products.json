@@ -6,7 +6,7 @@
     "baseUrl": "https://newpick-kr.pages.dev",
     "contactEmail": "inbeomhan4@gmail.com",
     "ftcNotice": "뉴픽의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-02 16:53"
+    "lastPriceSync": "2026-12-02 16:55"
   },
   "categories": [
     {
@@ -44,7 +44,7 @@
       "msrp": "159,000원",
       "coupangPrice": "139,000원",
       "isRocket": true,
-      "imageUrl": "https://ads-partners.coupang.com/image1/i2drKCvmA_shbLh5i1-L6jUms6hhtXKC0y942JfUqSSsPciqjlI4O054DR0mSMkQ0t9Uh3ekUb4s8OtR39cJkYt1g11dz04cil8DsApuDCubg0sk-c8wexHoB9b98an1rQGhOYTHZT4fV6lmd68gi5XOiNEFKtuGNnQYB8-nw8sillUpd06xd0jkxNSQ1BbfbFafUhKDhX_o_rNcLrzmxjPqNLT3cj5ttAOy97307YVDIpEE2wCtMwh4G4KJ4X1zzYLUrDkLd5CstFPPv3Y67HWAgEB1nqOGzFsoltGI1xTMa4RvHcHj7ojs8eiMaXbqNA-veski-lXa4H7rpGDZt4KJjUJQFYn4SzSL-62uczHEA5BbGV502HSbxpKekj0Q3nq4kB2yO2HbNwjToXwc4KF2XHx7FEmzVZAmfkf7qHXSpPKt8C10PpsmXJYlcfbIIhjxcR9wP2dLn0EGSXsD4mmFJF9PlzRekpbpfFYZEska_GLI5E9DbK7lHJSTDg5csKqiCXvVf2WMtlqSNHXur6przsklcWSr2VKjkNmMJ_5FpmUF",
+      "imageUrl": "https://ads-partners.coupang.com/image1/QMiQg8WqjYO20qQeQD8NjD6ZMI06UJz_OSntH1Ipn8jjzWEK8vQeAjmTnngrougnHUKDl5UFkaJxRuSj8aB6fweQNcOsdEyVSOQVFVCKIiXhKZkyjXso17x2fYqJF0WNBCbYwbE7szjDGaTCDdyO5O0z4xo9p6VSEP3pY6M6fkPqObHN3wil8ggaxkjLPQvrYErI6tX1apWV0OqhcPy2nMQCbsJz4VRxT7eJyNxCp1nsRsXV5Cbl-ebpOLLivBL-WvI7Emsl1MlLBAc262pLGJ1Nv5GWfA1yw8KIlndyY_iN7CWw8VptnVKRYVmTY4b_8gYCFDgIu-j6YDOFSDVVQaYKp2aKcEw3CPuno3cm9WJwf6DGjUWgcpHH_lz_5VKGW6foXsX85_cjaJ7J7sxrnR8syNFp9eitGfFUPOL6d-JIl8CAcayYi8qCc8T1VBpimP1nxtF2jbrKGNiSrtV6d78TbCyEUw--4uj0ApSBMRvGqcECncdrkTs7Dyao75V0kPim-Jh5VAkOFrPW_hYbgwkRDWs1CTeAaKb_XIGuTnPwHA==",
       "verdict": "10만원대 예산에서 16인치 대화면 IPS와 USB-C 단일 케이블 연결을 동시에 챙긴 가성비 균형형 모델. 전문 색보정이 아니라면 재택·카페 듀얼모니터로 충분하다.",
       "scores": {
         "가성비": 4.7,
@@ -112,7 +112,7 @@
       "recommendedFor": "재택근무·엑셀·웹리서치·노트북 투잡으로 10만원대 듀얼모니터가 필요한 분",
       "notRecommendedFor": "인쇄·디자인용 정밀 색보정이나 144Hz FPS 게이밍이 목적인 분",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8238773437&itemId=23711594437&vendorItemId=96026893751&traceid=V0-153-8d080851425f813c&requestid=20261202165350084113127035&token=31850C%7CMIXED&pt=0&slot=7",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8238773437&itemId=23711594437&vendorItemId=96026893751&traceid=V0-153-8d080851425f813c&requestid=20261202165531045004070521&token=31850C%7CMIXED&pt=0&slot=7",
         "naver": "https://search.shopping.naver.com/search/all?query=%ED%8F%AC%ED%84%B0%EB%B8%94+%EB%AA%A8%EB%8B%88%ED%84%B0+16%EC%9D%B8%EC%B9%98",
         "official": ""
       },
@@ -132,7 +132,7 @@
       "tags": [
         "재택·작업 효율"
       ],
-      "priceCheckedAt": "2026-12-02 16:53",
+      "priceCheckedAt": "2026-12-02 16:55",
       "faqs": [
         [
           "노트북 USB-C 케이블 하나만 연결해도 화면과 전원이 동시에 들어오나요?",
@@ -161,7 +161,7 @@
       "msrp": "32,000원",
       "coupangPrice": "29,800원",
       "isRocket": true,
-      "imageUrl": "https://ads-partners.coupang.com/image1/eAVC1zwW9kr3g_WveNWEuWjd5xtCg4gy-nII6ZOgxl_QuYBEBfCE1ApWOd20v4AP5qNsnywMuKCgqUlWrDPAE3SQ233z_43zLnVaqjulCA5fkpQ_O6oadwpaivLIUxBSpOBpPzkXe9FuteP3w-HdCDVGyAZns4Pr43ATDxEVMgpyP8VGP9h3px1wII84v0nT2ZYTX2wCddZnntQft_tCCLJ2IzumP36tOIihTKWurzGclPiDQqhRmWknLEHt_c9TKl6NMeK_vjt1AdFCFToiOl9t6htWNca6bRWobLDOAkLjtIiDkvX7mE9MNUQxUlCs2_G4HXadJgaHORlMX5gwfHER7Q5qJIotLmkmQMpUEE2S2Q_CAQeO6P7sc2txB81wwVxldCxpiQ2H1-qUSkeJPOov4CgWQgnKzs10ho2QlPvMw5Cxs3KUtjY4qnXHqiG8HU1Wniybub46PwTljzJTDgDoUF2Ow080zN1SWfxFSpM9Ish2CPJ3T1HJRIqGAWLShvC5HiUOdvic33BatQkgE-OE7jyECb1sBQKm3Eg35gLp1bs=",
+      "imageUrl": "https://ads-partners.coupang.com/image1/Xq112YLnBjHbh-4ZXn_2c-UeDxMlXSmG4nB8nZWhNsFLIRnXqU-VBx5oGAi7ccY05JH4Yp0OKWP7yCmfTK3grhA60UGW1dSR5C6IqrIJ8-yuPCd70B3N4ZRSof2fcsmPX-Envym9aZ6DlCsa-Sbqm9Y3_nmQzcvfR2sgoUtJ4nKFiySarZSYTYiTArKgODJ36VxRkATZVVP3Bgk7U6Wugo_XZluaUq2oL7yf7YS3XPQbn8MRiSQ6UGfsHbesCc3A0WWdN30iN1OmeVioykXc6Mg36fsMR5mPjtum6A8135oVmEhWuhbdk63ev2ldNrztO4tjurrOkO3bC6Qgsk-iqxK4Tg_sPni5Hqd1VDVK2jnJjv3c5LMZ9K6M-j3CMuJEGYZdhGwoqpfhOzXoBOArQuMdDUaH-9iF3DsSNMJp2XpC2gcai77Yx7vJjfuiH_LS31UDeYxE5Sjh1sSo371vBP4YVbqYOOJfiQpwJBz3Vh3P9ZS0orrHRhWN2G-QVFlqtFxUJlu3CjkHuOqgc4O3uaKXWgoB-oY-vS5FW6Q1OchsA4Mg",
       "verdict": "질화갈륨(GaN) 소자로 부피는 절반으로 줄이고 65W PD 출력을 확보해, 울트라북·갤럭시·아이폰을 단 하나의 어댑터로 해결하는 실용 필수템.",
       "scores": {
         "가성비": 4.8,
@@ -224,7 +224,7 @@
       "recommendedFor": "노트북·스마트폰·이어폰 충전기를 하나로 통합하려는 직장인·여행자",
       "notRecommendedFor": "100W 이상 고출력 게이밍 노트북 메인 어댑터 대용",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9377747979&itemId=27838383380&vendorItemId=95483011726&traceid=V0-153-1392dc34c6d813ec&requestid=20261202165352140212432084&token=31850C%7CMIXED&pt=0&slot=8",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9377747979&itemId=27838383380&vendorItemId=95483011726&traceid=V0-153-1392dc34c6d813ec&requestid=20261202165532965135678494&token=31850C%7CMIXED&pt=0&slot=8",
         "naver": "https://search.shopping.naver.com/search/all?query=65W+GaN+3%ED%8F%AC%ED%8A%B8+%EA%B3%A0%EC%86%8D%EC%B6%A9%EC%A0%84%EA%B8%B0",
         "official": ""
       },
@@ -241,7 +241,7 @@
         "재택·작업 효율",
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-02 16:53",
+      "priceCheckedAt": "2026-12-02 16:55",
       "faqs": [
         [
           "3개 포트를 동시에 꽂으면 최대 65W가 그대로 유지되나요?",
@@ -270,7 +270,7 @@
       "msrp": "95,000원",
       "coupangPrice": "94,500원",
       "isRocket": true,
-      "imageUrl": "https://ads-partners.coupang.com/image1/2sYZWq4txIj4lQzx2mGoM232ueE3ukzyJ-s6Qw20RkVxDNM1ekTumG4opGpZ9vPiDgtGx_PB94V_ivmTfqsbbdQ-x5bBNDClUdkwvxb8lzU5dra39rfKQ6t3eHl1uLBoUTwmTu2LHbSofu_SfoV7J3wTBilF0K2ggLvWd6wWQcFeYPzp730KQUzK9t2z9E4sNkyfi16TWKGRiPmmcNc8uSPKRvRuUWGF4PPS0UgAjMVJwbSCEis3tKNIVXOedP7GgmDnffRwUf_dYIQGGo9zPuF6YlnmndlNn5WXqYhS-SiDTG62j4NwQUJ1oN4TT8CIN2_GKJKoCdxvun9IU9XwzVxz9ds5_ZIiP1nTBdeVVE2yDxTm6z70SZLMwIMmsmYB_NWRhMfpa2ISa4-gKw_TLZs558_krTK-hWnaDCXVMjJPIYzNINXwIPVerBKGLVZhGXilvtMVQ6dbZMcOl6Poyx2UBN7p_x1QwlC4Qu-LTZogUmsZIiQni3Mbcju8X3XhrwXN-GzlhGrQbnqPt-i3T_K3pwvWf9SVqQ==",
+      "imageUrl": "https://ads-partners.coupang.com/image1/QxBmBWdxK0J06nHMQ5lGAKa1MhH1rBio9BGbRu6NOE85x57REshkdp6Ews7L4PZGb-B8508jVXXvQGTCI29C9AA51t6ShtnxubnlGkMukGxQagbM1_6h2StUoNFEoJXJvVlF9jkXTDnidEFNS5Jin5Dmq_b8yWXlXSar467Oq1oUJCvVLAWBmOPT2bWiVc6fjj_bjjcPjmqWOBeQbEXkIwBixQnw5Bhr43ZOKZvsAV3RYflhEg2q-jtYxoQX9jXSG2atRGPrCUDykcAKyUVUgRTVK5lgKZblrXtnakQjhZtnbAMTRW19TtpLtZZ5nhzLqQyQG4nqTPklkrFwPmafszklsNygiTAKAV1DMGtFvXqdRGIyS7FxvlE8vtu4tJPIpjHxQrAeX43d1VQjq93U408llanu7DykoLfhvgnnBmY3vXZ6eZoSCUd6UBmFGhM_oxNTiCRj9PJ3MNKRUNBShAAwKa9Q9VbPoQP-6eoHzkFK6DTQpRTpDd_cYCGwd8GwZttANOemYhZHKPc-N62quSKXAg8v9w2H",
       "verdict": "단순 흡입만 되는 미니 청소기의 한계를 '에어건(불어내기)' 노즐로 보완한 실용 모델. 차량 내부와 PC 책상 틈새 관리에 가장 효율적이다.",
       "scores": {
         "가성비": 4.3,
@@ -333,7 +333,7 @@
       "recommendedFor": "차량 내부·책상·키보드·창틀 틈새를 깔끔하게 관리하려는 운전자 및 1인 가구",
       "notRecommendedFor": "거실·방 전체를 청소하는 메인 스틱 청소기 대용",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8436838946&itemId=24401106435&vendorItemId=91434718478&traceid=V0-153-2e400847397cb3ac&clickBeacon=8524d420-ee25-11f1-852b-213c56f8b684%7E3&requestid=20261202165353970263475304&token=31850C%7CMIXED&pt=1&slot=2",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8436838946&itemId=24401106435&vendorItemId=91434718478&traceid=V0-153-2e400847397cb3ac&clickBeacon=c1389eb0-ee25-11f1-bd63-bd1a57edc011%7E3&requestid=20261202165534790119186337&token=31850C%7CMIXED&pt=1&slot=2",
         "naver": "https://search.shopping.naver.com/search/all?query=%EB%AC%B4%EC%84%A0+%EC%B0%A8%EB%9F%89%EC%9A%A9+%ED%95%B8%EB%94%94+%EC%B2%AD%EC%86%8C%EA%B8%B0+%EC%97%90%EC%96%B4%EA%B1%B4",
         "official": ""
       },
@@ -349,7 +349,7 @@
       "tags": [
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-02 16:53",
+      "priceCheckedAt": "2026-12-02 16:55",
       "faqs": [
         [
           "차량 매트에 박힌 모래나 반려동물 털도 잘 빨아들이나요?",
@@ -378,7 +378,7 @@
       "msrp": "9,900원",
       "coupangPrice": "5,900원",
       "isRocket": true,
-      "imageUrl": "https://ads-partners.coupang.com/image1/el1bbC9h6d8iBovIelv8BhWC50GuDT_ZyvCA2K59GHJl4s_oc0Yf-UmAq-g2TtM8QD4kLXfaqSYOGCm_SCtNRoP2-buOSS4RDhYKyZMiSteoe2sACtsDuxb2G-sgJbwOiMy5ki-_thwLC8N7qiLSWyDR89xe_5sDTCG_DoTE_mOpw-FIlsomK9AaZL5W_89dC9yD6WQTYnTH2jHHPbbwBfMPeFvkwKaWxzxa7uSzaSqhxKTdziqEpZKg0IznYreLxAmjAXkcrDwNg9x_gXk7-olRn9vDCqo45ghKV3N_9Y5VSA-4ujGfceM9vnoXFgNdTw8agq3DpNXGOvbrkxpU3NC6PlRodSK7R_ErGbpdEJMhGNjis0M7ZQ6Ql0y0QPoUUcgPB41lM5KjeLYAcEXFw1O8uWJ05O20lNYwfX0y8FnR1HOQLZL4d0-fsriX4-eF1xphek6ZCDCMldHPL-G88siu6j-9SxZ67qba14HnqPfD75IoJ9RsAuH_nG7Oxc0IkRlIGUjGaS7wWdjhuWPfJhnIV_BrUoDoP_AzvPujk47pZIE=",
+      "imageUrl": "https://ads-partners.coupang.com/image1/Hoz7i4VpBbGFSGS-Hv2cl8d72dkJFfCkVkGWsrOjh8IVIlzhXQ8l9pcuBKgnaXkaF-eGw2RwlzXJXPp8hOfvLfL9CLEquFCFoS7tOpQyhh3osl-04kmf4thsMM3vYCKjHqKjKDAk1IeEnwNt0sc_8u-WrhE0TVSyuej2Zf275XCGRQqUV0NQ13Bm9aRHBlF-KfZAkexbxd8WFsP3V7wcYsYHqCAICclbsuwwxdOsPZQMuhULy4o62aZD8hGbXzBp4XJGdQWPKdZofu_cXLsEAehinHfEXbzK566xVTYGIAYa2gy586KoWIkx18ZkMMKKde1elDbzSRktxFLR2NAqTbqiMsSmEj72xzfCsEhIxiyKlc-G-xceuKpn69Xy8mhZvhgpzeQdZT921XVNS8O9EdKFL1EnmHUow2IQmc0ctmsNb-2X8xOFmKRxHqXlUawxTNstTZyI3q-B26tgZBgGbTrZqC8zwlRHj-5XqR5-jPahkus7dDOt5VdagQNFKiV-3DG4WN0VaOawnjPG5QuxnuIFRL-OYdSkGGQ8aYUC5ksR7A==",
       "verdict": "5천원 미만 부담 없는 가격으로 전세·월세집 현관문 틈새 공간을 수납장으로 바꿔주는 대표 생활 가성비 아이템.",
       "scores": {
         "가성비": 4.9,
@@ -431,7 +431,7 @@
       "recommendedFor": "외출 전 차키·마스크·택배칼을 자주 찾는 전·월세 및 1인 가구",
       "notRecommendedFor": "비철제 현관문 사용 세대 또는 2kg 이상 무거운 물건 수납 용도",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9283478479&itemId=27487695127&vendorItemId=94452864499&traceid=V0-153-b7b5bba090785e17&requestid=20261202165355891174175492&token=31850C%7CMIXED&pt=0&slot=8",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9283478479&itemId=27487695127&vendorItemId=94452864499&traceid=V0-153-b7b5bba090785e17&requestid=20261202165536800163536995&token=31850C%7CMIXED&pt=0&slot=8",
         "naver": "https://search.shopping.naver.com/search/all?query=%ED%98%84%EA%B4%80%EB%AC%B8+%EC%9E%90%EC%84%9D+%EC%88%98%EB%82%A9%ED%95%A8",
         "official": ""
       },
@@ -448,7 +448,7 @@
         "1만원대 가성비",
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-02 16:53",
+      "priceCheckedAt": "2026-12-02 16:55",
       "faqs": [
         [
           "우리 집 현관문에도 자석이 단단하게 붙나요?",
@@ -473,7 +473,7 @@
       "msrp": "24,000원",
       "coupangPrice": "19,850원",
       "isRocket": true,
-      "imageUrl": "https://ads-partners.coupang.com/image1/I1yARN1lagGQxxUZI8_s8FiJkwvzIc7ROoKacoY1BGYxXY4ppvETYm-mKpDGJ4yo3wpyFaeTZ7TPOHDJjNYnIswuv-0Ridr5oB0eHQsjrKoK6kQmrtMyrvyyMi8Dkk8ZJApw2tTkNnIaQeQGpYht-wVdbKL6cyzvkrP1pjuLTxtPmK2u_TkqmzEbkPWhSGnwUXXkRVAeBcC9apEVlcChZhlhjeNXG9dwuHbzs_3h3VC2mq5bO9ym-RiDUFASq4EI0Mqvuf_Wi4CXwa5yum1ii1qe6HVXk7mXKQ8ga_wpGmA5AzZm0XhBXqK-8_S2JQDe9GEocnV4z7PVmbCfNCypNpqluaS0ixXSz4iOwdPHL5hf5NcUseo3A59XF08dIjVLHW0rQCiJLazWfKw_XoTENbonLOllCWdJU1sAB-H-ZLbnyYUfIdfjnNIoTslU28EjDlwu6uQAE9EH5LIgCS81JZ7zCn5UFw6QEW9Fra_kbWG-ozLRY4Q3uHU-CybuBgQK-_mEddQi6ktlXfmASAScH12H49Cuofo=",
+      "imageUrl": "https://ads-partners.coupang.com/image1/eGxzru7N11McbdjteAgRg0IZJMHUMdKUEZjokMpVCUQJ7VgFbmAGdn-ETWujpZWq6tl2OV9JEKU7WjNKlF_oXbURW10Xe08GuavAjsuQeZdb7m5-ugFLUg2t5m1QR-z_qC1bZsOHnDwu9bj469OqP9a9GxlTdu6QJYQ2vCcvytSntfBeY_swwrC10IJSNUTJ9qAzSPo0UsLCIXVaChwD-8zbV-TazCMfjC-fOa-cBMt8mm7f2tHBJLo2qwbPJDbjWeZETFksPq5-KJlLtKt3URL8V3wG4ksUlRSTqkKCXsQvfeerm6ZFx1-agSeJfdMa3MrDziWPM0LCsFVumnZFFQ2M5EFtLVM1OtdyKbU_kPBY6m_V__Tlz4jPgPiwZBQTM5yulcSK4azjy-8EwIg2hFHdhJKdMivD0sZTBJeZsRJONCTx626MoUksskCUH-nvPXAUZ0XIB022XQ6Ukqs4LluZpV8Zu51Jz6nXEEdVWmQxH2SOdmHWiVLzYI_Jq_fcGr6UfJmJpebmI19DgTatBfp-Z02xlw==",
       "verdict": "쉐이커 세척의 귀찮음을 없앤 파우치형 + 당류 1~2g대 저당 설계로, 바쁜 출근길이나 야간 근무 중 식사 대용으로 실용성이 높다.",
       "scores": {
         "간편성": 4.9,
@@ -532,7 +532,7 @@
       "recommendedFor": "아침 거르기 쉬운 직장인, 야간·외근 중 간편하고 든든한 한 끼가 필요한 분",
       "notRecommendedFor": "1회당 최저 단가만 따지는 대용량 헬스 보충제 사용자",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9357287426&itemId=27762149308&vendorItemId=94722805709&traceid=V0-153-4f045259a7fccf49&clickBeacon=87b80220-ee25-11f1-a7b4-a1e93d16b4b3%7E3&requestid=20261202165358248219386907&token=31850C%7CMIXED&pt=1&slot=4",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9357287426&itemId=27762149308&vendorItemId=94722805709&traceid=V0-153-4f045259a7fccf49&clickBeacon=c38d3d10-ee25-11f1-a31c-9b11e76c1ed3%7E3&requestid=20261202165538659196985553&token=31850C%7CMIXED&pt=1&slot=4",
         "naver": "https://search.shopping.naver.com/search/all?query=%EC%A0%80%EB%8B%B9+%EB%8B%A8%EB%B0%B1%EC%A7%88+%EC%89%90%EC%9D%B4%ED%81%AC+%ED%8C%8C%EC%9A%B0%EC%B9%98",
         "official": ""
       },
@@ -549,7 +549,7 @@
         "재택·작업 효율",
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-02 16:53",
+      "priceCheckedAt": "2026-12-02 16:55",
       "faqs": [
         [
           "우유 대신 물만 넣어도 비리지 않고 잘 섞이나요?",
@@ -574,7 +574,7 @@
       "msrp": "39,900원",
       "coupangPrice": "36,800원",
       "isRocket": true,
-      "imageUrl": "https://ads-partners.coupang.com/image1/zBt7EuFWt7xudF_6zGgm3p3z1dHCaaSM4bnrKoxZugqjwFH_uxABlOefKbqnj3vqsokFEJj-a4KO27Y8MVL1GSXlGaD70eSngYwYypgzCuPIBnauHaSSqaYht-E_qNPtCfDMsLlBK7eQFAMytnuTR-BCD5JPZQWiJURYTTyuU8QaLpfCkXkNHicEYPbvqXMI5cmZEDMNSkG0yoqc_Lot3nOo6duOGLC80f0w971MvPZ_AHvbShyS45y-LN3gXbKtFNqIONlAoFyFqxStU2jxGxhe8I3rjiEWZJOQIOJbDSxpFyab_b9shxBNo94UAMIsxrN45F9Ytw3VeXTfPaygzEPT7qSk15ZMIpr9hzeQXQRPfl3LQtWq6uo3gp_exe5mJ6aBCg3-w0xTriorUo9QlGO8lUbq4CHvLkFCQZ4DtUY9w7l8VKiTpLKccABivLmjrS8_gGXOji3IEvwXZAR_uHq4-STIRBNRCVAqUTajUFs4_wNrdVmkdhLA7NBhVoxRnw20F3gq4x2RuP4PdIYEX_v-Jkw=",
+      "imageUrl": "https://ads-partners.coupang.com/image1/dqwyiiGdKrZGc2D9dq7rAry12O04sLReYPZgK0_oCmliLiDpUGmoqUKqdGlvH2fiVfd5dPmL7fXTMSRkc2qzZewPyI-Fs9-h8FoYaaSeqWPP8GG1wPyBxJMXqQMVkNe8BPz4uvYCZ1TrotkdwzjQlFxztQtHxQr61sKhDdA3lx-IZ_-0Io6PWfHdyeWJ3jUmT2R-ToGLPHJLS-2iZ07eJFC2nLMKQtsDrhHqKdLVChmle9H-52-LWT6HsbxUJxKPreeUA_zuG1_hDsSKk7MH7Qcb63ftj79ubxDBvHZx3-vVjljwrYv8OiF10dBk6hSwhwtfz-40UbBCMnVSz2ttReVwfxPNth6pjLAKzddB3vyyc1CjSKLJMcrBQuHa_e0ksCzYuJBnYizM1G8kw3rurCsKD-QFMbhjGjktFX2qfVoDOa5XzD6sDdP_D9JKU8f3I1fmPtCmKqQ8UTjNtfyivOCRHwlS8Vyz18Use2nH6sjNnpv7w3tA0HezA5yH34ruKbiqvUehwCYB-6KzLZgLf75f",
       "verdict": "하나를 둘로 쪼개 양손에 쥘 수 있는 마그네틱 분리 구조가 핵심. 일회용 핫팩을 매일 쓰는 야외·야간 근무자라면 한 달 만에 본전을 뽑는다.",
       "scores": {
         "실용성": 4.7,
@@ -633,7 +633,7 @@
       "recommendedFor": "겨울철 출퇴근·야간 이동·야외 대기가 잦아 양손 보온이 필요한 분",
       "notRecommendedFor": "하루 12시간 이상 충전 없이 초장시간 발열이 필요한 극한 야외 작업",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9196345662&itemId=27146244203&vendorItemId=94114100290&traceid=V0-153-ba096fdda1826649&requestid=20261202165400225307668758&token=31850C%7CMIXED&pt=0&slot=7",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9196345662&itemId=27146244203&vendorItemId=94114100290&traceid=V0-153-ba096fdda1826649&requestid=20261202165540494004072723&token=31850C%7CMIXED&pt=0&slot=7",
         "naver": "https://search.shopping.naver.com/search/all?query=%EB%A7%88%EA%B7%B8%EB%84%A4%ED%8B%B1+%EB%B6%84%EB%A6%AC%ED%98%95+%EC%B6%A9%EC%A0%84%EC%8B%9D+%EC%86%90%EB%82%9C%EB%A1%9C",
         "official": ""
       },
@@ -649,7 +649,7 @@
       "tags": [
         "겨울 방한"
       ],
-      "priceCheckedAt": "2026-12-02 16:54",
+      "priceCheckedAt": "2026-12-02 16:55",
       "faqs": [
         [
           "양쪽 분리했을 때 각각 몇 시간 정도 따뜻한가요?",
