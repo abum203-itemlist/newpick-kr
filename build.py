@@ -614,12 +614,14 @@ def render_price_block(p, mode="card"):
     msrp = p.get("msrp", "")
     pct = discount_pct(msrp, p.get("coupangPrice"))
     checked = fmt_checked(p.get("priceCheckedAt"))
+    # On cards, show clean date-only ("12.02 확인") to avoid repetitive minute stamps; hero/detail keep full time
+    checked_disp = checked[:5] if (mode == "card" and len(checked) >= 5) else checked
     rk_label = "로켓배송" if mode == "hero" else "로켓"
     rk = f'<span class="rocket-tag">{rk_label}</span>' if p.get("isRocket") else ""
     now_cls = "price-now hero-lg" if mode == "hero" else "price-now"
     msrp_html = f'<span class="price-msrp">{esc(msrp)}</span>' if pct > 0 else ""
     pct_html = f'<span class="discount-pill">{pct}%↓</span>' if pct > 0 else ""
-    chk_html = f'<span class="checked-at">{esc(checked)} 확인</span>' if checked else ""
+    chk_html = f'<span class="checked-at">{esc(checked_disp)} 확인</span>' if checked_disp else ""
     return (
         f'<div class="price-block">'
         f'<div class="price-line">{msrp_html}<strong class="{now_cls}">{esc(cp)}</strong>{pct_html}{rk}</div>'
@@ -704,7 +706,7 @@ def build():
     ]
 
     cards = []
-    for p in products:
+    for idx, p in enumerate(products):
         c = cats.get(p["category"], {"name": p["category"]})
         price_html = render_price_block(p, mode="card")
         img_tag = f'<img src="{esc(p["imageUrl"])}" alt="{esc(p["modelName"])}" loading="lazy" />' if p.get("imageUrl") else ""
@@ -714,8 +716,9 @@ def build():
         caution_html = f'<div class="caution-hook">{esc(p["cautionHook"])}</div>' if p.get("cautionHook") else ""
         tags_str = "|".join(p.get("tags", []))
         search_txt = f'{p["title"]} {p["brand"]} {p["modelName"]} {p.get("verdict","")} {tags_str}'.lower()
+        hero_attr = ' data-hero="1" style="display:none;"' if idx == 0 else ''
         cards.append(f"""
-        <article class="card" data-cat="{esc(p["category"])}" data-tags="{esc(tags_str)}" data-search="{esc(search_txt)}">
+        <article class="card"{hero_attr} data-cat="{esc(p["category"])}" data-tags="{esc(tags_str)}" data-search="{esc(search_txt)}">
           <a href="/p/{esc(p["slug"])}/" class="card-thumb">{img_tag}</a>
           <div class="card-body">
             <div class="card-top"><span>{esc(c["name"])} · {esc(p["releaseDate"])}</span>{badge_html}</div>
@@ -795,7 +798,12 @@ def build():
       }}
       function applyFilter() {{
         const q = (document.getElementById('q').value || '').trim().toLowerCase();
+        const isDefault = activeCat === 'all' && activeTag === '전체 고민' && !q;
         document.querySelectorAll('#grid .card').forEach(el => {{
+          if (isDefault && el.dataset.hero === '1') {{
+            el.style.display = 'none';
+            return;
+          }}
           const okCat = activeCat === 'all' || el.dataset.cat === activeCat;
           const okTag = activeTag === '전체 고민' || (el.dataset.tags || '').split('|').includes(activeTag);
           const okQ = !q || el.dataset.search.includes(q);
@@ -818,7 +826,10 @@ def build():
         pros_li = "".join(f'<li>{SVG_CHECK}<span>{esc(x)}</span></li>' for x in p.get("buyerPros", []))
         cons_li = "".join(f'<li>{SVG_MINUS}<span>{esc(x)}</span></li>' for x in p.get("buyerCons", []))
         chk_li = "".join(f'<li><span class="chk-num">{str(i).zfill(2)}</span><span>{esc(x)}</span></li>' for i, x in enumerate(p.get("checkpoints", []), 1))
-        alt_rows = "".join(f'<tr><td><strong>{esc(a[0])}</strong></td><td style="white-space:nowrap;">{esc(a[1])}</td><td>{esc(a[2])}</td><td>{esc(a[3])}</td></tr>' for a in p.get("alternatives", []))
+        alt_rows = "".join(
+            f'<tr><td><strong>{esc(a[0])}</strong></td><td style="white-space:nowrap;">{esc((p.get("coupangPrice") or a[1]) if "본 제품" in str(a[0]) else a[1])}</td><td>{esc(a[2])}</td><td>{esc(a[3])}</td></tr>'
+            for a in p.get("alternatives", [])
+        )
 
         links = p.get("links", {})
         p_checked = fmt_checked(p.get("priceCheckedAt"))
@@ -875,6 +886,7 @@ def build():
                 <a href="{esc(links["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-primary">쿠팡 최저가 보기 {SVG_ARROW}</a>
                 <a href="#price-compare" class="btn-outline">판매처 비교</a>
               </div>
+              <div style="width:100%; font-size:11px; color:#a1a1aa; border-top:1px solid #f4f4f5; padding-top:8px; margin-top:2px;">쿠팡 파트너스 활동으로 소정의 수수료를 제공받을 수 있으며, 가격은 실시간 변동됩니다.</div>
             </div>'''
             st_pct = f'<span class="discount-pill">{p_pct}%↓</span>' if p_pct > 0 else ""
             st_rk = '<span class="rocket-tag">로켓</span>' if p.get("isRocket") else ""
