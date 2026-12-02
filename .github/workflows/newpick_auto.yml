@@ -41,8 +41,10 @@ jobs:
           COUPANG_MAX_PER_RUN: "35"
         run: python coupang_sync.py
 
-      - name: Build static site
-        run: python build.py
+      - name: Build static site & SNS copy drafts
+        run: |
+          python build.py
+          python social_drafts.py
 
       - name: Deploy to Cloudflare Pages (newpick-kr)
         uses: cloudflare/wrangler-action@v3
