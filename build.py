@@ -877,7 +877,7 @@ def build():
         const q = raw.replace(/^#/, '');
         const isDefault = activeCat === 'all' && activeTag === '전체 고민' && !q;
         const heroEl = document.getElementById('heroSec');
-        if (heroEl) heroEl.style.display = q ? 'none' : '';
+        if (heroEl) heroEl.style.display = isDefault ? '' : 'none';
         const isNum = /^\d+$/.test(q);
         document.querySelectorAll('#grid .card').forEach(el => {{
           if (isDefault && el.dataset.hero === '1') {{
