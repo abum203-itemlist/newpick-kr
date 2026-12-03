@@ -87,9 +87,15 @@ def run():
         model = (draft.get("modelName") or item.get("modelName") or "").strip()
         title = (draft.get("title") or item.get("title") or "").strip()
         brand = (draft.get("brand") or item.get("brand") or "").strip()
-        if not model or not title:
-            print(f"[SKIP] {item.get('id')}: missing modelName/title")
+        verdict = (draft.get("verdict") or "").strip()
+        pros = draft.get("buyerPros") or []
+        cons = draft.get("buyerCons") or []
+        if not model or not title or len(verdict) < 15 or len(pros) < 2 or len(cons) < 2:
+            print(f"[SKIP-INCOMPLETE] {item.get('id')}: missing verdict/pros/cons")
             continue
+        raw_msrp = (draft.get("msrp") or item.get("msrp") or "").strip()
+        if raw_msrp.isdigit():
+            raw_msrp = f"{int(raw_msrp):,}원"
         if norm_key(model) in existing_models:
             print(f"[DUP] {item.get('id')} ({model}): already in products.json")
             try:
@@ -120,7 +126,7 @@ def run():
             "coupangKeyword": kw,
             "releaseDate": today,
             "updatedAt": today,
-            "msrp": (draft.get("msrp") or item.get("msrp") or "").strip(),
+            "msrp": raw_msrp,
             "coupangPrice": "",
             "isRocket": False,
             "imageUrl": "",

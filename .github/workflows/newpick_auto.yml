@@ -2,10 +2,10 @@ name: NewPick Auto Sync & Deploy
 
 on:
   schedule:
-    # 08:00, 13:00, 17:00 KST (UTC+9)
-    - cron: "0 23 * * *"
-    - cron: "0 4 * * *"
-    - cron: "0 8 * * *"
+    # 08:17, 13:17, 17:17 KST (offset from :00 to avoid GitHub Actions top-of-hour cron drops)
+    - cron: "17 23 * * *"
+    - cron: "17 4 * * *"
+    - cron: "17 8 * * *"
   workflow_dispatch:
   push:
     branches: ["main"]
