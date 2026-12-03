@@ -32,6 +32,9 @@ CSS = """
 * { box-sizing: border-box; }
 body {
   margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
   font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Malgun Gothic", sans-serif;
   background: var(--bg);
   color: var(--ink);
@@ -39,6 +42,7 @@ body {
   word-break: keep-all;
   -webkit-font-smoothing: antialiased;
 }
+main { flex: 1; width: 100%; }
 a { color: inherit; text-decoration: none; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
 header {
