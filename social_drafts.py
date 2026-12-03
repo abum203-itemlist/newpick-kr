@@ -35,6 +35,9 @@ def build_drafts():
     cards_html = []
     for idx, p in enumerate(data.get("products", [])):
         url = f"{base}/p/{p['slug']}/"
+        num_m = re.search(r"(\d+)", p["id"])
+        code3 = num_m.group(1).zfill(3) if num_m else p["id"]
+        short_url = f"{base}/{code3}"
         cp = p.get("coupangPrice") or p.get("msrp", "")
         msrp = p.get("msrp", "")
         pct = disc_pct(msrp, p.get("coupangPrice"))
@@ -45,25 +48,39 @@ def build_drafts():
         pros_lines = "\n".join(f"- {x}" for x in pros[:3])
         caution = p.get("cautionHook") or (cons[0] if cons else "")
 
-        # 1. Threads (Hook body without link + 1st comment link)
+        # 1. Threads & Facebook (Hook body without link + 1st comment short link)
         threads_body = (
-            f"[{p['brand']} {p['modelName']}] 사기 전에 단점부터 체크하세요.\n\n"
+            f"[#{code3} {p['brand']} {p['modelName']}] 사기 전에 단점부터 체크하세요.\n\n"
             f"{caution}\n\n"
             f"실구매 후기에서 제일 많이 나온 아쉬운 점:\n{cons_lines}\n\n"
             f"현재 {price_line}\n"
-            f"상세 스펙·동급 비교·체크포인트는 첫 번째 댓글에 정리해 뒀어요."
+            f"상세 스펙·동급 비교·실시간 최저가는 첫 번째 댓글에 정리해 뒀어요."
         )
-        threads_comment = f"스펙·실구매 장단점·실시간 최저가 비교 👉 {url}"
+        threads_comment = f"스펙·단점·판매처별 최저가 비교 👉 {short_url}"
 
-        # 2. X (Twitter)
-        x_post = (
-            f"{p['brand']} {p['modelName']} 결제 전 체크\n"
-            f"• {caution}\n"
-            f"• {price_line}\n\n"
-            f"단점·동급 대안 비교 👇\n{url}\n#뉴픽 #신제품리뷰"
+        # 2. Instagram & TikTok Card News (No clickable link -> Profile link + number code)
+        insta_tiktok = (
+            f"[카드뉴스 캡션 — 인스타 · 틱톡 공용]\n"
+            f"{p['brand']} {p['modelName']} 사기 전 단점 3줄 요약 👇\n\n"
+            f"⚠ {caution}\n"
+            f"{cons_lines}\n\n"
+            f"📌 상세 스펙·최저가 확인 방법\n"
+            f"👉 프로필 링크(뉴픽) 접속 → 검색창에 [{code3}] 입력!\n"
+            f"(틱톡에서 링크 안 보이면 네이버/구글에 '뉴픽' 검색 → {code3})\n\n"
+            f"#뉴픽 #내돈내산검증 #신제품리뷰 #{p['brand'].split()[0]}"
         )
 
-        # 3. Naver Blog (700-char safe summary + link to NewPick)
+        # 3. Pinterest (Direct destination URL + visual description)
+        pinterest_post = (
+            f"핀 제목: {p['brand']} {p['modelName']} 장단점 · 구매 전 체크리스트 (#{code3})\n"
+            f"목적지 URL: {url}\n\n"
+            f"설명:\n{p.get('verdict', '')}\n"
+            f"• 핵심 주의: {caution}\n"
+            f"• 참고 가격: {price_line}\n"
+            f"실구매 후기 기반 장단점과 판매처별 가격 비교를 뉴픽에서 확인하세요."
+        )
+
+        # 4. Naver Blog (700-char safe summary + bridge link to NewPick)
         blog_post = (
             f"제목: {p['brand']} {p['modelName']} 솔직 단점 정리 — 사기 전 꼭 볼 3가지\n\n"
             f"출시 직후 홍보 글만 보고 결제하기 전에, 스펙과 실구매자 불만부터 교차 정리해 봤습니다.\n\n"
@@ -71,30 +88,37 @@ def build_drafts():
             f"■ 실구매자 공통 장점\n{pros_lines}\n\n"
             f"■ 실구매자 공통 아쉬운 점\n{cons_lines}\n\n"
             f"■ 참고 가격 ({p.get('priceCheckedAt', '최근')} 확인)\n{price_line}\n\n"
-            f"■ 전체 스펙표 · 동급 경쟁 모델 비교 · 구매 전 FAQ\n"
-            f"아래 뉴픽(NewPick) 상세 리포트에서 실시간 가격과 함께 한눈에 확인하실 수 있습니다.\n{url}"
+            f"■ 전체 스펙표 · 동급 경쟁 모델 비교 · 판매처별 최저가\n"
+            f"아래 뉴픽(NewPick) 상세 리포트에서 한눈에 확인하실 수 있습니다.\n{url}"
         )
 
         cards_html.append(f"""
         <section class="card">
           <div class="head">
-            <h2>{esc(p['id'])} · {esc(p['brand'])} {esc(p['modelName'])}</h2>
-            <a href="{esc(url)}" target="_blank">상세 페이지 ↗</a>
+            <h2>#{esc(code3)} ({esc(p['id'])}) · {esc(p['brand'])} {esc(p['modelName'])}</h2>
+            <div>
+              <a href="{esc(short_url)}" target="_blank" style="margin-right:10px;">단축주소 /{esc(code3)} ↗</a>
+              <a href="{esc(url)}" target="_blank">상세 페이지 ↗</a>
+            </div>
           </div>
           <div class="grid">
             <div class="box">
-              <div class="bar"><strong>스레드 본문 (링크 제외)</strong><button onclick="copyEl('th-b-{idx}', this)">복사</button></div>
-              <textarea id="th-b-{idx}" rows="9" readonly>{esc(threads_body)}</textarea>
-              <div class="bar" style="margin-top:8px;"><strong>스레드 첫 댓글 (링크)</strong><button onclick="copyEl('th-c-{idx}', this)">복사</button></div>
+              <div class="bar"><strong>스레드 · 페북 본문 (링크 제외)</strong><button onclick="copyEl('th-b-{idx}', this)">복사</button></div>
+              <textarea id="th-b-{idx}" rows="8" readonly>{esc(threads_body)}</textarea>
+              <div class="bar" style="margin-top:8px;"><strong>첫 댓글용 뉴픽 단축링크</strong><button onclick="copyEl('th-c-{idx}', this)">복사</button></div>
               <textarea id="th-c-{idx}" rows="2" readonly>{esc(threads_comment)}</textarea>
             </div>
             <div class="box">
-              <div class="bar"><strong>X (트위터)</strong><button onclick="copyEl('x-{idx}', this)">복사</button></div>
-              <textarea id="x-{idx}" rows="12" readonly>{esc(x_post)}</textarea>
+              <div class="bar"><strong>인스타 · 틱톡 카드뉴스 (번호 #{esc(code3)} 안내)</strong><button onclick="copyEl('ig-{idx}', this)">복사</button></div>
+              <textarea id="ig-{idx}" rows="11" readonly>{esc(insta_tiktok)}</textarea>
             </div>
             <div class="box">
-              <div class="bar"><strong>네이버 블로그 (저품질 회피 요약형)</strong><button onclick="copyEl('bl-{idx}', this)">복사</button></div>
-              <textarea id="bl-{idx}" rows="12" readonly>{esc(blog_post)}</textarea>
+              <div class="bar"><strong>핀터레스트 (직접 URL 연결)</strong><button onclick="copyEl('pin-{idx}', this)">복사</button></div>
+              <textarea id="pin-{idx}" rows="11" readonly>{esc(pinterest_post)}</textarea>
+            </div>
+            <div class="box">
+              <div class="bar"><strong>네이버 블로그 (저품질 회피 브릿지)</strong><button onclick="copyEl('bl-{idx}', this)">복사</button></div>
+              <textarea id="bl-{idx}" rows="11" readonly>{esc(blog_post)}</textarea>
             </div>
           </div>
         </section>""")
@@ -115,7 +139,7 @@ def build_drafts():
     .head {{ display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:12px; flex-wrap:wrap; }}
     .head h2 {{ margin:0; font-size:16px; }}
     .head a {{ font-size:12px; font-weight:700; color:#0f766e; text-decoration:none; }}
-    .grid {{ display:grid; grid-template-columns:repeat(3, 1fr); gap:12px; }}
+    .grid {{ display:grid; grid-template-columns:repeat(2, 1fr); gap:12px; }}
     .box {{ display:flex; flex-direction:column; }}
     .bar {{ display:flex; justify-content:space-between; align-items:center; margin-bottom:6px; font-size:12px; }}
     button {{ background:#111; color:#fff; border:none; border-radius:6px; padding:4px 10px; font-size:11.5px; font-weight:700; cursor:pointer; }}

@@ -324,6 +324,18 @@ nav a:hover { color: var(--ink); }
   font-size: 14px;
 }
 .card-read { font-size: 12px; font-weight: 700; color: var(--accent); white-space: nowrap; }
+.num-pill {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--ink);
+  background: #f4f4f5;
+  border: 1px solid #d4d4d8;
+  border-radius: 4px;
+  padding: 1px 6px;
+  margin-right: 5px;
+  letter-spacing: 0.02em;
+}
 .card-links {
   display: flex;
   flex-wrap: wrap;
@@ -768,14 +780,17 @@ def build():
         badge_html = f'<span class="verdict-pill {b_cls}">{esc(p.get("badge", "검증 완료"))}</span>'
         caution_html = f'<div class="caution-hook">{esc(p["cautionHook"])}</div>' if p.get("cautionHook") else ""
         tags_str = "|".join(p.get("tags", []))
-        search_txt = f'{p["title"]} {p["brand"]} {p["modelName"]} {p.get("verdict","")} {tags_str}'.lower()
+        num_m = re.search(r"(\d+)", p["id"])
+        code3 = num_m.group(1).zfill(3) if num_m else p["id"]
+        code_int = str(int(num_m.group(1))) if num_m else code3
+        search_txt = f'#{code3} {code3} {code_int} {p["id"]} {p["title"]} {p["brand"]} {p["modelName"]} {p.get("verdict","")} {tags_str}'.lower()
         hero_attr = ' data-hero="1" style="display:none;"' if p["id"] == feat["id"] else ''
         card_links_html = render_card_links(p)
         cards.append(f"""
-        <article class="card"{hero_attr} data-cat="{esc(p["category"])}" data-tags="{esc(tags_str)}" data-search="{esc(search_txt)}">
+        <article class="card"{hero_attr} data-code="{esc(code3)}" data-code-int="{esc(code_int)}" data-url="/p/{esc(p["slug"])}/" data-cat="{esc(p["category"])}" data-tags="{esc(tags_str)}" data-search="{esc(search_txt)}">
           <a href="/p/{esc(p["slug"])}/" class="card-thumb">{img_tag}</a>
           <div class="card-body">
-            <div class="card-top"><span>{esc(c["name"])} · {esc(p["releaseDate"])}</span>{badge_html}</div>
+            <div class="card-top"><span><span class="num-pill">#{esc(code3)}</span>{esc(c["name"])} · {esc(p["releaseDate"])}</span>{badge_html}</div>
             <h2><a href="/p/{esc(p["slug"])}/">{esc(p["title"])}</a></h2>
             <p class="card-desc">{esc(p.get("verdict", ""))}</p>
             {caution_html}
@@ -786,6 +801,9 @@ def build():
             {card_links_html}
           </div>
         </article>""")
+
+    feat_num_m = re.search(r"(\d+)", feat["id"])
+    feat_code3 = feat_num_m.group(1).zfill(3) if feat_num_m else feat["id"]
 
     index_body = f"""
     <section class="manifesto">
@@ -803,10 +821,22 @@ def build():
       </div>
     </section>
 
-    <section class="hero-sec">
+    <section class="bar" style="padding-bottom:10px; margin-top:4px;">
+      <div class="tabs">{"".join(cat_btns)}</div>
+      <div class="search-box">
+        {SVG_SEARCH}
+        <input id="q" placeholder="번호(예: 008) · 제품명 · 브랜드 검색" oninput="applyFilter()" onkeydown="if(event.key==='Enter')openExactMatch()" />
+      </div>
+    </section>
+    <div class="tag-bar">
+      <span style="font-size:12px; color:#71717a; font-weight:600; margin-right:4px;">상황별 찾기:</span>
+      {"".join(tag_btns)}
+    </div>
+
+    <section id="heroSec" class="hero-sec">
       <div class="hero-card">
         <div>
-          <div class="kicker">EDITOR'S PICK · {esc(fc["name"])} · {esc(feat.get("badge", "추천"))}</div>
+          <div class="kicker">EDITOR'S PICK · #{esc(feat_code3)} · {esc(fc["name"])} · {esc(feat.get("badge", "추천"))}</div>
           <h2 style="margin:0 0 12px; font-size:25px; line-height:1.35; letter-spacing:-0.03em; font-weight:800;"><a href="/p/{esc(feat["slug"])}/">{esc(feat["title"])}</a></h2>
           <p class="hero-verdict">{esc(feat.get("verdict", ""))}</p>
           {f'<div class="caution-hook" style="display:inline-block;">{esc(feat["cautionHook"])}</div>' if feat.get("cautionHook") else ''}
@@ -823,19 +853,7 @@ def build():
         <a href="/p/{esc(feat["slug"])}/" class="hero-img">{feat_img}</a>
       </div>
     </section>
-
-    <section class="bar" style="padding-bottom:10px;">
-      <div class="tabs">{"".join(cat_btns)}</div>
-      <div class="search-box">
-        {SVG_SEARCH}
-        <input id="q" placeholder="제품명 · 브랜드 검색" oninput="applyFilter()" />
-      </div>
-    </section>
-    <div class="tag-bar">
-      <span style="font-size:12px; color:#71717a; font-weight:600; margin-right:4px;">상황별 찾기:</span>
-      {"".join(tag_btns)}
-    </div>
-    <div style="font-size:11.5px; color:#a1a1aa; margin:-10px 0 14px;">페이지 내 제휴 링크를 통해 구매 시 소정의 수수료를 제공받을 수 있으며, 판매가는 실시간 변동됩니다.</div>
+    <div style="font-size:11.5px; color:#a1a1aa; margin:-4px 0 14px;">페이지 내 제휴 링크를 통해 구매 시 소정의 수수료를 제공받을 수 있으며, 판매가는 실시간 변동됩니다.</div>
 
     <section id="grid" class="grid">{"".join(cards)}</section>
 
@@ -855,8 +873,12 @@ def build():
         applyFilter();
       }}
       function applyFilter() {{
-        const q = (document.getElementById('q').value || '').trim().toLowerCase();
+        const raw = (document.getElementById('q').value || '').trim().toLowerCase();
+        const q = raw.replace(/^#/, '');
         const isDefault = activeCat === 'all' && activeTag === '전체 고민' && !q;
+        const heroEl = document.getElementById('heroSec');
+        if (heroEl) heroEl.style.display = q ? 'none' : '';
+        const isNum = /^\d+$/.test(q);
         document.querySelectorAll('#grid .card').forEach(el => {{
           if (isDefault && el.dataset.hero === '1') {{
             el.style.display = 'none';
@@ -864,10 +886,23 @@ def build():
           }}
           const okCat = activeCat === 'all' || el.dataset.cat === activeCat;
           const okTag = activeTag === '전체 고민' || (el.dataset.tags || '').split('|').includes(activeTag);
-          const okQ = !q || el.dataset.search.includes(q);
+          const okQ = !q || (isNum ? (el.dataset.code === q.padStart(3, '0') || el.dataset.codeInt === String(parseInt(q, 10))) : el.dataset.search.includes(q));
           el.style.display = (okCat && okTag && okQ) ? 'flex' : 'none';
         }});
       }}
+      function openExactMatch() {{
+        const visible = Array.from(document.querySelectorAll('#grid .card')).filter(el => el.style.display !== 'none');
+        if (visible.length === 1 && visible[0].dataset.url) {{
+          window.location.href = visible[0].dataset.url;
+        }}
+      }}
+      (function() {{
+        const p = new URLSearchParams(window.location.search).get('q');
+        if (p) {{
+          document.getElementById('q').value = p;
+          applyFilter();
+        }}
+      }})();
     </script>"""
 
     with open(os.path.join(DIST, "index.html"), "w", encoding="utf-8") as f:
@@ -1106,6 +1141,27 @@ def build():
         urls.append(site["baseUrl"].rstrip("/") + canon)
         with open(os.path.join(pdir, "index.html"), "w", encoding="utf-8") as f:
             f.write(layout(site, f'{p["title"]} — {site["name"]}', p.get("verdict", ""), detail_body, canon, ld, body_cls="has-sticky" if sticky_bar_html else ""))
+
+        # Short numeric redirect pages (/008/ and /8/) for SNS links
+        num_m = re.search(r"(\d+)", p["id"])
+        if num_m:
+            code3 = num_m.group(1).zfill(3)
+            code_int = str(int(num_m.group(1)))
+            full_target = site["baseUrl"].rstrip("/") + canon
+            redir_html = (
+                f'<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8">'
+                f'<meta name="robots" content="noindex, follow">'
+                f'<link rel="canonical" href="{esc(full_target)}">'
+                f'<meta http-equiv="refresh" content="0; url={esc(canon)}">'
+                f'<title>{esc(p["title"])}</title>'
+                f'<script>location.replace({json.dumps(canon)});</script>'
+                f'</head><body><p><a href="{esc(canon)}">{esc(p["title"])} 이동 중...</a></p></body></html>'
+            )
+            for sc in {code3, code_int}:
+                sdir_num = os.path.join(DIST, sc)
+                os.makedirs(sdir_num, exist_ok=True)
+                with open(os.path.join(sdir_num, "index.html"), "w", encoding="utf-8") as f:
+                    f.write(redir_html)
 
     static_pages = [
         ("about", "편집 원칙", f'<article class="article-wrap"><div class="kicker">ABOUT NEWPICK</div><h1 class="article-title">뉴픽 편집 원칙</h1><p>뉴픽(NewPick)은 새롭게 출시되거나 주목받는 소비재·IT·생활 신제품의 공식 스펙, 전문 매체 평가, 실사용자 후기를 교차 검증해 구매 전 꼭 필요한 정보만 정리하는 독립 제품 리서치 미디어입니다.</p><p>광고성 찬사를 배제하고, 모든 리뷰에 장점뿐 아니라 단점·구매 전 체크포인트·동급 대안 모델을 함께 제시합니다.</p></article>'),
