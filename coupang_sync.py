@@ -44,6 +44,12 @@ def sign_hmac(method, path, query, access_key, secret_key):
     return f"CEA algorithm=HmacSHA256,access-key={access_key},signed-date={dt},signature={sig}"
 
 
+KNOCKOFF_WORDS = (
+    "호환", "교체용", "리필", "전용케이스", "케이스단품", "보호필름",
+    "액정수리", "자가수리", "부품", "숙박", "리조트", "콘도", "호텔", "이용권", "티켓", "렌탈"
+)
+
+
 def extract_brand_tokens(brand_str):
     if not brand_str:
         return []
@@ -68,40 +74,94 @@ def matches_brand(prod_name, tokens):
     return any(re.sub(r"\s+", "", t) in low for t in tokens)
 
 
-def pick_best_item(items, msrp_int, brand_str=""):
+def extract_keyword_rules(keyword, brand_tokens):
+    """Return (category_nouns, modifier_tokens) from search keyword."""
+    if not keyword:
+        return [], []
+    brand_set = {re.sub(r"\s+", "", b) for b in brand_tokens}
+    ko_words = re.findall(r"[가-힣]{2,}", str(keyword))
+    category_nouns = []
+    if ko_words:
+        last_ko = ko_words[-1]
+        category_nouns.append(last_ko)
+        # Handle compound nouns like 고속충전기->충전기, 큐브히터->히터, 진공청소기->청소기
+        for suf in ("충전기", "청소기", "정수기", "가습기", "제습기", "선풍기", "손난로", "모니터", "히터", "드링크", "배터리", "마우스", "키보드", "이어폰", "헤드폰"):
+            if last_ko.endswith(suf) and suf not in category_nouns:
+                category_nouns.append(suf)
+
+    raw_tokens = re.findall(r"[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*|[가-힣]{2,}", str(keyword).lower())
+    generic = {"신제품", "가성비", "초고속", "대용량", "휴대용", "충전식", "가정용", "원룸", "추천", "무선", "미니", "소형"}
+    modifiers = []
+    for tok in raw_tokens:
+        if len(tok) < 2 or tok in generic or tok in brand_set or tok in category_nouns:
+            continue
+        if any(tok in b or b in tok for b in brand_set if len(b) >= 2):
+            continue
+        modifiers.append(tok)
+    return category_nouns, modifiers
+
+
+def is_knockoff_or_unrelated(prod_name, keyword):
+    low_name = re.sub(r"\s+", "", str(prod_name or "").lower())
+    low_kw = re.sub(r"\s+", "", str(keyword or "").lower())
+    for bad in KNOCKOFF_WORDS:
+        if bad in low_name and bad not in low_kw:
+            return True
+    return False
+
+
+def pick_best_item(items, msrp_int, brand_str="", keyword=""):
     if not items:
         return None
     tokens = extract_brand_tokens(brand_str)
-    branded = [x for x in items if matches_brand(x.get("productName"), tokens)]
-    # Strictly require brand name in Coupang product title so competitor photos never attach!
-    if tokens and not branded:
+    cat_nouns, mod_tokens = extract_keyword_rules(keyword, tokens)
+
+    filtered = []
+    for x in items:
+        pname = x.get("productName") or ""
+        if tokens and not matches_brand(pname, tokens):
+            continue
+        if is_knockoff_or_unrelated(pname, keyword):
+            continue
+        low_p = re.sub(r"\s+", "", pname.lower())
+        # Must match the product category noun (e.g. 손난로, 가습기, 청소기, 정수기)
+        if cat_nouns and not any(n in low_p for n in cat_nouns):
+            continue
+        mod_hits = sum(1 for m in mod_tokens if re.sub(r"\s+", "", m) in low_p)
+        filtered.append((mod_hits, x))
+
+    if not filtered:
         return None
-    pool = branded if branded else items
+
+    # Require at least 1 model/line modifier match when available (e.g. 트리니, 미지아, 마렐라, 퓨어드롭)
+    with_mod = [(h, x) for (h, x) in filtered if h >= 1]
+    pool = with_mod if with_mod else filtered
 
     if not msrp_int:
-        rocket = [x for x in pool if x.get("isRocket")]
-        return rocket[0] if rocket else pool[0]
+        pool.sort(key=lambda pair: (-pair[0], 0 if pair[1].get("isRocket") else 1))
+        return pool[0][1]
 
     # Guard against bundle/station/accessory mismatches: [0.45x ~ 1.25x] of MSRP
     low, high = int(msrp_int * 0.45), int(msrp_int * 1.25)
-    in_band = [x for x in pool if x.get("productPrice") and low <= int(x["productPrice"]) <= high]
+    in_band = [(h, x) for (h, x) in pool if x.get("productPrice") and low <= int(x["productPrice"]) <= high]
     if not in_band:
         # Relaxed fallback [0.35x ~ 1.45x]
         low2, high2 = int(msrp_int * 0.35), int(msrp_int * 1.45)
-        in_band = [x for x in pool if x.get("productPrice") and low2 <= int(x["productPrice"]) <= high2]
+        in_band = [(h, x) for (h, x) in pool if x.get("productPrice") and low2 <= int(x["productPrice"]) <= high2]
     if not in_band:
         return None
 
-    # Prefer Rocket delivery, then items <= MSRP (discount), then closest to MSRP
-    def score(x):
+    # Prefer highest model/keyword match count FIRST, then Rocket delivery, then closest to MSRP
+    def score(pair):
+        mod_hits, x = pair
         p = int(x["productPrice"])
         is_rocket = 0 if x.get("isRocket") else 1
         is_over = 0 if p <= msrp_int else 1
         diff_ratio = abs(msrp_int - p) / msrp_int
-        return (is_rocket, is_over, diff_ratio)
+        return (-mod_hits, is_rocket, is_over, diff_ratio)
 
     in_band.sort(key=score)
-    return in_band[0]
+    return in_band[0][1]
 
 
 def search_coupang(keyword, access_key, secret_key, msrp_int=None, brand_str="", limit=10):
@@ -120,7 +180,7 @@ def search_coupang(keyword, access_key, secret_key, msrp_int=None, brand_str="",
     if str(res.get("rCode")) != "0":
         return None
     items = (res.get("data") or {}).get("productData") or []
-    return pick_best_item(items, msrp_int, brand_str=brand_str)
+    return pick_best_item(items, msrp_int, brand_str=brand_str, keyword=keyword)
 
 
 def sync_all():
