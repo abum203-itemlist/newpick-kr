@@ -861,8 +861,10 @@ def build():
           </div>
           <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
             <a href="/p/{esc(feat["slug"])}/" class="btn-primary">전문 분석 읽기 {SVG_ARROW}</a>
-            {f'<a href="{esc(feat["links"]["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline">쿠팡 보기 {SVG_ARROW}</a>' if feat.get("links",{}).get("coupang") else ''}
+            {f'<a href="{esc(feat["links"]["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline">쿠팡 {SVG_ARROW}</a>' if feat.get("links",{}).get("coupang") else ''}
             {f'<a href="{esc(feat["links"]["toss"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline" style="border-color:#99f6e4; color:#0f766e;">토스쇼핑 {SVG_ARROW}</a>' if feat.get("links",{}).get("toss") else ''}
+            {f'<a href="{esc(feat["links"]["linkprice"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline">{esc(feat["links"].get("linkpriceLabel") or "제휴몰")} {SVG_ARROW}</a>' if feat.get("links",{}).get("linkprice") else ''}
+            {f'<a href="{esc(feat["links"]["adpick"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline">{esc(feat["links"].get("adpickLabel") or "제휴특가")} {SVG_ARROW}</a>' if feat.get("links",{}).get("adpick") else ''}
             {f'<a href="{esc(feat["links"]["naver"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline">네이버 {SVG_ARROW}</a>' if feat.get("links",{}).get("naver") else ''}
           </div>
         </div>
