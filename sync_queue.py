@@ -199,7 +199,17 @@ def sync_affiliate_links():
         plat = str(row.get("platform") or "").strip().lower()
         link = str(row.get("url") or "").strip()
         label = str(row.get("label") or "").strip()
-        if pid not in by_id or plat not in ("toss", "linkprice", "adpick", "naver", "official") or not link.startswith("http"):
+        if pid not in by_id or not link.startswith("http"):
+            continue
+        # 2nd-tier official affiliate image fallback (e.g. Toss/LinkPrice thumbnail supplied in sheet)
+        if plat == "image":
+            if by_id[pid].get("imageUrl") != link:
+                by_id[pid]["imageUrl"] = link
+                by_id[pid]["imageLocked"] = True
+                changed += 1
+                print(f"[AFF-IMG] {pid} fallback image locked")
+            continue
+        if plat not in ("toss", "linkprice", "adpick", "naver", "official"):
             continue
         links = by_id[pid].setdefault("links", {})
         if links.get(plat) != link:
@@ -208,6 +218,13 @@ def sync_affiliate_links():
                 links[f"{plat}Label"] = label
             changed += 1
             print(f"[AFF-LINK] {pid}.{plat} updated")
+        # Also accept optional imageUrl field attached to any affiliate link row when product has no photo yet
+        row_img = str(row.get("imageUrl") or "").strip()
+        if row_img.startswith("http") and not by_id[pid].get("imageUrl"):
+            by_id[pid]["imageUrl"] = row_img
+            by_id[pid]["imageLocked"] = True
+            changed += 1
+            print(f"[AFF-IMG] {pid} fallback image attached from {plat}")
     if changed > 0:
         with open(DATA_PATH, "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=2)

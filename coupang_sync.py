@@ -133,8 +133,10 @@ def pick_best_item(items, msrp_int, brand_str="", keyword=""):
     if not filtered:
         return None
 
-    # Require at least 1 model/line modifier match when available (e.g. 트리니, 미지아, 마렐라, 퓨어드롭)
+    # Strictly require at least 1 model/line modifier match when modifiers exist (prevents same-brand wrong-model swap)
     with_mod = [(h, x) for (h, x) in filtered if h >= 1]
+    if mod_tokens and not with_mod:
+        return None
     pool = with_mod if with_mod else filtered
 
     if not msrp_int:
@@ -208,8 +210,10 @@ def sync_all():
                 if price:
                     p["coupangPrice"] = f"{int(price):,}원"
                 p["isRocket"] = bool(hit.get("isRocket"))
-                if hit.get("productImage"):
+                # Preserve verified/locked photos: daily sync updates price & Rocket status only
+                if hit.get("productImage") and not (p.get("imageLocked") and p.get("imageUrl")):
                     p["imageUrl"] = hit["productImage"]
+                    p["imageLocked"] = True
                 if hit.get("productUrl"):
                     p.setdefault("links", {})["coupang"] = hit["productUrl"]
                 p["priceCheckedAt"] = now_kst_str()
