@@ -6,7 +6,7 @@
     "baseUrl": "https://newpick-kr.pages.dev",
     "contactEmail": "inbeomhan4@gmail.com",
     "ftcNotice": "뉴픽의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-03 11:11"
+    "lastPriceSync": "2026-12-03 12:02"
   },
   "categories": [
     {
@@ -44,7 +44,7 @@
       "msrp": "169,000원",
       "coupangPrice": "150,000원",
       "isRocket": false,
-      "imageUrl": "https://ads-partners.coupang.com/image1/DQgCUQH8U1tm3bUMDR57rNakO_IAS7dWFkJM-MTbk-CFAmQ5S-lk8rrgYH83o5ENxtxL48RDVsfAfxf5vrc_Hi4ZOa3Sof27O5d_MG5ZRHrLG3QegrLXWI6iIrhz496UzD5c5ml_c3qgEwG7gPO7atgzEWcDs3m3W1JunjgHtIDCAYS9KqhMJz9wp4fiAzsGdT401lgSwPP0MX2zSByQbGNin3tYgxRFwwqIkNqfPrL3ZKr7e9hd8LQmNh1wLoyJ83RURS2MsOMU2YiJ3XGjB1Hz07V84u3e0pjxtG92Om5JOT0yFyTTKp_1VOkewmHdemfTQbKFfUJL1dXthpcqGRLA6Cm33MJhWjHItornGKeu7JfKY-CBz1dabL7-IqciHjaeB4ybE2-DbEN1obSJqrJO3PYSKcVmj-NqUR5t0jCvrWRhFBM2jO_LlDqAk3dvxN3HBF5njSrpdNAUniZxd1NhpfPX-diI6krMcNgs16_1HpgOpwvUxn966rFZBxPrWbXB0JVUmhGl0EjlxSfCtEIpU1f8rGwV9_Xox4gKxar1",
+      "imageUrl": "https://ads-partners.coupang.com/image1/cI3DWBdH3XXvons9cNNlrTTBDGEU45TPLe_jZOSKbH7m84UNfwEC7O1hPI0sPOtKGjs-aK9kWkjxtrR81v0whPZ--F8BQzDVUCl6f_0e1tUESOTzZLjVHh4Hepp1RA51uAylU_Obj1_FimhDkeIoNgv821QdLb3GrQ8bIytGv8qvtp49ylF8S4xlbIe6j5BlbmwZ3WZWnzZ_O4o_6OV8PPBu5STjLHBTRvIcTNm8K__1Foua_gvDCx85ESIYOwkga32w4KhRlB3qtejeQuSfiP97WRZOXSJFUp7RnAtP2mchUz8pjelldYUNWfawVqsZUcQkMpwCT_UI_UFfqeTP8E8HhAktrdnzrb7gx3IemH1JJa2pKdjDKcsXZ6UMBAbze5etDu5gtQQuxd8N6yhP2Jsty31x7PdCYlZF41UEzZSoFQra9uUdoo7JpNu8BOl5G47XMc6N89qhkDqqEAinLHIb951gx8mZNusdQ5GDzd4qiqaG4v8IPt_o9ssiqMcuYMZEYl7TIhRgEvlBgpQN4vr-yreHhEBrSpptbaWW9A==",
       "verdict": "10초 만에 열기가 올라오는 12인치 반사판 구조와 280W/600W 저전력 2단 조절이 강점. 다리 분리로 탁상·스탠드 겸용이 가능해 원룸·책상 발밑·캠핑 보조난방에 최적화됐지만, 넓은 방 전체 난방 대용으로는 출력이 부족하다.",
       "badge": "조건부 추천",
       "badgeType": "cond",
@@ -125,7 +125,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9795096982&itemId=29328294806&vendorItemId=94322193803&traceid=V0-153-f64ae86566e95e25&requestid=20261203111136008298743774&token=31850C%7CGM&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9795096982&itemId=29328294806&vendorItemId=94322193803&traceid=V0-153-f64ae86566e95e25&requestid=20261203110412623270883203&token=31850C%7CGM&pt=0&slot=1",
         "naver": "https://search.shopping.naver.com/search/all?query=%EC%8B%A0%EC%9D%BC+SEH-H800V",
         "official": ""
       },
@@ -139,7 +139,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EC%8B%A0%EC%9D%BC+SEH-H800V"
         }
       ],
-      "priceCheckedAt": "2026-12-03 11:11"
+      "priceCheckedAt": "2026-12-03 11:04"
     },
     {
       "id": "NP-008",
@@ -154,7 +154,7 @@
       "msrp": "119,000원",
       "coupangPrice": "70,000원",
       "isRocket": false,
-      "imageUrl": "https://ads-partners.coupang.com/image1/eXE8vaBuYXj5_lEFeefczavXCGCE79YDiyyB01_VwHTnckB6cdsQca9KfX0IM1x6_mhF5l_XnPEWoCJJ0RXzBSisCXDMmeDhUqd1asMlWSDk45ZUNxC_IF_PhAaXjnqvroqKNru5zP1jDAcYg_T7Ch5zHBoSXbRV9zkcuZHVqhAkb3uVlknBvr5zAVa7JO9MGcvT3B14RaAvFZ3ZvdWsgAxU89TivfUOLXZYEszXRvw1U7NW2RXzW7eSda7a0z4o-yf9sFR7IVRq8isnei8Z296Xa-8gd-k4Ybk28l_lcqHyqepCwcMmAqz1segrAtRK8rhTX9525buBjpU2mdJEs3HLTgn_-AcMvAmW8GUmENWr6NFcPJs_9nH4eHhMv9ICC47fEcX_3Hj0W-z0yUPVZABh9t2LcAfhYabDCo8H2hp9Kp0_y9qV37Cr0OUGV6LCBVVQ127_W4zEbX3mKdL8_Vr_cksPdv32dvh4CZa9pBFeL9prQtkNUVzkPF3tTY9cgaUpBXK3-2OarTU1aAOqf1PNXYZr30zJBsuFpKuWxu7MQW1CG_16vQ==",
+      "imageUrl": "https://ads-partners.coupang.com/image1/y5s8Qvyy2OFmbc3oy_Rh6sNrX7LVvFZZ45eZt1W7qoaJPe-3QHAk9vFHtPPKlMCPumF7aledb7Ivr9UghkcED0XQhVsTou7VBUo6GDDwsDAb14-ls0trYZ8Ex56nRDAmvRIkcYZH_WNzFb3QY7BHQpGxJ3OMKe1TGYaODuJtKPQ2FLUmMfpQGHGubn8gi81r5kdx_rcThkbpkQC34RPufXib3RlKiuPCSpjdNy3f97vc9TQ5Oin9EUh9CxUIySFDkS6j38mtONfbjmBXu9gVwjlJbj5HuVzG7x5OqcE1QYG15KwEmYNipYEJgxCj73aIZ6UgW0RrtuXZzuTSentGfohoYCGI88qyfGrtNrJXWFyWM-fhTVTFMGG5gBXxJmKV_Nn2_lXI1OuYYw-_VnfvzRMOvke0VnoNaJ5ZYhK4FiTZbcewqhSUHpvNbRtcZ7ET61hsdinhlcqDnFQeYsSgGXiP6eZZtCpX8NgTi5Bbco8g-EO1IZIwtMLcjl9hq3roefzvGgm5UHeKuLdqg7owbHcQmNA0p_Hz9Gi62bvqCQSSoH9mGkRqa_Y=",
       "verdict": "뚜껑이 넓게 열려 316 스테인리스 내솥을 냄비처럼 바로 닦는 세척 편의성이 가장 큰 강점. 물을 끓여 분무하는 가열식이라 위생 관리에 유리하지만, 2L 소용량 특성상 넓은 거실보다는 침실·원룸용에 맞다.",
       "badge": "가성비 픽",
       "badgeType": "pick",
@@ -235,7 +235,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFTDP?lptag=AF1137243&pageKey=10000011368880&vendorItemId=70000287104361&itemId=20002214311080&traceid=V0-153-c778b2947136a41b&pt=0&requestid=20261203111137904229386374&slot=4",
+        "coupang": "https://link.coupang.com/re/AFFTDP?lptag=AF1137243&pageKey=10000011368880&vendorItemId=70000287104361&itemId=20002214311080&traceid=V0-153-c778b2947136a41b&pt=0&requestid=20261203110414571082875421&slot=4",
         "naver": "https://search.shopping.naver.com/search/all?query=%EB%A5%B4%EC%A0%A0+LZHD-P20",
         "official": ""
       },
@@ -249,22 +249,22 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EB%A5%B4%EC%A0%A0+LZHD-P20"
         }
       ],
-      "priceCheckedAt": "2026-12-03 11:11"
+      "priceCheckedAt": "2026-12-03 11:04"
     },
     {
       "id": "NP-001",
       "slug": "evic-16-fhd-portable-monitor",
       "category": "it",
-      "brand": "에비크 (EVIC)",
-      "modelName": "16인치 FHD IPS 포터블 모니터",
-      "title": "에비크 16인치 FHD 포터블 모니터 — 10만원대 재택 듀얼모니터 입문 1순위",
-      "coupangKeyword": "포터블 모니터 16인치",
+      "brand": "제우스랩 (ZEUSLAP)",
+      "modelName": "Z16 LITE 16인치 FHD IPS 포터블 모니터",
+      "title": "제우스랩 Z16 LITE 16인치 포터블 모니터 — 10만원대 재택 듀얼모니터 입문 1순위",
+      "coupangKeyword": "제우스랩 Z16 LITE 16인치 포터블 모니터",
       "releaseDate": "2026-11-28",
       "updatedAt": "2026-12-01",
-      "msrp": "159,000원",
+      "msrp": "169,000원",
       "coupangPrice": "139,000원",
       "isRocket": true,
-      "imageUrl": "https://ads-partners.coupang.com/image1/ZcI-mKkLkKUTplJmZZlXJf5y6WdL2QSSaHQht022oHaIJP_tBDVCIxmg22UdIhlrIik62E0_vm7cqiEh6fkJK6YqCVb1gw2kF2HOih2pmydxmL1o8_BICjIY6s9VFzHR03a3HGuR8H5u8SdEhgldtGsDMfG9VmUpdZPYUx8yRDDuxJJHS4MaWgYllZD4eHFL_pOgHLo0UqafM9hk_ZIDUYeP3whK-DwXuXIAPT5lkgyb3L3baA39L2jUHgNvK06YHNC-E0DiWiMwwHaJH5O6K1AyuLMZWnSSbJ28z03xWJhgIXLRp7oS5ashW3Ga5_3dkA297A6g6VU90J325s5cxiec6vlzsb2gDwPpbyEcSXzFutfty08MdiPZrwK4FUOVUxE15CaQ1FYH67P3HVr6YsZMQjLKs4MOoF35xm6KOJWhmHuq-VVxK3zA7Ix5F7AW1RYikDFkY6TaDzCyVLc-bHCcb9_Uz2FAIy2iwyfouQ6SYiAWUhPM4jibYV2Y7sIE-LFWZYz6wCKq6yQcIcdKGMSrxu5g1CUv1v3VVCu4KuTrjZ4=",
+      "imageUrl": "https://ads-partners.coupang.com/image1/PM6m6Pk6hSyOhit4PHy3zFTE80HW5wgd8i2mFnhtzEZ4QE37ZFEIZhfsVwxLEoio8UpMfvAHQ_GQhMzcsBFOwq4KzlCw7-8i9VGV3_zywQueVAH1gy_Li00zvwbm_p2FYgxwhtBQXyRTpkEiWVtyKMer71dlK3Z1shL0q-V6e8CptCKjrDY66V3Cex-zMwUiDFDqLyfbmpg4Ys4dtvhC6Zpx7Y-bRoOhRVUZf_7P7hzdRASWe4rHNJNbKyddBiq88TpknABAisr0z2qr0-MDGh7dmJEQUE6G_ZDwHctCDRsJpyIBe1Epr1278uMQUjdutxHailemMNcjo48qPf-ipCWH0B5bdr58sd75zybWWYCdWi-DOsyo4FKxMyfaKzxQXgFClnwN6whUAAv1rWBEk5qheQoz_Rd9xfZARbjY8PsPqKg1gA9HN36B0p0Q19jxTMS0EH8yw-V5aT3y2RWVjuSslgiCGfP4Uq2xsIj9uYhnKpfQMvWB3OQ0wvwaGxeFXY-IB5-wyE88ESHkHzaXAZRpwUeSKuTdfeOd-uITz6HY",
       "verdict": "10만원대 예산에서 16인치 대화면 IPS와 USB-C 단일 케이블 연결을 동시에 챙긴 가성비 균형형 모델. 전문 색보정이 아니라면 재택·카페 듀얼모니터로 충분하다.",
       "scores": {
         "가성비": 4.7,
@@ -311,29 +311,29 @@
       ],
       "alternatives": [
         [
-          "에비크 16인치 FHD (본 제품)",
-          "약 119,000원",
-          "16인치 FHD · USB-C 단일연결",
-          "가성비 재택·문서 작업 입문"
+          "제우스랩 Z16 LITE (본 제품)",
+          "139,000원",
+          "16인치 FHD · 가성비 밸런스",
+          "재택 문서·웹서핑·서브모니터"
         ],
         [
-          "엠피지오 15.6인치 FHD",
-          "약 95,000원",
-          "15.6인치 · 최저가 진입",
-          "10만원 이하 극가성비 서브화면"
+          "제우스랩 P16K 2.5K 144Hz",
+          "약 189,000원",
+          "WQXGA 고해상도 · 144Hz",
+          "게임·고해상도 다중창 작업"
         ],
         [
-          "에비크 18인치 4K UHD",
-          "약 379,000원",
-          "18인치 4K · 고해상도",
-          "디자인·영상편집·멀티창 헤비유저"
+          "LG 그램뷰 16인치",
+          "약 390,000원",
+          "초경량 · 국내 대기업 A/S",
+          "출장 잦은 그램 유저"
         ]
       ],
       "recommendedFor": "재택근무·엑셀·웹리서치·노트북 투잡으로 10만원대 듀얼모니터가 필요한 분",
       "notRecommendedFor": "인쇄·디자인용 정밀 색보정이나 144Hz FPS 게이밍이 목적인 분",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8238773437&itemId=23711594437&vendorItemId=96026893751&traceid=V0-153-8d080851425f813c&requestid=20261203111140181061362441&token=31850C%7CMIXED&pt=0&slot=6",
-        "naver": "https://search.shopping.naver.com/search/all?query=%ED%8F%AC%ED%84%B0%EB%B8%94+%EB%AA%A8%EB%8B%88%ED%84%B0+16%EC%9D%B8%EC%B9%98",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8238773437&itemId=23711594437&vendorItemId=96026893751&traceid=V0-153-8d080851425f813c&requestid=20261203120203378099610496&token=31850C%7CGM&pt=0&slot=1",
+        "naver": "https://search.shopping.naver.com/search/all?query=%EC%A0%9C%EC%9A%B0%EC%8A%A4%EB%9E%A9+Z16+LITE+16%EC%9D%B8%EC%B9%98+%ED%8F%AC%ED%84%B0%EB%B8%94+%EB%AA%A8%EB%8B%88%ED%84%B0",
         "official": ""
       },
       "sources": [
@@ -342,8 +342,8 @@
           "url": "https://www.coupang.com"
         },
         {
-          "name": "네이버 쇼핑 포터블 모니터 비교 검색",
-          "url": "https://search.shopping.naver.com/search/all?query=%ED%8F%AC%ED%84%B0%EB%B8%94+%EB%AA%A8%EB%8B%88%ED%84%B0+16%EC%9D%B8%EC%B9%98"
+          "name": "네이버 쇼핑 제우스랩 Z16 LITE 16인치 포터블 모니터 비교 검색",
+          "url": "https://search.shopping.naver.com/search/all?query=%EC%A0%9C%EC%9A%B0%EC%8A%A4%EB%9E%A9+Z16+LITE+16%EC%9D%B8%EC%B9%98+%ED%8F%AC%ED%84%B0%EB%B8%94+%EB%AA%A8%EB%8B%88%ED%84%B0"
         }
       ],
       "badge": "가성비 픽",
@@ -352,7 +352,7 @@
       "tags": [
         "재택·작업 효율"
       ],
-      "priceCheckedAt": "2026-12-03 11:11",
+      "priceCheckedAt": "2026-12-03 12:02",
       "faqs": [
         [
           "노트북 USB-C 케이블 하나만 연결해도 화면과 전원이 동시에 들어오나요?",
@@ -372,16 +372,16 @@
       "id": "NP-002",
       "slug": "gan-65w-3port-charger",
       "category": "it",
-      "brand": "GaN 65W",
-      "modelName": "65W GaN 3포트 초소형 멀티 고속충전기",
-      "title": "65W GaN 3포트 고속충전기 — 노트북 어댑터·폰 충전기를 주머니 크기 하나로",
-      "coupangKeyword": "65W GaN 3포트 고속충전기",
+      "brand": "베이스어스 (Baseus)",
+      "modelName": "GaN6 Pro 65W 4포트 초고속 멀티 충전기",
+      "title": "베이스어스 GaN6 Pro 65W 4포트 충전기 — 노트북·폰 충전기를 주머니 크기 하나로",
+      "coupangKeyword": "베이스어스 65W GaN6 Pro 고속충전기",
       "releaseDate": "2026-11-26",
       "updatedAt": "2026-12-01",
-      "msrp": "32,000원",
-      "coupangPrice": "19,900원",
-      "isRocket": true,
-      "imageUrl": "https://ads-partners.coupang.com/image1/ehQRAJ4LfZzYY1N7ejU0ok6V-x1Sdse1rwyIUlmFQ7_AgSHcjwFsIZ9Xnaej2cufCxF9EvWqRsTXaWWVWmjSVCcLee2vjDecFe1EjF9ZO1aYdElON244ESFh3tXv5Un0og4MH_LonCz97r778FQZjncqtoJIZK1LbGwr-KM-XP71DWdN8MGL11y7ttpK19K7EMS-0Xp60GW5d83FQaLdsC0idpeg6qRiZjkOdQh6pHmB0gqFT_8c5oGSagUSqRRNOP7_wDhpTrAkdn9FGBBFlrWfmsLP5KlV0SZfn4dRJrJcUeWjV7eD1L84IE6c0MAWGyJHwlsGlu7addHRvuLKIxJDBjBXa-61uWf1nlEYt5K17v8WhQLATR2ORU_lKBlp7FwFMA4rqncFCqJEcb2n3tBy280Y6FlmhfSW1c3Sw6JHey0uCZgFEDVTCMg-cpaLZf2nQ6P8gFK3p4BVBpdJxwIrjctH9CIyfIohR3KW4H6i6tdsNEpk97cupUiVfbgAyhcbGX_MM5ISPamHoAhAPEB0YGP7jhk3QJ_6n6uS3-ooTIE=",
+      "msrp": "49,900원",
+      "coupangPrice": "39,900원",
+      "isRocket": false,
+      "imageUrl": "https://ads-partners.coupang.com/image1/G1_LZrviK-bq3gX3Gxkvr-abfuqMyAi--iTGgTTnBPn90qK6feyFIOUME3dwXAOG9Mk_MtglgZCPkiB274aR_5neHBwGY-8cx4r8r_e_ZrulpkMnhJ3atA7QquZAMpKw9Ndajx4Edm31Dy-g_gAQLdjOYxT_kg2lClb6m_aRCSyEYoW0Ey_Q0rAMDl6cFe4zL_Zy3bSrKsBkeykf2wYcnnG36aghS8euLLI8TaUkW8y5011vjmJpWgZo9DvBEiVHbyUDFn5wICHRXQ5Xpb217xoMeexNkHqEaBOugasEsGHj4g_h65y8ry7V-JP8Pl25onBjAPVX3zMQE0YZyocF7IrMXGCSAjlfHNix19ypcwv36Lo9dg2tWboCYGyDGavL8R6SYvy3ACCZ4qbKf7k9HrPZCbutB5oGMxQSBhDn9-LuKJnYU3nq2-5EZHqOS4A7Ddz1jHZ-HYhFNl3YKxFW9_gJuZ2gwQRNj5AKFOSHaF7_pcMxV6ImyNB3oZ_O-Tc9OOj6ZDvX2SH5aGAOvSU96mpYjNDqDjP7MYIxpRs5v9w=",
       "verdict": "질화갈륨(GaN) 소자로 부피는 절반으로 줄이고 65W PD 출력을 확보해, 울트라북·갤럭시·아이폰을 단 하나의 어댑터로 해결하는 실용 필수템.",
       "scores": {
         "가성비": 4.8,
@@ -423,35 +423,39 @@
       ],
       "alternatives": [
         [
-          "65W GaN 3포트 (본 제품)",
-          "약 18,900원",
-          "65W · 초소형 3포트",
-          "울트라북·폰 동시 충전 가성비"
+          "베이스어스 GaN6 Pro 65W (본 제품)",
+          "39,900원",
+          "2C+2A 4포트 · GaN6 발열억제",
+          "노트북+폰+워치 동시 충전"
         ],
         [
-          "100W GaN 4포트 접지형",
-          "약 45,000원",
-          "100W · 접지 지원",
-          "노트북 2대·누설전류 민감한 분"
+          "앤커 나노2 65W 3포트",
+          "약 54,900원",
+          "초소형 마감 · 검증된 안정성",
+          "예산 여유·휴대성 최우선"
         ],
         [
-          "45W 초미니 1포트",
-          "약 12,000원",
-          "45W · 초경량",
-          "스마트폰 단독 초고속 충전"
+          "아트뮤 65W GaN 접지 충전기",
+          "약 39,900원",
+          "접지 설계 · 누설전류 차단",
+          "맥북·아이패드 터치튀김 방지"
         ]
       ],
       "recommendedFor": "노트북·스마트폰·이어폰 충전기를 하나로 통합하려는 직장인·여행자",
       "notRecommendedFor": "100W 이상 고출력 게이밍 노트북 메인 어댑터 대용",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9600243629&itemId=17336646692&vendorItemId=96117749496&traceid=V0-153-0b375f44bc0c23f4&requestid=20261203111142757144431614&token=31850C%7CMIXED&pt=0&slot=9",
-        "naver": "https://search.shopping.naver.com/search/all?query=65W+GaN+3%ED%8F%AC%ED%8A%B8+%EA%B3%A0%EC%86%8D%EC%B6%A9%EC%A0%84%EA%B8%B0",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8501971941&itemId=24611924547&vendorItemId=93748804168&traceid=V0-153-f69ba702c57f12b4&requestid=20261203120205080208736706&token=31850C%7CGM&pt=0&slot=1",
+        "naver": "https://search.shopping.naver.com/search/all?query=%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%96%B4%EC%8A%A4+65W+GaN6+Pro+%EA%B3%A0%EC%86%8D%EC%B6%A9%EC%A0%84%EA%B8%B0",
         "official": ""
       },
       "sources": [
         {
           "name": "쿠팡 파트너스 공식 상품 정보",
           "url": "https://www.coupang.com"
+        },
+        {
+          "name": "네이버 쇼핑 베이스어스 65W GaN6 Pro 고속충전기 비교 검색",
+          "url": "https://search.shopping.naver.com/search/all?query=%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%96%B4%EC%8A%A4+65W+GaN6+Pro+%EA%B3%A0%EC%86%8D%EC%B6%A9%EC%A0%84%EA%B8%B0"
         }
       ],
       "badge": "강력 추천",
@@ -461,7 +465,7 @@
         "재택·작업 효율",
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-03 11:11",
+      "priceCheckedAt": "2026-12-03 12:02",
       "faqs": [
         [
           "3개 포트를 동시에 꽂으면 최대 65W가 그대로 유지되나요?",
@@ -481,16 +485,16 @@
       "id": "NP-003",
       "slug": "wireless-handy-vacuum-airgun",
       "category": "living",
-      "brand": "핸디 청소기",
-      "modelName": "무선 차량용 핸디 청소기 · 에어건 겸용",
-      "title": "무선 핸디 청소기 + 에어건 2-in-1 — 차량 시트·키보드·창틀 틈새 먼지 해결",
-      "coupangKeyword": "무선 차량용 핸디 청소기 에어건",
+      "brand": "샤오미 (Xiaomi)",
+      "modelName": "미지아 무선 차량용 핸디 청소기",
+      "title": "샤오미 미지아 무선 핸디 청소기 — 텀블러 크기 차량·책상 틈새 청소 스테디셀러",
+      "coupangKeyword": "샤오미 미지아 무선 핸디 청소기",
       "releaseDate": "2026-11-25",
       "updatedAt": "2026-12-01",
-      "msrp": "95,000원",
-      "coupangPrice": "94,500원",
-      "isRocket": true,
-      "imageUrl": "https://ads-partners.coupang.com/image1/qMsdZL3el-zq-nsTqDAvXL6Yy2YTuWQnHqLm4chl34jZkNCG5v5w5O-hKLrOtG-Q-zgfZLfWpAW34HnO5w6SPgHas7LfcPSAmMMsK67gvx2k8FQzhHGc11ESLvsmIz7a-O9KuDtB4oQG4wsij0SnJDJQ6aexPplcnOi_E_VVkTaSwxtG0EnwrfjSE5jpbkMlohRQmUiO_eBZkOKNJesklKdhKzo64TjyzZvN3q25bd4KYqtL8n85PblWn1XchSbbua9AbQQ9S6f2MGQJGaJaaQgnV0S7-MixvV7DNTLd2PhSTnjY6BXuTrxgcFeI3gqFGP8e6QoCwPWCpfkqNVrcTTFk0rbJJ96jA6OzLOZWAW6TfOdXv3kU-l3j9idKFlZkUBjfsA5AOY3qk06UUQOTQy1TGQxlmooVN51D4Nvy4m5CbHnUmQBJcIE9MfmcuwQJEXgk0zybIztW5NmkREAjvvSsXhh6PYPLtEHuymf8wyrg__GTS5Di0JBPYxjlO0V57Va2t6s-jzE6o6S71Htb87_BYrasaXnfc1TJKtGqxg==",
+      "msrp": "59,900원",
+      "coupangPrice": "42,260원",
+      "isRocket": false,
+      "imageUrl": "https://ads-partners.coupang.com/image1/-O1kAYA9B5jkTZIN-MR_69IXTMSVVKep6G5jb_Gi38epPpmfUOwyKMSU99LMVnSLk9icjdxHlRDgi6kEF7i8f_LFtl1Imj3zDxAa2ABdz9Y7aRN1986j0bUArbMesBmocrLWm5wvpprzScuZ1XqNd0mvb4TYszuHI6gcAduRG6stMH_OwLLyAjLtw92ttMPn1STH5wfYvrIITW9Ky_zjatp29ciQ_ooDhpqCQM2NjwHnnCZd5LOixrnINvMKV7x_x4K2IU9y6IXRvziNIijtmBvZOwLLD2347KjkpmQuQo6fa1ayJ6Dg_uyn1s1gY3MBMsOYtVZJprnIFXOEdCuokIO__PVLq5_lGp_MYyUyi-z3e9vjs3p9vazeBDk7Yw6YjhsXXw1OjM8IEOx0K7_QAsk2zpBccw6d3nqOtsHb_nV6J_z_iMrPFNv-2osT3cmjix7z5Em1-PTffFTvMPSPU2BoxFjHR8-8AIS9_0MFxyB-_WhdMLKnj8EJ-rQQiCPfc5Z4wU5sB_Wo_ftgMsy3of-a9dn1M1eAEPyJJP2stBqjyw==",
       "verdict": "단순 흡입만 되는 미니 청소기의 한계를 '에어건(불어내기)' 노즐로 보완한 실용 모델. 차량 내부와 PC 책상 틈새 관리에 가장 효율적이다.",
       "scores": {
         "가성비": 4.3,
@@ -532,35 +536,39 @@
       ],
       "alternatives": [
         [
-          "BLDC 무선 핸디+에어건 (본 제품)",
-          "약 87,980원",
-          "고출력 흡입 + 에어건",
-          "차량·책상 겸용 고성능"
+          "샤오미 미지아 핸디 청소기 (본 제품)",
+          "42,260원",
+          "컴팩트 바디 · USB-C 충전",
+          "차량 콘솔박스·책상 수시 청소"
         ],
         [
-          "보급형 미니 핸디 청소기",
-          "약 29,000원",
-          "기본 흡입 위주",
-          "가벼운 책상 먼지 제거"
+          "베이스어스 A3 차량용 청소기",
+          "약 69,000원",
+          "금속 바디 · 고흡입력",
+          "차량 매트 모래·장시간 청소"
         ],
         [
-          "유선 차량용 시거잭 청소기",
-          "약 25,000원",
-          "배터리 걱정 없음",
-          "차량 전용 장시간 청소"
+          "보쉬 무선 핸디 청소기",
+          "약 89,000원",
+          "대용량 먼지통 · 공구배터리 호환",
+          "가정·차량 겸용 강한 흡입"
         ]
       ],
       "recommendedFor": "차량 내부·책상·키보드·창틀 틈새를 깔끔하게 관리하려는 운전자 및 1인 가구",
       "notRecommendedFor": "거실·방 전체를 청소하는 메인 스틱 청소기 대용",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8436838946&itemId=24401106435&vendorItemId=91434718478&traceid=V0-153-2e400847397cb3ac&clickBeacon=e38a61d0-eebe-11f1-bf6c-ac005cfad764%7E3&requestid=20261203111145323161184387&token=31850C%7CMIXED&pt=1&slot=5",
-        "naver": "https://search.shopping.naver.com/search/all?query=%EB%AC%B4%EC%84%A0+%EC%B0%A8%EB%9F%89%EC%9A%A9+%ED%95%B8%EB%94%94+%EC%B2%AD%EC%86%8C%EA%B8%B0+%EC%97%90%EC%96%B4%EA%B1%B4",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9271992999&itemId=27443150468&vendorItemId=91531488509&traceid=V0-153-168a1c084e94ac30&requestid=20261203120206843255265226&token=31850C%7CMIXED&pt=0&slot=8",
+        "naver": "https://search.shopping.naver.com/search/all?query=%EC%83%A4%EC%98%A4%EB%AF%B8+%EB%AF%B8%EC%A7%80%EC%95%84+%EB%AC%B4%EC%84%A0+%ED%95%B8%EB%94%94+%EC%B2%AD%EC%86%8C%EA%B8%B0",
         "official": ""
       },
       "sources": [
         {
           "name": "쿠팡 파트너스 공식 상품 정보",
           "url": "https://www.coupang.com"
+        },
+        {
+          "name": "네이버 쇼핑 샤오미 미지아 무선 핸디 청소기 비교 검색",
+          "url": "https://search.shopping.naver.com/search/all?query=%EC%83%A4%EC%98%A4%EB%AF%B8+%EB%AF%B8%EC%A7%80%EC%95%84+%EB%AC%B4%EC%84%A0+%ED%95%B8%EB%94%94+%EC%B2%AD%EC%86%8C%EA%B8%B0"
         }
       ],
       "badge": "조건부 추천",
@@ -569,7 +577,7 @@
       "tags": [
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-03 11:11",
+      "priceCheckedAt": "2026-12-03 12:02",
       "faqs": [
         [
           "차량 매트에 박힌 모래나 반려동물 털도 잘 빨아들이나요?",
@@ -587,19 +595,19 @@
     },
     {
       "id": "NP-004",
-      "slug": "magnetic-front-door-organizer",
+      "slug": "brita-marella-xl-water-filter-pitcher",
       "category": "living",
-      "brand": "현관 수납",
-      "modelName": "현관문 강력 자석 멀티 정리함",
-      "title": "현관문 강력 자석 멀티 수납함 — 못질 없이 차키·마스크·택배칼 3초 정리",
-      "coupangKeyword": "현관문 자석 수납함 정리함",
+      "brand": "브리타 (BRITA)",
+      "modelName": "마렐라 XL 3.5L 자연여과 정수기 (+필터 기획팩)",
+      "title": "브리타 마렐라 XL 3.5L 정수기 — 생수 배달 끊게 만드는 무전원 주방 필수템 검증",
+      "coupangKeyword": "브리타 마렐라 XL 정수기",
       "releaseDate": "2026-11-29",
       "updatedAt": "2026-12-01",
-      "msrp": "9,900원",
-      "coupangPrice": "8,200원",
+      "msrp": "49,900원",
+      "coupangPrice": "42,750원",
       "isRocket": true,
-      "imageUrl": "https://ads-partners.coupang.com/image1/qqnR8UgiTWjhSv2Eqn7JQcKqyF5k_2KZmux5KVXXJgTmHEIWmN_tYv08BvFsYzbLsFpzmiv81ssHOkBq2bSblqp7j7cmiHhTexhgnH85Jkfw7tR661ZJvP2MKUlLykLoeB7kY3l2juB_05FzRwvkPa4o1lzwmCQpglDxD4USH0TfVZN-Gsi3-TKd5glLrvC1Z5nDlrG2mvFdrbrMMKwAmtAjz-PrppDY3IL2L1jurOACBKOUimzugVT_bTq5LHJiBMjvIvt9dp1HGjF0EAB-jqt1nSUOCUWMJRnoI04ekfSJcPfw1RZj87yOeTAazD7rll0DpMPvuFsSJmXPyjZl7Xl1YB2tTVIl9-XW58r_feQL6wA-rvLwQlgk7fGgMq1tc0tXb0BFgvyujcVOnWmcfYlsGCrPTwLAv_eLHza207rAjXPVW8ntzeGadZ1aCDcqFcE1fqSjuw-poRbO11xZqLjjCIS_FUJR703l-jt2BXO5pY6sb1f45bPjiSAqd5SIFSQQCumg-NXC7SIAyVzEaeypHnLZxiegHUzV7yuV5RV995W8g9MPpIULnIkFzZVWIgwJlUSY9Hnw",
-      "verdict": "5천원 미만 부담 없는 가격으로 전세·월세집 현관문 틈새 공간을 수납장으로 바꿔주는 대표 생활 가성비 아이템.",
+      "imageUrl": "https://ads-partners.coupang.com/image1/2hFMsv1b_fCZ9MmH2g3y21kSrp4MmncdbTLH393aG1H06fZ5V01RAqRX4XHmI2VxUSbo_YWKg-OhsyuEAZBcp5wFKk37OI7ks_RevE2S4pVVzu3safMPd5YDu0vSWpwbqHTq6awFcfJs82I0ScxlXjSrKn9frhaLOswKGCz7V4-Gy1UFgyn4PGKcrOpcZz3HTn3GxucZBEbrW_nNjawfVbBMLto9WZI4im94X7ifGA8RmnugN1TXhvwj2X3lnuMN5j05jIFvvI8R1cC3v0duek0ojrGnaLHrSe3V8l6BuofmFCsdDEX9IAc_E5P6EGCAYl0p2u6DDeVDAurnBlHR4miGuuiQ-EpRHtsx5A0lI6MzJc06By1VGwcaahomT4YiSswfj_4jabIUIm5ncUlQGn2sAKeVLIC2G0WyjBebNTpGHSf4__w4DNfoe2AxMhqtMFuXhlVrA0d8hWFVaX6YpObzbuyfoDuts8M4SZSdMmo1l4j8kZsZX4BxZTEE4Yvy2-BsvVosv1iNjYZBijaODmVlig==",
+      "verdict": "전기·설치 공사 없이 수돗물을 바로 걸러 마시는 자연여과 정수기의 표준 모델. 생수 페트병 분리수거 스트레스를 없애주지만, 한 달 주기의 막스트라 필터 교체 비용과 실온수 보관 관리는 감안해야 한다.",
       "scores": {
         "가성비": 4.9,
         "설치편의": 4.9,
@@ -607,76 +615,90 @@
       },
       "specs": [
         [
-          "부착 방식",
-          "후면 강력 자석 (무타공 · 흔적 없음)"
+          "전체 용량 / 정수 용량",
+          "3.5L (정수 물양 약 2.0L) · 대용량 XL"
         ],
         [
-          "적용 위치",
-          "철제 현관문, 냉장고 측면, 세탁기 옆면"
+          "여과 방식",
+          "막스트라 프로 4단계 활성탄·이온교환 여과"
         ],
         [
-          "수납 품목",
-          "차키, 마스크, 택배 커터칼, 도장, 접이식 우산(고리형)"
+          "편의 기능",
+          "원터치 플립 뚜껑 · 필터 교체 시기 알림(브리타 메모)"
+        ],
+        [
+          "유지 관리",
+          "약 4주(150L) 주기 필터 교체 · 공식 재활용 수거 지원"
         ]
       ],
-      "mediaSummary": "자취·신혼 인테리어 커뮤니티에서 '가격 대비 체감 만족도 1위 소품'으로 꾸준히 꼽히는 카테고리입니다. 최근 제품은 하단 후크와 칸막이가 추가되어 차키와 우산까지 한 번에 정리할 수 있게 진화했습니다.",
+      "mediaSummary": "1~2인 가구 및 자취 커뮤니티에서 생수 구매·분리수거 대체 만족도 1순위로 꼽히며, XL 용량이 요리·커피수 용도로 가장 실용적이라는 평가가 지배적이다.",
       "buyerPros": [
-        "부착 3초 만에 현관 신발장 위 어지러운 소품들이 깔끔하게 정리됨",
-        "이사 갈 때 떼어가면 흔적이 전혀 남지 않아 전·월세 거주자에게 최적",
-        "5천원대 가격이라 냉장고 옆면(랩·가위 보관)용으로 2개씩 사도 부담 없음"
+        "무거운 생수 묶음 주문과 페트병 분리수거 번거로움이 완전히 사라짐",
+        "무전원·무타공 방식이라 전월세 자취방에서도 공간 제약 없이 사용",
+        "3.5L XL 용량이라 식수는 물론 밥물·찌개·커피포트 물까지 넉넉함"
       ],
       "buyerCons": [
-        "목재·알루미늄·유리문에는 자석이 붙지 않음",
-        "무거운 장우산이나 물병을 넣으면 문 여닫을 때 아래로 조금씩 밀릴 수 있음",
-        "저가 플라스틱 모델은 모서리 마감이 다소 거칠 수 있음"
+        "냉수 기능이 없어 여름철에는 냉장고 문 수납공간(XL은 폭 확인 필수) 차지",
+        "약 4주마다 정품 필터(개당 6~7천원선) 교체 유지비가 꾸준히 발생",
+        "초기 세척 시 활성탄 검은 가루가 나올 수 있어 2회 이상 사전 여과 필수"
       ],
       "checkpoints": [
-        "구매 전 집에 있는 작은 자석으로 현관문 안쪽에 자석이 붙는지(철제 여부) 반드시 먼저 테스트하세요.",
-        "우산까지 걸 계획이라면 일반 박스형보다 하단 스틸 후크가 달린 2kg 이상 내하중 모델을 고르는 것이 안전합니다."
+        "냉장고 문 포켓에 넣을 계획이면 2.4L(쿨) 모델을, 싱크대 위 거치면 3.5L(XL) 선택",
+        "처음 필터 장착 시 물속에 흔들어 기포를 빼고 첫 2통은 버린 뒤 음용",
+        "직사광선을 피한 서늘한 곳에 두고 하루 이내 물 소비 권장"
       ],
       "alternatives": [
         [
-          "기본 자석 수납함 (본 제품)",
-          "약 4,890원",
-          "초가성비 · 마스크/차키용",
-          "가벼운 현관 소품 정리"
+          "브리타 마렐라 XL 3.5L (본 제품)",
+          "42,750원",
+          "3.5L 대용량 · 요리+식수 겸용",
+          "싱크대 거치·2인 이상/요리용"
         ],
         [
-          "스틸 선반형 자석 우산꽂이",
-          "약 14,900원",
-          "고하중 · 우산+선반 겸용",
-          "장우산·택배함까지 한 번에"
+          "브리타 스타일 쿨 2.4L",
+          "약 38,900원",
+          "냉장고 도어 포켓 수납형",
+          "찬물 선호 1인 자취방"
+        ],
+        [
+          "필립스 자연여과 정수기",
+          "약 32,000원",
+          "가성비 호환 필터 · 슬림형",
+          "초기 비용 절감 입문용"
         ]
       ],
-      "recommendedFor": "외출 전 차키·마스크·택배칼을 자주 찾는 전·월세 및 1인 가구",
-      "notRecommendedFor": "비철제 현관문 사용 세대 또는 2kg 이상 무거운 물건 수납 용도",
+      "recommendedFor": "생수 페트병 쓰레기가 부담스러운 1~3인 가구·전월세 거주자",
+      "notRecommendedFor": "얼음·온수가 즉시 나오는 직수 정수기 편의성이 꼭 필요한 분",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9069967075&itemId=26635996926&vendorItemId=93660194772&traceid=V0-153-7526ee393d5c25d8&clickBeacon=e5106590-eebe-11f1-8f76-5714e0c97514%7E3&requestid=20261203111147857320917031&token=31850C%7CMIXED&pt=1&slot=5",
-        "naver": "https://search.shopping.naver.com/search/all?query=%ED%98%84%EA%B4%80%EB%AC%B8+%EC%9E%90%EC%84%9D+%EC%88%98%EB%82%A9%ED%95%A8",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8776260509&itemId=25532502894&vendorItemId=92524190293&traceid=V0-153-8427cacfc9a3c6ac&requestid=20261203120208539301920850&token=31850C%7CMIXED&pt=0&slot=6",
+        "naver": "https://search.shopping.naver.com/search/all?query=%EB%B8%8C%EB%A6%AC%ED%83%80+%EB%A7%88%EB%A0%90%EB%9D%BC+XL+%EC%A0%95%EC%88%98%EA%B8%B0",
         "official": ""
       },
       "sources": [
         {
           "name": "쿠팡 파트너스 공식 상품 정보",
           "url": "https://www.coupang.com"
+        },
+        {
+          "name": "네이버 쇼핑 브리타 마렐라 XL 정수기 비교 검색",
+          "url": "https://search.shopping.naver.com/search/all?query=%EB%B8%8C%EB%A6%AC%ED%83%80+%EB%A7%88%EB%A0%90%EB%9D%BC+XL+%EC%A0%95%EC%88%98%EA%B8%B0"
         }
       ],
       "badge": "가성비 픽",
       "badgeType": "pick",
-      "cautionHook": "단, 철제 현관문 전용 · 목재/유리문 부착 불가",
+      "cautionHook": "단, 냉온수 기능 없음 · 4주마다 정품 필터 교체 비용 발생",
       "tags": [
-        "1만원대 가성비",
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-03 11:11",
+      "priceCheckedAt": "2026-12-03 12:02",
       "faqs": [
         [
-          "우리 집 현관문에도 자석이 단단하게 붙나요?",
-          "철제 방화문(국내 아파트 대부분)에는 강하게 부착되지만, 알루미늄·스테인리스·목재 마감 현관문에는 자석이 붙지 않습니다. 구매 전 냉장고 자석으로 먼저 테스트해 보세요."
+          "수돗물 소독약(염소) 냄새가 진짜 안 나나요?",
+          "활성탄 필터가 잔류 염소와 배관 미세 불순물을 걸러내어 끓이지 않고 바로 마셔도 수돗물 특유의 냄새가 거의 나지 않습니다."
         ],
         [
-          "장우산 2~3개나 무거운 택배 가위를 넣어도 떨어지지 않나요?",
-          "후면 대형 네오디뮴/고무 자석 기준으로 1.5~2kg 내외 일상 소품(마스크·차키·가위·접이식 우산)은 안정적입니다. 젖은 장우산 여러 개는 미끄러질 수 있어 가벼운 소품 위주로 권장합니다."
+          "마렐라 XL(3.5L)은 냉장고 문에 들어가나요?",
+          "XL 모델은 본체 폭이 넓어 일반 냉장고 문 포켓에는 안 들어가는 경우가 많습니다. 냉장 보관이 필수라면 2.4L 쿨 모델을 권장합니다."
         ]
       ]
     },
@@ -684,16 +706,16 @@
       "id": "NP-005",
       "slug": "low-sugar-pouch-protein-shake",
       "category": "food",
-      "brand": "저당 프로틴",
-      "modelName": "저당 고단백 파우치 단백질 쉐이크",
-      "title": "저당 파우치 프로틴 쉐이크 — 설거지 없이 물만 부어 30초 완성하는 한 끼",
-      "coupangKeyword": "저당 단백질 쉐이크 파우치",
+      "brand": "랩노쉬 (Labnosh)",
+      "modelName": "프로틴 드링크 350ml (12개입)",
+      "title": "랩노쉬 프로틴 드링크 350ml — 설거지 없이 마시는 저당 고단백 RTD 음료 검증",
+      "coupangKeyword": "랩노쉬 프로틴 드링크",
       "releaseDate": "2026-11-27",
       "updatedAt": "2026-12-01",
-      "msrp": "24,000원",
-      "coupangPrice": "21,700원",
+      "msrp": "36,000원",
+      "coupangPrice": "29,900원",
       "isRocket": true,
-      "imageUrl": "https://ads-partners.coupang.com/image1/_83FivFS57sSjmIz_zS7nFTxzYv1Ti4jajAkl6B78RVGVppEnoFmgYhLrbEZF3abOX0Pwgwhh9MPGi53abjc6kLRYE3hp0bxLGCx9LQG5KiLwFPcBAk2PFbPhA-197N8ZYfcQPwRUr1Ugt-0WW3PcH5tmbqvitOYZVQS-ca5-Q7XryYDUKN_Gj-ds1uGHq1WisxYcQK4Poul8x6HaaPX5f3cV9hBTTraOMRQegf645P2zShoE5ea8d0AJ0QQ-JNlEhmF90MfS1xsEuJnKeJrL62H2arFDufCA5p9BJCp3-IzqGmVLssYaKJoQXP5rd-6sdUwY9LMmV8QdLnwK7UG5Ew57xaK4QpcjdHBZdkAD9SmpiOPD9snRtbk_0ggHfQ-HY6XxeURjx73fxrPJhIvP1yIZK3kqCPkZOnUy3k1fFikU4ZhVt0yRYiWnoJ7aCVA0rL3gJweelFqrR6p2nRGA4Iy373G2524GVMu9qzPrk5xfbSa3ab7DEio5ZHYGDWmEdZ1BuGoQovGQu_k6LSKbqoCEYk7lQk=",
+      "imageUrl": "https://ads-partners.coupang.com/image1/4PZd-T3MHcsIErju4IIvfxFyxs2l6euendxb3yxdUtdNNTBiKQON0PaWQfpX5iE13BPNOc43SdJ42vJSnk1mxf1oGzeDfmuMmH8glRZqIZxW4YC0TSegJZdI4hZ-U1YhdE912srpbqxcW97Ozi8vlxoHF3wsiO2fZSMXoOtXUIGZhCEV48xFS1qF0r6ROX_HErMeQ_64wAulUm-8CWU0HYqGmC6JoOfLKoHD7niHNrXQfWcG_VBsy68zmV6OyJPzSn667HzA46Rnw4ldFLoxM7dck3AS1JoHPGO8_VzIRf1m-8fx7cTl787tN6lEYDym49bqMQs9dSOKMsfiA_mF_BwBgzkvfYu_f3lKSB5C4RDAgM2KzorFYCZ7M0wUW2nPk_Ryj7ixZ-YeYyBlC-8PXe8p1-V0N55CmeiMArVepMRyPrbUmvKrIeBVAqoiSTmrCRtXLcoG0p0yXzAF8--zIlNVS0cSXzsVPbg-NO9ONekrrNNfZTn7bx5Hgv4RTERxz_e8blkkI6gNDiI=",
       "verdict": "쉐이커 세척의 귀찮음을 없앤 파우치형 + 당류 1~2g대 저당 설계로, 바쁜 출근길이나 야간 근무 중 식사 대용으로 실용성이 높다.",
       "scores": {
         "간편성": 4.9,
@@ -731,35 +753,39 @@
       ],
       "alternatives": [
         [
-          "저당 파우치 쉐이크 (본 제품)",
-          "약 16,900원",
-          "설거지 X · 휴대 간편",
-          "바쁜 직장인·외근·야간 근무"
+          "랩노쉬 프로틴 드링크 (본 제품)",
+          "29,900원",
+          "단백질 27g · 부드러운 목넘김",
+          "출근길·운동 직후 간편 보충"
         ],
         [
-          "RTD 팩 단백질 음료",
-          "약 22,000원",
-          "물도 불필요 · 바로 마심",
-          "운전 중 즉시 섭취"
+          "더단백 드링크 250ml",
+          "약 25,900원",
+          "당류 0g · 가벼운 용량",
+          "깔끔한 초코맛·소용량 선호"
         ],
         [
-          "2kg 대용량 통 WPC",
-          "약 45,000원",
-          "1회당 최저가",
-          "집에서 매일 마시는 헬스 유저"
+          "셀렉스 프로핏 웨이프로틴",
+          "약 27,900원",
+          "WPI 분리유청 · 깔끔한 과일맛",
+          "우유 유당에 민감한 분"
         ]
       ],
       "recommendedFor": "아침 거르기 쉬운 직장인, 야간·외근 중 간편하고 든든한 한 끼가 필요한 분",
       "notRecommendedFor": "1회당 최저 단가만 따지는 대용량 헬스 보충제 사용자",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9519479117&itemId=28376570388&vendorItemId=95328810105&traceid=V0-153-5d39a6c0238d5989&clickBeacon=e6ea0790-eebe-11f1-b8eb-998135ab3866%7E3&requestid=20261203111150934081500087&token=31850C%7CMIXED&pt=1&slot=5",
-        "naver": "https://search.shopping.naver.com/search/all?query=%EC%A0%80%EB%8B%B9+%EB%8B%A8%EB%B0%B1%EC%A7%88+%EC%89%90%EC%9D%B4%ED%81%AC+%ED%8C%8C%EC%9A%B0%EC%B9%98",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9591420190&itemId=28645981901&vendorItemId=95588561040&traceid=V0-153-96c2628807775531&clickBeacon=ee918c00-eec5-11f1-aef2-11f3ad59b3c8%7E3&requestid=20261203120210308112932348&token=31850C%7CMIXED&pt=1&slot=2",
+        "naver": "https://search.shopping.naver.com/search/all?query=%EB%9E%A9%EB%85%B8%EC%89%AC+%ED%94%84%EB%A1%9C%ED%8B%B4+%EB%93%9C%EB%A7%81%ED%81%AC",
         "official": ""
       },
       "sources": [
         {
           "name": "쿠팡 파트너스 공식 상품 정보",
           "url": "https://www.coupang.com"
+        },
+        {
+          "name": "네이버 쇼핑 랩노쉬 프로틴 드링크 비교 검색",
+          "url": "https://search.shopping.naver.com/search/all?query=%EB%9E%A9%EB%85%B8%EC%89%AC+%ED%94%84%EB%A1%9C%ED%8B%B4+%EB%93%9C%EB%A7%81%ED%81%AC"
         }
       ],
       "badge": "조건부 추천",
@@ -769,7 +795,7 @@
         "재택·작업 효율",
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-03 11:11",
+      "priceCheckedAt": "2026-12-03 12:02",
       "faqs": [
         [
           "우유 대신 물만 넣어도 비리지 않고 잘 섞이나요?",
@@ -785,16 +811,16 @@
       "id": "NP-006",
       "slug": "magnetic-split-hand-warmer",
       "category": "global",
-      "brand": "겨울 방한",
-      "modelName": "마그네틱 분리형 충전식 손난로",
-      "title": "마그네틱 분리형 충전식 손난로 — 자석으로 나눠 양손 주머니에 넣는 겨울 신상",
-      "coupangKeyword": "마그네틱 분리형 충전식 손난로",
+      "brand": "아이리버 (IRIVER)",
+      "modelName": "트리니 마그네틱 360도 분리형 듀얼 손난로 (2P)",
+      "title": "아이리버 트리니 마그네틱 분리형 손난로 — 양손에 나눠 쥐는 360도 발열 보조배터리",
+      "coupangKeyword": "아이리버 손난로 충전식",
       "releaseDate": "2026-11-30",
       "updatedAt": "2026-12-01",
-      "msrp": "39,900원",
-      "coupangPrice": "36,800원",
+      "msrp": "42,900원",
+      "coupangPrice": "39,000원",
       "isRocket": true,
-      "imageUrl": "https://ads-partners.coupang.com/image1/GNRvUjPlrzuTey5oGC69UvNFv-KlzSW4wX3gZ1uUkXT-XUzeFt3d2ksn2QzrmyNRs8IoqetEB6G9mAV88PZAA5-Ju0VqgTgS7H4xxbTCe7Ql3sKzGv0Zq2jyromhjVOahIAYBOGVtLCkbeBX6apXmgFziM_SVPUiRzZdLMhEFd7tR8avJk9rZrlGTquRBj2WpZYIgBLmh9zt9r4Mr_d_6-sia_P9IXTnG0R9NsnRiG__WMm1AuekP85U83mAn-uQLjILI_IK7G-Og6ZpaqjWvNwZCQGAUK_znXl0aPAQe5EOr893jrwU_N3avG22sH8FzatALIbYnA8C-mTEOGDil9ZDWNJtXgx2xQu9ijXFwHOXG1rtEU4TaZJBXCwlAGz1W4gcuIwjZaJDmfNl98ikJ6XCsgyu2yVNKhERAo94DII_3z0jcpNsXMX6pT2iZiDbC57XIVBoVd199hnYbMdECziIxvPZD4iZdrvb-etxc8Sgnq8nVPrSbt0yP9ddpRRql4ZT0vU8d4oLxOgmX6bikQbOVQ==",
+      "imageUrl": "https://ads-partners.coupang.com/image1/wgN4Ax-8B-WJ64FEwoZK5ZIHTrZtwXrEbaWJTXD7kcwC3T4yN9mrifORZHyeDnkiP9JkatA0Wx6G_xB8Rk1KRN4CsnHDF1Cp_h1vgFUA709XLf5VN-j254E1trnzIacf1CcVf6xzPTvAA47LrlHJ3CYLXXcRi8rvCgHF4qgwAn_JyL03pqP8dv62F6MEoVpaHkxnXYUkh7U6q3WQR-zIZ2mbfdCOUyraUu-0hp4BdNl9kNPd_iZYjiYdxYSqIceKPElWw4CyfESDJcTAobmiPsr2RG5nWrqMZ-VGOj9yoCbhJPE8rfLC3czqrsfEY9kdGqSRLj0dCt8cbbSUAe8JeK7X9aBAe1A_E4BHdmyLt4GyC1GbgZFh9sI2zeO02BG7TmvTStWIO3bOw9hYVtQ1duN2lmtH1iPfGd8NBEg1JVpl4a__1rQVjjSzFEizf1Tz0lz_BYYJpz7uosbgZy23EalP9yYOS55AWkERLXlTNtKWve1gjovfmSQvyn76qfbJNVGLC9wz6eA6t_3ZtTLzibl2QL29QZ8=",
       "verdict": "하나를 둘로 쪼개 양손에 쥘 수 있는 마그네틱 분리 구조가 핵심. 일회용 핫팩을 매일 쓰는 야외·야간 근무자라면 한 달 만에 본전을 뽑는다.",
       "scores": {
         "실용성": 4.7,
@@ -832,35 +858,39 @@
       ],
       "alternatives": [
         [
-          "마그네틱 분리형 손난로 (본 제품)",
-          "약 36,000원",
-          "양손 분리 · 3단 온도조절",
-          "출퇴근·야간 대기·커플 겸용"
+          "아이리버 트리니 듀얼 손난로 (본 제품)",
+          "35,900원",
+          "자석 2분리 · 360도 원통 발열",
+          "양손 포켓·커플 나눔용"
         ],
         [
-          "일체형 10,000mAh 대용량 손난로",
-          "약 22,000원",
-          "장시간 발열 · 보조배터리 겸용",
-          "장시간 캠핑·낚시"
+          "오아 볼록 핸디 손난로",
+          "약 24,900원",
+          "일체형 경량 · 2만원대 가성비",
+          "가벼운 출퇴근 단품 선호"
         ],
         [
-          "일회용 흔드는 핫팩 30매",
-          "약 14,000원",
-          "충전 불필요 · 최고 지속시간",
-          "가끔 야외 활동하는 분"
+          "지포 화이트 오일 손난로",
+          "약 45,000원",
+          "12시간 지속 · 극한 야외 화력",
+          "군인·동계 낚시/야간 작업"
         ]
       ],
       "recommendedFor": "겨울철 출퇴근·야간 이동·야외 대기가 잦아 양손 보온이 필요한 분",
       "notRecommendedFor": "하루 12시간 이상 충전 없이 초장시간 발열이 필요한 극한 야외 작업",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9196345662&itemId=27146244203&vendorItemId=94114100290&traceid=V0-153-ba096fdda1826649&requestid=20261203111153034277369717&token=31850C%7CMIXED&pt=0&slot=10",
-        "naver": "https://search.shopping.naver.com/search/all?query=%EB%A7%88%EA%B7%B8%EB%84%A4%ED%8B%B1+%EB%B6%84%EB%A6%AC%ED%98%95+%EC%B6%A9%EC%A0%84%EC%8B%9D+%EC%86%90%EB%82%9C%EB%A1%9C",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9221650737&itemId=27250647461&vendorItemId=94259153359&traceid=V0-153-7358a413b04a6feb&clickBeacon=efa6a580-eec5-11f1-b56f-9aa42885bf6f%7E3&requestid=20261203120212124123799946&token=31850C%7CMIXED&pt=1&slot=2",
+        "naver": "https://search.shopping.naver.com/search/all?query=%EC%95%84%EC%9D%B4%EB%A6%AC%EB%B2%84+%EC%86%90%EB%82%9C%EB%A1%9C+%EC%B6%A9%EC%A0%84%EC%8B%9D",
         "official": ""
       },
       "sources": [
         {
           "name": "쿠팡 파트너스 공식 상품 정보",
           "url": "https://www.coupang.com"
+        },
+        {
+          "name": "네이버 쇼핑 아이리버 손난로 충전식 비교 검색",
+          "url": "https://search.shopping.naver.com/search/all?query=%EC%95%84%EC%9D%B4%EB%A6%AC%EB%B2%84+%EC%86%90%EB%82%9C%EB%A1%9C+%EC%B6%A9%EC%A0%84%EC%8B%9D"
         }
       ],
       "badge": "강력 추천",
@@ -869,7 +899,7 @@
       "tags": [
         "겨울 방한"
       ],
-      "priceCheckedAt": "2026-12-03 11:11",
+      "priceCheckedAt": "2026-12-03 12:02",
       "faqs": [
         [
           "양쪽 분리했을 때 각각 몇 시간 정도 따뜻한가요?",

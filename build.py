@@ -122,6 +122,11 @@ nav a:hover { color: var(--ink); }
   margin: 0 0 14px;
   font-weight: 500;
 }
+.card .caution-hook {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 .tag-bar { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 18px; align-items: center; }
 .tag-chip {
   background: var(--surface);
@@ -734,12 +739,13 @@ def build():
     if os.path.exists(ASSETS_DIR):
         shutil.copytree(ASSETS_DIR, os.path.join(DIST, "assets"))
 
-    # Featured Hero (first product)
-    feat = products[0]
+    # Featured Hero: pick latest product with strong/pick badge (never 'cond' conditional)
+    feat = next((p for p in products if p.get("badgeType") in ("strong", "pick")), products[0])
     fc = cats.get(feat["category"], {"name": feat["category"]})
     feat_price_html = render_price_block(feat, mode="hero")
     feat_img = f'<img src="{esc(feat["imageUrl"])}" alt="{esc(feat["modelName"])}" />' if feat.get("imageUrl") else ""
     last_sync_short = fmt_checked(site.get("lastPriceSync") or feat.get("priceCheckedAt")) or "매일"
+    stat_first = f'<strong>{len(products)}건</strong><span>교차 검증 완료</span>' if len(products) >= 30 else '<strong>단점 우선</strong><span>실구매 불만 검증</span>'
 
     cat_btns = ['<button class="tab active" onclick="filterCat(\'all\', this)">전체</button>'] + [
         f'<button class="tab" onclick="filterCat(\'{esc(c["id"])}\', this)">{esc(c["name"])}</button>'
@@ -763,7 +769,7 @@ def build():
         caution_html = f'<div class="caution-hook">{esc(p["cautionHook"])}</div>' if p.get("cautionHook") else ""
         tags_str = "|".join(p.get("tags", []))
         search_txt = f'{p["title"]} {p["brand"]} {p["modelName"]} {p.get("verdict","")} {tags_str}'.lower()
-        hero_attr = ' data-hero="1" style="display:none;"' if idx == 0 else ''
+        hero_attr = ' data-hero="1" style="display:none;"' if p["id"] == feat["id"] else ''
         card_links_html = render_card_links(p)
         cards.append(f"""
         <article class="card"{hero_attr} data-cat="{esc(p["category"])}" data-tags="{esc(tags_str)}" data-search="{esc(search_txt)}">
@@ -791,7 +797,7 @@ def build():
         </div>
       </div>
       <div class="stat-strip">
-        <div class="stat-item"><strong>{len(products)}건</strong><span>교차 검증 완료</span></div>
+        <div class="stat-item">{stat_first}</div>
         <div class="stat-item"><strong>3단계</strong><span>스펙·후기·대안 비교</span></div>
         <div class="stat-item"><strong>{esc(last_sync_short)}</strong><span>최근 쿠팡가 확인</span></div>
       </div>
