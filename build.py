@@ -1294,7 +1294,41 @@ def build():
     with open(os.path.join(DIST, "robots.txt"), "w", encoding="utf-8") as f:
         f.write(f'User-agent: *\nAllow: /\nSitemap: {site["baseUrl"].rstrip("/")}/sitemap.xml\n')
 
-    print(f"BUILT {len(products)} editorial reviews + {len(static_pages)} trust pages -> {DIST}")
+    # Auto-generated /llms.txt for AI search engines & assistants (GEO/AEO)
+    base_url = site["baseUrl"].rstrip("/")
+    llms_lines = [
+        f'# {site["name"]} ({site["englishName"]})',
+        "",
+        f'> {site["tagline"]}',
+        "",
+        "## 핵심 특징",
+        "- 광고성 찬사를 배제하고 공식 스펙·실구매자 불만(단점)·동급 대안 모델을 교차 검증합니다.",
+        "- 쿠팡 파트너스 공식 API로 확인한 실가격과 멀티 판매처 비교를 제공합니다.",
+        "",
+        "## 검증 신제품 리포트",
+    ]
+    for p in products:
+        num_m = re.search(r"(\d+)", p["id"])
+        code3 = num_m.group(1).zfill(3) if num_m else p["id"]
+        cp_txt = p.get("coupangPrice") or p.get("msrp", "")
+        caution = p.get("cautionHook") or ""
+        llms_lines.append(
+            f'- [#{code3} {p["brand"]} {p["modelName"]} ({p.get("badge", "검증 완료")})]({base_url}/p/{p["slug"]}/): '
+            f'{p.get("verdict", "")} | 확인가: {cp_txt}' + (f' | 주의: {caution}' if caution else '')
+        )
+    llms_lines += [
+        "",
+        "## 안내 페이지",
+        f'- [편집 원칙]({base_url}/about/)',
+        f'- [개인정보처리방침]({base_url}/privacy/)',
+        f'- [신제품 제보 및 정정 문의]({base_url}/contact/)',
+        f'- [사이트맵]({base_url}/sitemap.xml)',
+        "",
+    ]
+    with open(os.path.join(DIST, "llms.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(llms_lines))
+
+    print(f"BUILT {len(products)} editorial reviews + {len(static_pages)} trust pages + llms.txt -> {DIST}")
 
 if __name__ == "__main__":
     build()
