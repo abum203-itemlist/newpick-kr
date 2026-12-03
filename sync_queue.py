@@ -148,7 +148,7 @@ def run():
             "faqs": draft.get("faqs") or [],
             "links": {
                 "coupang": "",
-                "naver": f"https://search.shopping.naver.com/search/all?query={naver_q}",
+                "naver": "",
                 "official": "",
             },
             "sources": draft.get("sources") or [

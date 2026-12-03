@@ -667,15 +667,23 @@ def discount_pct(msrp_str, cp_str):
     return pct if 3 <= pct <= 75 else 0
 
 
+def naver_aff_url(lk):
+    u = str((lk or {}).get("naver") or "").strip()
+    if not u or "search.shopping.naver.com/search/" in u:
+        return ""
+    return u
+
+
 def render_card_links(p):
     lk = p.get("links") or {}
     pills = []
     if lk.get("coupang"):
         pills.append(f'<a href="{esc(lk["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="mall-pill cp">쿠팡 ↗</a>')
+    nv = naver_aff_url(lk)
+    if nv:
+        pills.append(f'<a href="{esc(nv)}" target="_blank" rel="nofollow sponsored noopener" class="mall-pill">네이버 ↗</a>')
     if lk.get("toss"):
         pills.append(f'<a href="{esc(lk["toss"])}" target="_blank" rel="nofollow sponsored noopener" class="mall-pill toss">토스쇼핑 ↗</a>')
-    if lk.get("naver"):
-        pills.append(f'<a href="{esc(lk["naver"])}" target="_blank" rel="nofollow sponsored noopener" class="mall-pill">네이버 ↗</a>')
     if lk.get("linkprice"):
         pills.append(f'<a href="{esc(lk["linkprice"])}" target="_blank" rel="nofollow sponsored noopener" class="mall-pill">{esc(lk.get("linkpriceLabel") or "제휴몰")} ↗</a>')
     if lk.get("adpick"):
@@ -862,10 +870,10 @@ def build():
           <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
             <a href="/p/{esc(feat["slug"])}/" class="btn-primary">전문 분석 읽기 {SVG_ARROW}</a>
             {f'<a href="{esc(feat["links"]["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline">쿠팡 {SVG_ARROW}</a>' if feat.get("links",{}).get("coupang") else ''}
+            {f'<a href="{esc(naver_aff_url(feat.get("links")))}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline">네이버 {SVG_ARROW}</a>' if naver_aff_url(feat.get("links")) else ''}
             {f'<a href="{esc(feat["links"]["toss"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline" style="border-color:#99f6e4; color:#0f766e;">토스쇼핑 {SVG_ARROW}</a>' if feat.get("links",{}).get("toss") else ''}
             {f'<a href="{esc(feat["links"]["linkprice"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline">{esc(feat["links"].get("linkpriceLabel") or "제휴몰")} {SVG_ARROW}</a>' if feat.get("links",{}).get("linkprice") else ''}
             {f'<a href="{esc(feat["links"]["adpick"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline">{esc(feat["links"].get("adpickLabel") or "제휴특가")} {SVG_ARROW}</a>' if feat.get("links",{}).get("adpick") else ''}
-            {f'<a href="{esc(feat["links"]["naver"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline">네이버 {SVG_ARROW}</a>' if feat.get("links",{}).get("naver") else ''}
           </div>
         </div>
         <a href="/p/{esc(feat["slug"])}/" class="hero-img">{feat_img}</a>
@@ -988,6 +996,17 @@ def build():
                 <a href="{esc(links["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-primary price-cta">최저가 보기 {SVG_ARROW}</a>
               </div>
             </div>''')
+        if naver_aff_url(links):
+            price_rows.append(f'''<div class="price-item">
+              <div class="price-item-left">
+                <div><strong>네이버 쇼핑</strong></div>
+                <span style="font-size:12px; color:#71717a;">네이버페이 기본·멤버십 추가 적립 · 스토어별 비교</span>
+              </div>
+              <div class="price-item-right">
+                <span class="price-sub-note">실시간 가격 확인</span>
+                <a href="{esc(naver_aff_url(links))}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline price-cta">가격 확인 {SVG_ARROW}</a>
+              </div>
+            </div>''')
         if links.get("toss"):
             price_rows.append(f'''<div class="price-item">
               <div class="price-item-left">
@@ -997,17 +1016,6 @@ def build():
               <div class="price-item-right">
                 <span class="price-sub-note">실시간 가격 확인</span>
                 <a href="{esc(links["toss"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline price-cta">가격 확인 {SVG_ARROW}</a>
-              </div>
-            </div>''')
-        if links.get("naver"):
-            price_rows.append(f'''<div class="price-item">
-              <div class="price-item-left">
-                <div><strong>네이버 쇼핑</strong></div>
-                <span style="font-size:12px; color:#71717a;">네이버페이 기본·멤버십 추가 적립 · 스토어별 비교</span>
-              </div>
-              <div class="price-item-right">
-                <span class="price-sub-note">실시간 가격 확인</span>
-                <a href="{esc(links["naver"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline price-cta">가격 확인 {SVG_ARROW}</a>
               </div>
             </div>''')
         if links.get("linkprice"):
