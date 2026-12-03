@@ -1167,10 +1167,78 @@ def build():
                 with open(os.path.join(sdir_num, "index.html"), "w", encoding="utf-8") as f:
                     f.write(redir_html)
 
+    contact_api = "https://script.google.com/macros/s/AKfycbye1vDqQ9sjDAlgNMGHJ3v6ZpMSoQCkWAqW9iISmCI_smRrZOCfjJW41pVH7VUYv4Kt/exec"
+    contact_form_html = f"""
+    <article class="article-wrap">
+      <div class="kicker">CONTACT</div>
+      <h1 class="article-title">신제품 제보 및 정정 문의</h1>
+      <p style="color:#52525b; margin-bottom:24px;">제품 스펙 정정 요청, 신제품 분석 제보, 제휴·협업 문의를 남겨주시면 확인 후 빠르게 답변드립니다.</p>
+      <form id="contactForm" onsubmit="submitContact(event)" style="display:flex; flex-direction:column; gap:14px; background:#fff; border:1px solid #e4e4e7; border-radius:12px; padding:24px;">
+        <input type="text" id="cHp" name="website" autocomplete="off" tabindex="-1" style="position:absolute; left:-9999px; opacity:0;" />
+        <div>
+          <label for="cCat" style="display:block; font-size:13px; font-weight:700; margin-bottom:6px;">문의 유형</label>
+          <select id="cCat" style="width:100%; padding:10px 12px; border:1px solid #d4d4d8; border-radius:8px; font:inherit; font-size:14px; background:#fff;">
+            <option value="신제품 분석 제보">신제품 분석 제보</option>
+            <option value="스펙·가격 정정 요청">스펙·가격 정정 요청</option>
+            <option value="제휴·협업 문의">제휴·협업 문의</option>
+            <option value="기타 문의">기타 문의</option>
+          </select>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+          <div>
+            <label for="cName" style="display:block; font-size:13px; font-weight:700; margin-bottom:6px;">이름 또는 닉네임 <span style="font-weight:400; color:#71717a;">(선택)</span></label>
+            <input id="cName" type="text" placeholder="예: 김뉴픽" style="width:100%; padding:10px 12px; border:1px solid #d4d4d8; border-radius:8px; font:inherit; font-size:14px;" />
+          </div>
+          <div>
+            <label for="cEmail" style="display:block; font-size:13px; font-weight:700; margin-bottom:6px;">회신받을 이메일 <span style="font-weight:400; color:#71717a;">(답변 필요 시)</span></label>
+            <input id="cEmail" type="email" placeholder="example@email.com" style="width:100%; padding:10px 12px; border:1px solid #d4d4d8; border-radius:8px; font:inherit; font-size:14px;" />
+          </div>
+        </div>
+        <div>
+          <label for="cMsg" style="display:block; font-size:13px; font-weight:700; margin-bottom:6px;">문의 내용 <span style="color:#dc2626;">*</span></label>
+          <textarea id="cMsg" rows="5" required minlength="5" placeholder="제보하실 제품명, 정정 내용, 또는 제휴 문의 내용을 적어주세요." style="width:100%; padding:10px 12px; border:1px solid #d4d4d8; border-radius:8px; font:inherit; font-size:14px; resize:vertical;"></textarea>
+        </div>
+        <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+          <button id="cBtn" type="submit" class="btn-primary" style="border:none; cursor:pointer;">문의 접수하기</button>
+          <span id="cStatus" style="font-size:13px; font-weight:600;"></span>
+        </div>
+      </form>
+      <script>
+        async function submitContact(e) {{
+          e.preventDefault();
+          const btn = document.getElementById('cBtn');
+          const st = document.getElementById('cStatus');
+          const msg = document.getElementById('cMsg').value.trim();
+          if (msg.length < 5) {{ st.style.color = '#dc2626'; st.textContent = '문의 내용을 5자 이상 입력해 주세요.'; return; }}
+          btn.disabled = true; btn.textContent = '접수 중...';
+          st.style.color = '#71717a'; st.textContent = '';
+          const qs = new URLSearchParams({{
+            action: 'contact_submit',
+            category: document.getElementById('cCat').value,
+            name: document.getElementById('cName').value.trim(),
+            email: document.getElementById('cEmail').value.trim(),
+            message: msg,
+            hp: document.getElementById('cHp').value
+          }});
+          try {{
+            await fetch('{contact_api}?' + qs.toString(), {{ mode: 'no-cors' }});
+            st.style.color = '#0f766e';
+            st.textContent = '문의가 정상 접수되었습니다. 확인 후 빠르게 답변드리겠습니다.';
+            document.getElementById('contactForm').reset();
+          }} catch (err) {{
+            st.style.color = '#dc2626';
+            st.textContent = '접수 중 오류가 발생했습니다. 잠시 후 다시 시도해 주세요.';
+          }} finally {{
+            btn.disabled = false; btn.textContent = '문의 접수하기';
+          }}
+        }}
+      </script>
+    </article>"""
+
     static_pages = [
         ("about", "편집 원칙", f'<article class="article-wrap"><div class="kicker">ABOUT NEWPICK</div><h1 class="article-title">뉴픽 편집 원칙</h1><p>뉴픽(NewPick)은 새롭게 출시되거나 주목받는 소비재·IT·생활 신제품의 공식 스펙, 전문 매체 평가, 실사용자 후기를 교차 검증해 구매 전 꼭 필요한 정보만 정리하는 독립 제품 리서치 미디어입니다.</p><p>광고성 찬사를 배제하고, 모든 리뷰에 장점뿐 아니라 단점·구매 전 체크포인트·동급 대안 모델을 함께 제시합니다.</p></article>'),
-        ("privacy", "개인정보처리방침", f'<article class="article-wrap"><div class="kicker">PRIVACY</div><h1 class="article-title">개인정보처리방침</h1><p>뉴픽은 회원가입을 요구하지 않으며 이용자의 개인정보를 직접 수집·저장하지 않습니다. 제휴 링크(쿠팡 파트너스, 네이버 쇼핑커넥트, 링크프라이스 등) 이동 시 해당 외부 플랫폼의 정책이 적용됩니다.</p><p>문의: {esc(site["contactEmail"])}</p></article>'),
-        ("contact", "제보 · 문의", f'<article class="article-wrap"><div class="kicker">CONTACT</div><h1 class="article-title">신제품 제보 및 정정 문의</h1><p>제품 스펙 정정 요청, 신제품 분석 제보, 제휴 문의는 아래 이메일로 연락해 주세요.</p><p><strong>이메일:</strong> <a href="mailto:{esc(site["contactEmail"])}" style="text-decoration:underline;">{esc(site["contactEmail"])}</a></p></article>')
+        ("privacy", "개인정보처리방침", f'<article class="article-wrap"><div class="kicker">PRIVACY</div><h1 class="article-title">개인정보처리방침</h1><p>뉴픽은 회원가입을 요구하지 않으며 이용자의 개인정보를 직접 수집·저장하지 않습니다. 온라인 문의를 통해 자발적으로 입력된 이름·이메일은 문의 답변 목적에만 사용 후 파기됩니다. 제휴 링크(쿠팡 파트너스, 네이버 쇼핑커넥트, 토스쇼핑, 링크프라이스, 애드픽 등) 이동 시 해당 외부 플랫폼의 정책이 적용됩니다.</p><p>문의: <a href="/contact/" style="text-decoration:underline; color:#0f766e; font-weight:600;">뉴픽 온라인 문의 페이지</a></p></article>'),
+        ("contact", "제보 · 문의", contact_form_html)
     ]
     for slug, label, body in static_pages:
         sdir = os.path.join(DIST, slug)
