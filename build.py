@@ -424,6 +424,8 @@ table.clean th { background: var(--surface); font-weight: 700; color: var(--ink-
 }
 .price-item-left { display: flex; flex-direction: column; gap: 3px; }
 .price-item-right { display: flex; align-items: center; gap: 12px; flex-wrap: nowrap; white-space: nowrap; }
+.price-cta { padding: 8px 14px; white-space: nowrap; min-width: 112px; justify-content: center; }
+.price-sub-note { font-size: 13px; color: #71717a; font-weight: 500; }
 
 .review-prose {
   background: var(--surface);
@@ -844,33 +846,33 @@ def build():
             price_rows.append(f'''<div class="price-item">
               <div class="price-item-left">
                 <div><strong>쿠팡</strong>{rk}</div>
-                <span style="font-size:12px; color:#71717a;">무료배송 · 익일도착 가능{f" · {esc(p_checked)} 확인" if p_checked else ""}</span>
+                <span style="font-size:12px; color:#71717a;">와우 무료배송 · 익일 도착 · 간편 반품{f" · {esc(p_checked)} 확인" if p_checked else ""}</span>
               </div>
               <div class="price-item-right">
                 <div style="display:flex; align-items:baseline; gap:6px;">{msrp_del}<strong style="font-size:16px;">{esc(p.get("coupangPrice") or "실시간 확인")}</strong>{pct_tag}</div>
-                <a href="{esc(links["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-primary" style="padding:8px 14px; white-space:nowrap;">최저가 보기 {SVG_ARROW}</a>
+                <a href="{esc(links["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-primary price-cta">최저가 보기 {SVG_ARROW}</a>
               </div>
             </div>''')
         if links.get("toss"):
             price_rows.append(f'''<div class="price-item">
               <div class="price-item-left">
                 <div><strong>토스쇼핑</strong><span class="verdict-pill vp-pick" style="margin-left:6px;">특가 · 적립</span></div>
-                <span style="font-size:12px; color:#71717a;">토스페이 추가할인 · 공동구매 특가 확인</span>
+                <span style="font-size:12px; color:#71717a;">토스페이 결제 할인 · 포인트 적립 · 공동구매 특가</span>
               </div>
               <div class="price-item-right">
-                <span style="font-size:13.5px; color:#52525b;">실시간 할인가 확인</span>
-                <a href="{esc(links["toss"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline" style="padding:8px 14px; white-space:nowrap;">토스쇼핑 {SVG_ARROW}</a>
+                <span class="price-sub-note">실시간 가격 확인</span>
+                <a href="{esc(links["toss"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline price-cta">가격 확인 {SVG_ARROW}</a>
               </div>
             </div>''')
         if links.get("naver"):
             price_rows.append(f'''<div class="price-item">
               <div class="price-item-left">
                 <div><strong>네이버 쇼핑</strong></div>
-                <span style="font-size:12px; color:#71717a;">스토어별 적립 · 할인 비교</span>
+                <span style="font-size:12px; color:#71717a;">네이버페이 기본·멤버십 추가 적립 · 스토어별 비교</span>
               </div>
               <div class="price-item-right">
-                <span style="font-size:13.5px; color:#52525b;">실시간 비교</span>
-                <a href="{esc(links["naver"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline" style="padding:8px 14px; white-space:nowrap;">가격 비교 {SVG_ARROW}</a>
+                <span class="price-sub-note">실시간 가격 확인</span>
+                <a href="{esc(links["naver"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline price-cta">가격 확인 {SVG_ARROW}</a>
               </div>
             </div>''')
         if links.get("linkprice"):
@@ -878,34 +880,34 @@ def build():
             price_rows.append(f'''<div class="price-item">
               <div class="price-item-left">
                 <div><strong>{esc(lp_label)}</strong></div>
-                <span style="font-size:12px; color:#71717a;">카드할인 · 쿠폰 적용가 비교</span>
+                <span style="font-size:12px; color:#71717a;">카드사 즉시할인 · 무이자 할부 · 제휴 포인트 적립</span>
               </div>
               <div class="price-item-right">
-                <span style="font-size:13.5px; color:#52525b;">실시간 할인가 확인</span>
-                <a href="{esc(links["linkprice"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline" style="padding:8px 14px; white-space:nowrap;">판매처 보기 {SVG_ARROW}</a>
+                <span class="price-sub-note">실시간 가격 확인</span>
+                <a href="{esc(links["linkprice"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline price-cta">가격 확인 {SVG_ARROW}</a>
               </div>
             </div>''')
         if links.get("adpick"):
-            ap_label = links.get("adpickLabel") or "11번가 · G마켓 · 오픈마켓"
+            ap_label = links.get("adpickLabel") or "오픈마켓 제휴몰"
             price_rows.append(f'''<div class="price-item">
               <div class="price-item-left">
                 <div><strong>{esc(ap_label)}</strong></div>
-                <span style="font-size:12px; color:#71717a;">오픈마켓 쿠폰 · 특가 비교</span>
+                <span style="font-size:12px; color:#71717a;">장바구니·카드 쿠폰 할인 · 멤버십 추가 혜택</span>
               </div>
               <div class="price-item-right">
-                <span style="font-size:13.5px; color:#52525b;">실시간 할인가 확인</span>
-                <a href="{esc(links["adpick"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline" style="padding:8px 14px; white-space:nowrap;">판매처 보기 {SVG_ARROW}</a>
+                <span class="price-sub-note">실시간 가격 확인</span>
+                <a href="{esc(links["adpick"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline price-cta">가격 확인 {SVG_ARROW}</a>
               </div>
             </div>''')
         if links.get("official"):
             price_rows.append(f'''<div class="price-item">
               <div class="price-item-left">
                 <div><strong>공식몰</strong></div>
-                <span style="font-size:12px; color:#71717a;">정품 보증 · 공식 A/S</span>
+                <span style="font-size:12px; color:#71717a;">정품 보증 · 제조사 공식 A/S</span>
               </div>
               <div class="price-item-right">
                 <strong style="font-size:15px;">{esc(p.get("msrp", "-"))}</strong>
-                <a href="{esc(links["official"])}" target="_blank" rel="nofollow noopener" class="btn-outline" style="padding:8px 14px; white-space:nowrap;">공식몰 {SVG_ARROW}</a>
+                <a href="{esc(links["official"])}" target="_blank" rel="nofollow noopener" class="btn-outline price-cta">가격 확인 {SVG_ARROW}</a>
               </div>
             </div>''')
 
