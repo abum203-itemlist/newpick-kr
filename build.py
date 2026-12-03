@@ -773,10 +773,9 @@ def build():
     active_tag_list = [t for t in preferred_tags if t in present_tags] + [
         t for t in sorted(present_tags) if t not in preferred_tags
     ]
-    all_tags = ["전체 고민"] + active_tag_list
     tag_btns = [
-        f'<button class="tag-chip{" active" if i == 0 else ""}" onclick="filterTag(\'{esc(t)}\', this)">{"#" + esc(t) if i > 0 else esc(t)}</button>'
-        for i, t in enumerate(all_tags)
+        f'<button class="tag-chip" onclick="filterTag(\'{esc(t)}\', this)">#{esc(t)}</button>'
+        for t in active_tag_list
     ]
 
     cards = []
@@ -872,7 +871,7 @@ def build():
 
     <script>
       let activeCat = 'all';
-      let activeTag = '전체 고민';
+      let activeTag = '';
       function setActiveTab(cat) {{
         activeCat = cat;
         document.querySelectorAll('.tab').forEach(b => {{
@@ -884,29 +883,30 @@ def build():
         activeTag = tag;
         document.querySelectorAll('.tag-chip').forEach(b => {{
           const m = (b.getAttribute('onclick') || '').match(/'([^']+)'/);
-          b.classList.toggle('active', !!(m && m[1] === tag));
+          b.classList.toggle('active', !!(tag && m && m[1] === tag));
         }});
       }}
       function filterCat(cat, btn) {{
         setActiveTab(cat);
-        if (activeTag !== '전체 고민') setActiveTag('전체 고민');
+        if (activeTag) setActiveTag('');
         applyFilter();
       }}
       function filterTag(tag, btn) {{
-        setActiveTag(tag);
-        if (tag !== '전체 고민' && activeCat !== 'all') setActiveTab('all');
+        const next = (activeTag === tag) ? '' : tag;
+        setActiveTag(next);
+        if (next && activeCat !== 'all') setActiveTab('all');
         applyFilter();
       }}
       function resetFilters() {{
         document.getElementById('q').value = '';
         setActiveTab('all');
-        setActiveTag('전체 고민');
+        setActiveTag('');
         applyFilter();
       }}
       function applyFilter() {{
         const raw = (document.getElementById('q').value || '').trim().toLowerCase();
         const q = raw.replace(/^#/, '');
-        const isDefault = activeCat === 'all' && activeTag === '전체 고민' && !q;
+        const isDefault = activeCat === 'all' && !activeTag && !q;
         const heroEl = document.getElementById('heroSec');
         if (heroEl) heroEl.style.display = isDefault ? '' : 'none';
         const isNum = /^\d+$/.test(q);
@@ -917,7 +917,7 @@ def build():
             return;
           }}
           const okCat = activeCat === 'all' || el.dataset.cat === activeCat;
-          const okTag = activeTag === '전체 고민' || (el.dataset.tags || '').split('|').includes(activeTag);
+          const okTag = !activeTag || (el.dataset.tags || '').split('|').includes(activeTag);
           const okQ = !q || (isNum ? (el.dataset.code === q.padStart(3, '0') || el.dataset.codeInt === String(parseInt(q, 10))) : el.dataset.search.includes(q));
           const vis = okCat && okTag && okQ;
           el.style.display = vis ? 'flex' : 'none';
