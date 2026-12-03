@@ -258,13 +258,21 @@ nav a:hover { color: var(--ink); }
   display: flex;
   align-items: center;
   gap: 8px;
-  border: 1px solid var(--line);
+  border: 1.5px solid var(--accent);
   border-radius: 999px;
-  padding: 6px 14px;
-  background: #fff;
-  min-width: 240px;
+  padding: 8px 16px;
+  background: var(--accent-bg);
+  color: var(--accent);
+  min-width: 280px;
+  box-shadow: 0 2px 8px rgba(15, 118, 110, 0.08);
+  transition: background 0.15s, box-shadow 0.15s;
 }
-.search-box input { border: none; outline: none; font-size: 13px; width: 100%; font-family: inherit; }
+.search-box:focus-within {
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.16);
+}
+.search-box input { border: none; outline: none; font-size: 13.5px; font-weight: 500; width: 100%; font-family: inherit; background: transparent; color: var(--ink); }
+.search-box input::placeholder { color: #52525b; }
 
 .grid {
   display: grid;
