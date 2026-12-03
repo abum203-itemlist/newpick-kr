@@ -319,6 +319,33 @@ nav a:hover { color: var(--ink); }
   font-size: 14px;
 }
 .card-read { font-size: 12px; font-weight: 700; color: var(--accent); white-space: nowrap; }
+.card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed #ececef;
+}
+.mall-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 6px;
+  border: 1px solid #d4d4d8;
+  background: #fff;
+  color: var(--ink-2);
+  white-space: nowrap;
+  transition: border-color 0.15s, background 0.15s;
+}
+.mall-pill:hover { border-color: var(--ink); background: var(--surface); color: var(--ink); }
+.mall-pill.cp { background: var(--ink); border-color: var(--ink); color: #fff; }
+.mall-pill.cp:hover { background: #27272a; }
+.mall-pill.toss { background: var(--accent-bg); border-color: #99f6e4; color: var(--accent); }
+.mall-pill.toss:hover { border-color: var(--accent); }
 .price-block { display: flex; flex-direction: column; gap: 2px; }
 .price-line { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
 .price-msrp { font-size: 12px; color: #a1a1aa; text-decoration: line-through; font-weight: 500; }
@@ -611,6 +638,22 @@ def discount_pct(msrp_str, cp_str):
     return pct if 3 <= pct <= 75 else 0
 
 
+def render_card_links(p):
+    lk = p.get("links") or {}
+    pills = []
+    if lk.get("coupang"):
+        pills.append(f'<a href="{esc(lk["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="mall-pill cp">쿠팡 ↗</a>')
+    if lk.get("toss"):
+        pills.append(f'<a href="{esc(lk["toss"])}" target="_blank" rel="nofollow sponsored noopener" class="mall-pill toss">토스쇼핑 ↗</a>')
+    if lk.get("naver"):
+        pills.append(f'<a href="{esc(lk["naver"])}" target="_blank" rel="nofollow sponsored noopener" class="mall-pill">네이버 ↗</a>')
+    if lk.get("linkprice"):
+        pills.append(f'<a href="{esc(lk["linkprice"])}" target="_blank" rel="nofollow sponsored noopener" class="mall-pill">{esc(lk.get("linkpriceLabel") or "제휴몰")} ↗</a>')
+    if lk.get("adpick"):
+        pills.append(f'<a href="{esc(lk["adpick"])}" target="_blank" rel="nofollow sponsored noopener" class="mall-pill">{esc(lk.get("adpickLabel") or "오픈마켓")} ↗</a>')
+    return f'<div class="card-links">{"".join(pills)}</div>' if pills else ""
+
+
 def render_price_block(p, mode="card"):
     cp = p.get("coupangPrice") or p.get("msrp", "")
     msrp = p.get("msrp", "")
@@ -721,6 +764,7 @@ def build():
         tags_str = "|".join(p.get("tags", []))
         search_txt = f'{p["title"]} {p["brand"]} {p["modelName"]} {p.get("verdict","")} {tags_str}'.lower()
         hero_attr = ' data-hero="1" style="display:none;"' if idx == 0 else ''
+        card_links_html = render_card_links(p)
         cards.append(f"""
         <article class="card"{hero_attr} data-cat="{esc(p["category"])}" data-tags="{esc(tags_str)}" data-search="{esc(search_txt)}">
           <a href="/p/{esc(p["slug"])}/" class="card-thumb">{img_tag}</a>
@@ -733,6 +777,7 @@ def build():
               {price_html}
               <a href="/p/{esc(p["slug"])}/" class="card-read">분석 보기</a>
             </div>
+            {card_links_html}
           </div>
         </article>""")
 
@@ -762,9 +807,11 @@ def build():
           <div class="hero-meta" style="align-items:flex-end;">
             {feat_price_html}
           </div>
-          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
             <a href="/p/{esc(feat["slug"])}/" class="btn-primary">전문 분석 읽기 {SVG_ARROW}</a>
-            {f'<a href="{esc(feat["links"]["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline">쿠팡 판매가 확인 {SVG_ARROW}</a>' if feat.get("links",{}).get("coupang") else ''}
+            {f'<a href="{esc(feat["links"]["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline">쿠팡 보기 {SVG_ARROW}</a>' if feat.get("links",{}).get("coupang") else ''}
+            {f'<a href="{esc(feat["links"]["toss"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline" style="border-color:#99f6e4; color:#0f766e;">토스쇼핑 {SVG_ARROW}</a>' if feat.get("links",{}).get("toss") else ''}
+            {f'<a href="{esc(feat["links"]["naver"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline">네이버 {SVG_ARROW}</a>' if feat.get("links",{}).get("naver") else ''}
           </div>
         </div>
         <a href="/p/{esc(feat["slug"])}/" class="hero-img">{feat_img}</a>
@@ -782,6 +829,7 @@ def build():
       <span style="font-size:12px; color:#71717a; font-weight:600; margin-right:4px;">상황별 찾기:</span>
       {"".join(tag_btns)}
     </div>
+    <div style="font-size:11.5px; color:#a1a1aa; margin:-10px 0 14px;">페이지 내 제휴 링크를 통해 구매 시 소정의 수수료를 제공받을 수 있으며, 판매가는 실시간 변동됩니다.</div>
 
     <section id="grid" class="grid">{"".join(cards)}</section>
 
