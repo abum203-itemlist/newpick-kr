@@ -61,6 +61,7 @@ def run():
     pending = [x for x in queue if x.get("status") in allowed]
     if not pending:
         print(f"QUEUE: 0 items ready to publish ({len(queue)} total in queue).")
+        sync_affiliate_links()
         return
 
     with open(DATA_PATH, "r", encoding="utf-8") as f:
@@ -170,6 +171,47 @@ def run():
         with open(DATA_PATH, "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=2)
     print(f"QUEUE SYNC DONE: {added} new products merged.")
+
+    # Sync Pickle's multi-affiliate links (toss / linkprice / adpick / naver)
+    sync_affiliate_links()
+
+
+def sync_affiliate_links():
+    try:
+        url = f"{LEDGER_URL}?action=affiliate_links"
+        req = urllib.request.Request(url, headers={"User-Agent": "NewPickSync/1.0"})
+        res = json.loads(urllib.request.urlopen(req, timeout=20).read().decode("utf-8"))
+        if not res.get("ok"):
+            return
+        items = res.get("items") or []
+    except Exception as e:
+        print(f"[WARN] Could not fetch affiliate_links: {e}")
+        return
+    if not items:
+        return
+
+    with open(DATA_PATH, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    by_id = {p["id"]: p for p in data.get("products", [])}
+    changed = 0
+    for row in items:
+        pid = str(row.get("productId") or "").strip().upper()
+        plat = str(row.get("platform") or "").strip().lower()
+        link = str(row.get("url") or "").strip()
+        label = str(row.get("label") or "").strip()
+        if pid not in by_id or plat not in ("toss", "linkprice", "adpick", "naver", "official") or not link.startswith("http"):
+            continue
+        links = by_id[pid].setdefault("links", {})
+        if links.get(plat) != link:
+            links[plat] = link
+            if label and plat in ("linkprice", "adpick"):
+                links[f"{plat}Label"] = label
+            changed += 1
+            print(f"[AFF-LINK] {pid}.{plat} updated")
+    if changed > 0:
+        with open(DATA_PATH, "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, indent=2)
+    print(f"AFFILIATE LINKS SYNC DONE: {changed} updated ({len(items)} total in sheet).")
 
 
 if __name__ == "__main__":

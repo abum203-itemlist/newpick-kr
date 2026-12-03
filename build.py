@@ -851,6 +851,17 @@ def build():
                 <a href="{esc(links["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-primary" style="padding:8px 14px; white-space:nowrap;">최저가 보기 {SVG_ARROW}</a>
               </div>
             </div>''')
+        if links.get("toss"):
+            price_rows.append(f'''<div class="price-item">
+              <div class="price-item-left">
+                <div><strong>토스쇼핑</strong><span class="verdict-pill vp-pick" style="margin-left:6px;">특가 · 적립</span></div>
+                <span style="font-size:12px; color:#71717a;">토스페이 추가할인 · 공동구매 특가 확인</span>
+              </div>
+              <div class="price-item-right">
+                <span style="font-size:13.5px; color:#52525b;">실시간 할인가 확인</span>
+                <a href="{esc(links["toss"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline" style="padding:8px 14px; white-space:nowrap;">토스쇼핑 {SVG_ARROW}</a>
+              </div>
+            </div>''')
         if links.get("naver"):
             price_rows.append(f'''<div class="price-item">
               <div class="price-item-left">
@@ -858,8 +869,32 @@ def build():
                 <span style="font-size:12px; color:#71717a;">스토어별 적립 · 할인 비교</span>
               </div>
               <div class="price-item-right">
-                <span style="font-size:14px; color:#52525b;">실시간 비교</span>
+                <span style="font-size:13.5px; color:#52525b;">실시간 비교</span>
                 <a href="{esc(links["naver"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline" style="padding:8px 14px; white-space:nowrap;">가격 비교 {SVG_ARROW}</a>
+              </div>
+            </div>''')
+        if links.get("linkprice"):
+            lp_label = links.get("linkpriceLabel") or "제휴 온라인몰"
+            price_rows.append(f'''<div class="price-item">
+              <div class="price-item-left">
+                <div><strong>{esc(lp_label)}</strong></div>
+                <span style="font-size:12px; color:#71717a;">카드할인 · 쿠폰 적용가 비교</span>
+              </div>
+              <div class="price-item-right">
+                <span style="font-size:13.5px; color:#52525b;">실시간 할인가 확인</span>
+                <a href="{esc(links["linkprice"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline" style="padding:8px 14px; white-space:nowrap;">판매처 보기 {SVG_ARROW}</a>
+              </div>
+            </div>''')
+        if links.get("adpick"):
+            ap_label = links.get("adpickLabel") or "11번가 · G마켓 · 오픈마켓"
+            price_rows.append(f'''<div class="price-item">
+              <div class="price-item-left">
+                <div><strong>{esc(ap_label)}</strong></div>
+                <span style="font-size:12px; color:#71717a;">오픈마켓 쿠폰 · 특가 비교</span>
+              </div>
+              <div class="price-item-right">
+                <span style="font-size:13.5px; color:#52525b;">실시간 할인가 확인</span>
+                <a href="{esc(links["adpick"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline" style="padding:8px 14px; white-space:nowrap;">판매처 보기 {SVG_ARROW}</a>
               </div>
             </div>''')
         if links.get("official"):
@@ -989,7 +1024,7 @@ def build():
 
           {faq_section_html}
 
-          <div class="disclosure">{esc(site["ftcNotice"])}</div>
+          <div class="disclosure">{esc(site["ftcNotice"])}{" 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다." if links.get("toss") else ""}</div>
           {f'<div style="margin-top:20px; font-size:12.5px; color:#71717a;"><strong>참고 출처:</strong><ul style="margin:6px 0 0; padding-left:18px;">{src_li}</ul></div>' if src_li else ''}
 
           {related_html}
