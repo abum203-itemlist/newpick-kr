@@ -768,7 +768,12 @@ def build():
         for c in data["categories"]
     ]
 
-    all_tags = ["전체 고민", "재택·작업 효율", "1만원대 가성비", "1인 가구 필수", "겨울 방한"]
+    preferred_tags = ["재택·작업 효율", "1만원대 가성비", "1인 가구 필수", "겨울 방한"]
+    present_tags = {t for p in products for t in p.get("tags", [])}
+    active_tag_list = [t for t in preferred_tags if t in present_tags] + [
+        t for t in sorted(present_tags) if t not in preferred_tags
+    ]
+    all_tags = ["전체 고민"] + active_tag_list
     tag_btns = [
         f'<button class="tag-chip{" active" if i == 0 else ""}" onclick="filterTag(\'{esc(t)}\', this)">{"#" + esc(t) if i > 0 else esc(t)}</button>'
         for i, t in enumerate(all_tags)
@@ -860,20 +865,42 @@ def build():
     <div style="font-size:11.5px; color:#a1a1aa; margin:-4px 0 14px;">페이지 내 제휴 링크를 통해 구매 시 소정의 수수료를 제공받을 수 있으며, 판매가는 실시간 변동됩니다.</div>
 
     <section id="grid" class="grid">{"".join(cards)}</section>
+    <div id="emptyState" style="display:none; text-align:center; padding:48px 16px; color:#71717a; border:1px dashed #e4e4e7; border-radius:12px; margin-bottom:24px;">
+      <p style="margin:0 0 12px; font-size:14px;">조건에 맞는 상품이 없습니다.</p>
+      <button type="button" onclick="resetFilters()" class="btn-outline" style="cursor:pointer;">전체 상품 보기</button>
+    </div>
 
     <script>
       let activeCat = 'all';
       let activeTag = '전체 고민';
-      function filterCat(cat, btn) {{
+      function setActiveTab(cat) {{
         activeCat = cat;
-        document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
-        if (btn) btn.classList.add('active');
+        document.querySelectorAll('.tab').forEach(b => {{
+          const m = (b.getAttribute('onclick') || '').match(/'([^']+)'/);
+          b.classList.toggle('active', !!(m && m[1] === cat));
+        }});
+      }}
+      function setActiveTag(tag) {{
+        activeTag = tag;
+        document.querySelectorAll('.tag-chip').forEach(b => {{
+          const m = (b.getAttribute('onclick') || '').match(/'([^']+)'/);
+          b.classList.toggle('active', !!(m && m[1] === tag));
+        }});
+      }}
+      function filterCat(cat, btn) {{
+        setActiveTab(cat);
+        if (activeTag !== '전체 고민') setActiveTag('전체 고민');
         applyFilter();
       }}
       function filterTag(tag, btn) {{
-        activeTag = tag;
-        document.querySelectorAll('.tag-chip').forEach(b => b.classList.remove('active'));
-        if (btn) btn.classList.add('active');
+        setActiveTag(tag);
+        if (tag !== '전체 고민' && activeCat !== 'all') setActiveTab('all');
+        applyFilter();
+      }}
+      function resetFilters() {{
+        document.getElementById('q').value = '';
+        setActiveTab('all');
+        setActiveTag('전체 고민');
         applyFilter();
       }}
       function applyFilter() {{
@@ -883,6 +910,7 @@ def build():
         const heroEl = document.getElementById('heroSec');
         if (heroEl) heroEl.style.display = isDefault ? '' : 'none';
         const isNum = /^\d+$/.test(q);
+        let shown = 0;
         document.querySelectorAll('#grid .card').forEach(el => {{
           if (isDefault && el.dataset.hero === '1') {{
             el.style.display = 'none';
@@ -891,8 +919,12 @@ def build():
           const okCat = activeCat === 'all' || el.dataset.cat === activeCat;
           const okTag = activeTag === '전체 고민' || (el.dataset.tags || '').split('|').includes(activeTag);
           const okQ = !q || (isNum ? (el.dataset.code === q.padStart(3, '0') || el.dataset.codeInt === String(parseInt(q, 10))) : el.dataset.search.includes(q));
-          el.style.display = (okCat && okTag && okQ) ? 'flex' : 'none';
+          const vis = okCat && okTag && okQ;
+          el.style.display = vis ? 'flex' : 'none';
+          if (vis) shown++;
         }});
+        const emptyEl = document.getElementById('emptyState');
+        if (emptyEl) emptyEl.style.display = shown === 0 ? 'block' : 'none';
       }}
       function openExactMatch() {{
         const visible = Array.from(document.querySelectorAll('#grid .card')).filter(el => el.style.display !== 'none');
