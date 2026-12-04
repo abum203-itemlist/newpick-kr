@@ -32,6 +32,99 @@
   ],
   "products": [
     {
+      "id": "NP-009",
+      "slug": "ckr-cnll520nw",
+      "category": "living",
+      "brand": "쿠쿠",
+      "modelName": "CKR-CNLL520NW",
+      "title": "고메큐브 41L 미니 김치냉장고",
+      "coupangKeyword": "쿠쿠 CKR-CNLL520NW",
+      "releaseDate": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "msrp": "349,000원",
+      "coupangPrice": "383,320원",
+      "isRocket": false,
+      "imageUrl": "https://ads-partners.coupang.com/image1/sXAEGDmuSL1hu84asb2Rllesh9jRwkqWZfnKCm_PKzPZgY54SwS2HpdUVuCasmeUk6J5RvU2OllNdfgzIaVkJBt22YSGU2ZXGG2YVT-SXtXyYW3Ov1nQWMFQMXSLtSB2TECclcVgeTOobrI80MPGUC5BYyS0IMehjT--MVjF9xcRNVyHPUO1fAtXjxfnv5fi2_jpWs5Jvic17oSTbdd6XRGEMMY7xywzv9d6OVSwrhL94u7F0vEl3TnZYFfP19PYiSel4HHuMy1bhz_w0V9wupxfSC72kLKqLfNtQvWVoH1EpmRcTL-Djxb_bpSfKMozAi5M9CqD9vL2ofVfgo71rO3kxXMfSohmt6sqsi5CH13NyzQAhy0YeHDqN_tqLW09s32RqjX2f7RdBDMfUX2uvxFKjaJCzlfXiF1e0vRuF79CHAcpClZ27SjwjFGc1LYi8nI5Er4Cp1ZPZkNDOsKCIg_vqzVl4qywyhaLq5aZNCpqyq1WZljinX78CR9UAq7zC9FEj7D7BSwybwbg-3AUtW2NQKqbXM2AKShVc6dv164=",
+      "verdict": "1~2인 가구가 포장김치와 음료를 함께 보관하기에 딱 맞는 뚜껑형 미니 김치냉장고. 메탈쿨링으로 온도 유지가 안정적이고 하단 바퀴로 자리 이동이 쉬워 작은 주방·원룸에 잘 맞는다.",
+      "badge": "검증 완료",
+      "badgeType": "pick",
+      "cautionHook": "단, 김치통은 별도 구매이고 41L라 김장 대용량 보관은 안 된다",
+      "tags": [],
+      "scores": {
+        "가성비": 4.4,
+        "성능·품질": 4.3,
+        "실용성": 4.5
+      },
+      "specs": [
+        [
+          "용량",
+          "41L"
+        ],
+        [
+          "형태",
+          "뚜껑형"
+        ],
+        [
+          "냉각",
+          "메탈쿨링"
+        ],
+        [
+          "크기",
+          "370x585x513mm"
+        ],
+        [
+          "색상",
+          "노블화이트"
+        ]
+      ],
+      "mediaSummary": "1~2인 가구가 포장김치와 음료를 함께 보관하기에 딱 맞는 뚜껑형 미니 김치냉장고. 메탈쿨링으로 온도 유지가 안정적이고 하단 바퀴로 자리 이동이 쉬워 작은 주방·원룸에 잘 맞는다.",
+      "buyerPros": [
+        "메탈쿨링으로 온도 유지가 안정적이다",
+        "구입김치·주류·밀키트 모드가 있어 활용도가 높다",
+        "하단 바퀴가 있어 혼자서 자리 이동이 쉽다"
+      ],
+      "buyerCons": [
+        "김치통이 포함되지 않아 따로 사야 한다",
+        "41L라 김장철 대용량 보관에는 부족하다",
+        "새 모델이라 쿠팡 후기가 아직 적다"
+      ],
+      "checkpoints": [
+        "김치통 포함 여부를 확인했는지",
+        "설치 공간 370x585x513mm가 맞는지",
+        "보관할 김치량이 41L 안에 들어가는지"
+      ],
+      "alternatives": [],
+      "recommendedFor": "포장김치·맥주·밀키트를 함께 보관할 1~2인 가구",
+      "notRecommendedFor": "김장 김치를 대량으로 보관해야 하는 가구",
+      "faqs": [
+        [
+          "김치통이 포함되나요?",
+          "아니요, 김치통은 별도 구매입니다."
+        ],
+        [
+          "소음이 큰가요?",
+          "저소음 설계이나 설치 환경에 따라 체감이 다를 수 있습니다."
+        ]
+      ],
+      "links": {
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9775790316&itemId=29263947405&vendorItemId=96386834397&traceid=V0-153-8f242dcaec2ae39f&requestid=20261204164822345259181972&token=31850C%7CGM&pt=0&slot=1",
+        "naver": "",
+        "official": ""
+      },
+      "sources": [
+        {
+          "name": "쿠팡 파트너스 공식 상품 정보",
+          "url": "https://www.coupang.com"
+        },
+        {
+          "name": "네이버 쇼핑 쿠쿠 CKR-CNLL520NW 비교 검색",
+          "url": "https://search.shopping.naver.com/search/all?query=%EC%BF%A0%EC%BF%A0+CKR-CNLL520NW"
+        }
+      ],
+      "imageLocked": true,
+      "priceCheckedAt": "2026-12-04 16:48"
+    },
+    {
       "id": "NP-007",
       "slug": "shinil-seh-h800v-ecofan-cube-heater",
       "category": "global",

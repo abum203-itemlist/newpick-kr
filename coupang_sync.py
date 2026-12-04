@@ -74,30 +74,35 @@ def matches_brand(prod_name, tokens):
     return any(re.sub(r"\s+", "", t) in low for t in tokens)
 
 
-def extract_keyword_rules(keyword, brand_tokens):
-    """Return (category_nouns, modifier_tokens) from search keyword."""
-    if not keyword:
+def extract_keyword_rules(keyword, brand_tokens, title=""):
+    """Return (category_nouns, modifier_tokens) from search keyword + title."""
+    if not keyword and not title:
         return [], []
     brand_set = {re.sub(r"\s+", "", b) for b in brand_tokens}
-    ko_words = re.findall(r"[가-힣]{2,}", str(keyword))
+    ko_words = [
+        w for w in re.findall(r"[가-힣]{2,}", str(keyword or ""))
+        if w.lower() not in brand_set and not any(w.lower() in b or b in w.lower() for b in brand_set if len(b) >= 2)
+    ]
     category_nouns = []
     if ko_words:
         last_ko = ko_words[-1]
         category_nouns.append(last_ko)
         # Handle compound nouns like 고속충전기->충전기, 큐브히터->히터, 진공청소기->청소기
-        for suf in ("충전기", "청소기", "정수기", "가습기", "제습기", "선풍기", "손난로", "모니터", "히터", "드링크", "배터리", "마우스", "키보드", "이어폰", "헤드폰"):
+        for suf in ("충전기", "청소기", "정수기", "가습기", "제습기", "선풍기", "손난로", "모니터", "히터", "드링크", "배터리", "마우스", "키보드", "이어폰", "헤드폰", "냉장고"):
             if last_ko.endswith(suf) and suf not in category_nouns:
                 category_nouns.append(suf)
 
-    raw_tokens = re.findall(r"[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*|[가-힣]{2,}", str(keyword).lower())
-    generic = {"신제품", "가성비", "초고속", "대용량", "휴대용", "충전식", "가정용", "원룸", "추천", "무선", "미니", "소형"}
+    combined = f"{keyword or ''} {title or ''}".lower()
+    raw_tokens = re.findall(r"[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*|[가-힣]{2,}", combined)
+    generic = {"신제품", "가성비", "초고속", "대용량", "휴대용", "충전식", "가정용", "원룸", "추천", "무선", "미니", "소형", "검증", "리뷰"}
     modifiers = []
     for tok in raw_tokens:
         if len(tok) < 2 or tok in generic or tok in brand_set or tok in category_nouns:
             continue
         if any(tok in b or b in tok for b in brand_set if len(b) >= 2):
             continue
-        modifiers.append(tok)
+        if tok not in modifiers:
+            modifiers.append(tok)
     return category_nouns, modifiers
 
 
@@ -110,11 +115,11 @@ def is_knockoff_or_unrelated(prod_name, keyword):
     return False
 
 
-def pick_best_item(items, msrp_int, brand_str="", keyword=""):
+def pick_best_item(items, msrp_int, brand_str="", keyword="", title=""):
     if not items:
         return None
     tokens = extract_brand_tokens(brand_str)
-    cat_nouns, mod_tokens = extract_keyword_rules(keyword, tokens)
+    cat_nouns, mod_tokens = extract_keyword_rules(keyword, tokens, title=title)
 
     filtered = []
     for x in items:
@@ -133,9 +138,10 @@ def pick_best_item(items, msrp_int, brand_str="", keyword=""):
     if not filtered:
         return None
 
-    # Strictly require at least 1 model/line modifier match when modifiers exist (prevents same-brand wrong-model swap)
+    # Require at least 1 model/line modifier match when modifiers exist (prevents same-brand wrong-model swap)
+    # Exception: if keyword is an exact alphanumeric model code and Coupang returned only 1 branded item in total, trust Coupang's catalog match
     with_mod = [(h, x) for (h, x) in filtered if h >= 1]
-    if mod_tokens and not with_mod:
+    if mod_tokens and not with_mod and len(filtered) > 1:
         return None
     pool = with_mod if with_mod else filtered
 
@@ -166,7 +172,7 @@ def pick_best_item(items, msrp_int, brand_str="", keyword=""):
     return in_band[0][1]
 
 
-def search_coupang(keyword, access_key, secret_key, msrp_int=None, brand_str="", limit=10):
+def search_coupang(keyword, access_key, secret_key, msrp_int=None, brand_str="", title="", limit=10):
     path = "/v2/providers/affiliate_open_api/apis/openapi/v1/products/search"
     query = urllib.parse.urlencode({"keyword": keyword, "limit": limit})
     req = urllib.request.Request(
@@ -182,7 +188,7 @@ def search_coupang(keyword, access_key, secret_key, msrp_int=None, brand_str="",
     if str(res.get("rCode")) != "0":
         return None
     items = (res.get("data") or {}).get("productData") or []
-    return pick_best_item(items, msrp_int, brand_str=brand_str, keyword=keyword)
+    return pick_best_item(items, msrp_int, brand_str=brand_str, keyword=keyword, title=title)
 
 
 def sync_all():
@@ -204,7 +210,7 @@ def sync_all():
         msrp_int = parse_price(p.get("msrp"))
         brand_str = p.get("brand", "")
         try:
-            hit = search_coupang(kw, ak, sk, msrp_int=msrp_int, brand_str=brand_str, limit=10)
+            hit = search_coupang(kw, ak, sk, msrp_int=msrp_int, brand_str=brand_str, title=p.get("title", ""), limit=10)
             if hit:
                 price = hit.get("productPrice")
                 if price:
