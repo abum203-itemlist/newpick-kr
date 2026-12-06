@@ -6,7 +6,7 @@
     "baseUrl": "https://newpick-kr.pages.dev",
     "contactEmail": "",
     "ftcNotice": "뉴픽의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-06 12:55"
+    "lastPriceSync": "2026-12-06 22:29"
   },
   "categories": [
     {
@@ -31,6 +31,138 @@
     }
   ],
   "products": [
+    {
+      "id": "NP-011",
+      "slug": "fbhe150-pwk",
+      "category": "living",
+      "brand": "위닉스",
+      "modelName": "FBHE150-PWK",
+      "title": "위닉스 저소음 멀티 온풍기 FBHE150-PWK",
+      "coupangKeyword": "위닉스 FBHE150-PWK",
+      "releaseDate": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "msrp": "139,000원",
+      "coupangPrice": "139,000원",
+      "isRocket": false,
+      "imageUrl": "https://ads-partners.coupang.com/image1/5o9JogGM4aHm5tk-5ibS6T4srZDbuWhKLfCd7UncWyFLA_YuU6j0iOSMJukKunN3X5dAGFmjOzh2sk2u0Qsu3eBcavgoXt4vMt3fueiVcx174DMjUo1J10GyJ1pyUeLO7ze_s1g6YoGqUQoIqmgVsEROd6aEL1M3XuVX8nC6ednfTmBXmjMdlM4ahPzpxZ0JAeynJpDSPr5k5tzPS1ste8-NCtHZ6YPsISv2Mr0h7hzUiNJmreqBgGnIYLHiZTZj8cvmVOERbanHRjrdw7-EyLa8nq7HPNxlw1ABXXU7c4YnP2bZTfMyCPRAaWgEKILXbZjUi2WLCPxARsxA2UalHimL2hh3tT18fXdq7gPvriSAigha8YOX1mjB0hzoB0eLlzONdd_AzABSMmsce7CQ_mjpGKvq9KwBo8aOhFcdks8_l1PyQbDzYX3tyW_3P7KkA0jV2mpclzxJbmUrL7IzulNI54febPTw6kmN-dYQcnRZ9bc4iKRUA5ghtlAXjtdhIXH42zUd0Vi2eSWu1MnmnKrYdtOvJu0U7qU6213tJf-mOA==",
+      "verdict": "팬 소리와 1,500W 전기요금은 감안해야 하지만, IP24 방수와 과열·기울기·자동꺼짐 안전장치, 스탠드·벽걸이 겸용으로 방과 욕실을 오가며 쓰기 좋은 멀티 온풍기",
+      "badge": "검증 완료",
+      "badgeType": "pick",
+      "cautionHook": "1,500W라 전기요금이 만만치 않고 팬 소리도 있습니다. 그래도 욕실까지 쓸 수 있는 온풍기를 찾는다면 볼 만합니다.",
+      "tags": [],
+      "scores": {
+        "가성비": 4.4,
+        "성능·품질": 4.3,
+        "실용성": 4.5
+      },
+      "specs": [
+        [
+          "소비전력",
+          "1,500W(PTC 온풍기)"
+        ],
+        [
+          "난방 면적",
+          "33㎡(10평, 제조사 표기)"
+        ],
+        [
+          "크기",
+          "450×140×145mm"
+        ],
+        [
+          "무게",
+          "2.5kg"
+        ],
+        [
+          "온도 조절",
+          "4단·자동 온도 조절"
+        ],
+        [
+          "타이머",
+          "15분·30분·1시간·2시간"
+        ],
+        [
+          "설치",
+          "스탠드·벽걸이 겸용(무타공 스티커 가능)"
+        ],
+        [
+          "리모컨",
+          "무선리모컨 포함"
+        ],
+        [
+          "방수",
+          "IP24 생활방수"
+        ],
+        [
+          "안전장치",
+          "과열·기울기 보호, 4시간 연속 사용 시 자동 꺼짐, 인체 감지"
+        ],
+        [
+          "출시",
+          "2026년 10월"
+        ],
+        [
+          "제조·AS",
+          "중국 제조, (주)위닉스 수입, AS 1544-5081"
+        ]
+      ],
+      "mediaSummary": "팬 소리와 1,500W 전기요금은 감안해야 하지만, IP24 방수와 과열·기울기·자동꺼짐 안전장치, 스탠드·벽걸이 겸용으로 방과 욕실을 오가며 쓰기 좋은 멀티 온풍기",
+      "buyerPros": [
+        "넘어짐·과열 차단, 자동 꺼짐까지 안전장치가 세분화됨",
+        "IP24 생활방수라 욕실에도 설치 가능",
+        "스탠드·벽걸이 겸용으로 방과 욕실을 오가며 사용 가능",
+        "2.5kg 가벼워 이동이 쉬움",
+        "무선리모컨·타이머·인체 감지 등 편의 기능"
+      ],
+      "buyerCons": [
+        "팬 방식이라 작동 소리와 바람이 있음",
+        "1,500W라 전기요금 부담이 큼(하루 4시간씩 30일이면 약 180kWh)",
+        "멀티탭 사용 불가, 단독 전용 콘센트 필요",
+        "과열 시 플러그를 뽑았다 다시 꽂아야 함",
+        "난방 면적 33㎡는 제조사 표기로 실제 체감은 단열·천장 높이에 따라 다름",
+        "샤워기 물이 바로 닿는 자리에는 설치 불가"
+      ],
+      "checkpoints": [
+        "쿠팡 리스팅 모델명이 FBHE150-PWK인지 확인",
+        "단독 콘센트 사용 가능 여부 확인",
+        "벽걸이 설치 시 무타공 스티커 부착면이 매끄럽고 평평한지 확인",
+        "욕실 설치 위치가 샤워기 물줄기에서 벗어났는지 확인",
+        "구매 전 가격 재확인(채널별 가격 차이 큼)"
+      ],
+      "alternatives": [],
+      "recommendedFor": "방과 욕실을 오가며 쓸 온풍기를 찾는 사람|스탠드·벽걸이 겸용 설치를 원하는 사람|안전장치가 세분화된 온풍기를 찾는 사람",
+      "notRecommendedFor": "조용한 방에서 잘 때 켜 둘 온풍기를 찾는 사람|넓은 거실 전체를 데울 온풍기를 찾는 사람|전기요금 부담을 최소화하고 싶은 사람",
+      "faqs": [
+        [
+          "욕실에서 써도 되나요?",
+          "IP24 생활방수라 욕실 설치는 되지만, 샤워기 물이 직접 닿는 자리에는 설치하면 안 됩니다."
+        ],
+        [
+          "전기요금은 얼마나 나오나요?",
+          "1,500W 기준 하루 4시간씩 30일이면 약 180kWh로, 누진 구간에 따라 달라집니다."
+        ],
+        [
+          "소음이 심한가요?",
+          "팬 방식이라 작동 소리와 바람이 있습니다. 조용한 방에서 잘 때 켜 두는 용도에는 맞지 않을 수 있습니다."
+        ]
+      ],
+      "links": {
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9828138782&itemId=29437110974&vendorItemId=96420523118&traceid=V0-153-74580bed4078225d&requestid=20261206222933698086058097&token=31850C%7CMIXED&pt=0&slot=7",
+        "naver": "",
+        "official": ""
+      },
+      "sources": [
+        {
+          "name": "쿠팡 파트너스 공식 상품 정보",
+          "url": "https://www.coupang.com"
+        },
+        {
+          "name": "네이버 쇼핑 위닉스 FBHE150-PWK 비교 검색",
+          "url": "https://search.shopping.naver.com/search/all?query=%EC%9C%84%EB%8B%89%EC%8A%A4+FBHE150-PWK"
+        }
+      ],
+      "imageLocked": true,
+      "priceCheckedAt": "2026-12-06 22:29"
+    },
     {
       "id": "NP-010",
       "slug": "40oz-1-18l",
@@ -232,7 +364,7 @@
       "releaseDate": "2026-10-20",
       "updatedAt": "2026-12-03",
       "msrp": "169,000원",
-      "coupangPrice": "150,000원",
+      "coupangPrice": "151,900원",
       "isRocket": false,
       "imageUrl": "https://ads-partners.coupang.com/image1/KLlyyMdX0P80of1xKAG-ebik4eXcqq2UhAbV6h0AhWXZM49N2x_ML9DAznL5lO6QR7e3bPoNT8mt0GUx-vJbzHpem1_TMdPKmxwNx70QwMNzrw9gBn2WR8fqrdd-vVRYBh9Fjil-vgVL3ZiOUEhQZysgTTKYCP7QKGdCzBoAK_SlkhGNYUh_aVnqVWMGOLSPNl8kXgPF3AwZYaqNhQULpbl6bMbyVc6eBlYwQeg7TPHQfTWVa94c8vAogC2gv-5JOeoFrVOg6AUXxc4qeVK9y-8PrFPZaL-Ol2oSr4JToimcjWJtP8-8AVfyGxCXGdUFVU4pw_Zh0wdRHeFluQ2Wju8QxttaWt3ErZAg2JzREwSbZa7OmJhxI5RYjROQo9K9h8Nlywpt6vVXgc9zEUPfx38EtWCYHS6a87xc_cMkAZthUaMoPvngne_r9p8fE6PVu7Iray96nvKUlQOv0o-spyI5XeNPP_KXIJcWMDeFEJSlUH-b7HWUjmyCSlyKa6soprsjm6NJMepzx54W38_0M5WxngCOb17wdWewjXRiULxLRw==",
       "verdict": "10초 만에 열기가 올라오는 12인치 반사판 구조와 280W/600W 저전력 2단 조절이 강점. 다리 분리로 탁상·스탠드 겸용이 가능해 원룸·책상 발밑·캠핑 보조난방에 최적화됐지만, 넓은 방 전체 난방 대용으로는 출력이 부족하다.",
@@ -315,7 +447,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9795096982&itemId=29328294806&vendorItemId=94322193803&traceid=V0-153-f64ae86566e95e25&requestid=20261206125511020220318727&token=31850C%7CGM&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9795096982&itemId=29547983684&vendorItemId=96453728771&traceid=V0-153-f64ae86566e95e25&requestid=20261206222939404001603387&token=31850C%7CGM&pt=0&slot=3",
         "naver": "",
         "official": ""
       },
@@ -329,7 +461,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EC%8B%A0%EC%9D%BC+SEH-H800V"
         }
       ],
-      "priceCheckedAt": "2026-12-06 12:55",
+      "priceCheckedAt": "2026-12-06 22:29",
       "imageLocked": true
     },
     {
@@ -426,7 +558,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8438320635&itemId=24406651640&vendorItemId=91421384761&traceid=V0-153-6ef2c7aa7c3d7bc8&requestid=20261206125512976040583095&token=31850C%7CGM&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8438320635&itemId=24406651640&vendorItemId=91421384761&traceid=V0-153-6ef2c7aa7c3d7bc8&requestid=20261206222941272185150910&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/2amhnY",
@@ -442,7 +574,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EB%A5%B4%EC%A0%A0+LZHD-P20"
         }
       ],
-      "priceCheckedAt": "2026-12-06 12:55",
+      "priceCheckedAt": "2026-12-06 22:29",
       "imageLocked": true
     },
     {
@@ -526,7 +658,7 @@
       "recommendedFor": "재택근무·엑셀·웹리서치·노트북 투잡으로 10만원대 듀얼모니터가 필요한 분",
       "notRecommendedFor": "인쇄·디자인용 정밀 색보정이나 144Hz FPS 게이밍이 목적인 분",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8238773437&itemId=23711594437&vendorItemId=96026893751&traceid=V0-153-8d080851425f813c&requestid=20261206125515301323783231&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8238773437&itemId=23711594437&vendorItemId=96026893751&traceid=V0-153-8d080851425f813c&requestid=20261206222943203001604395&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": ""
       },
@@ -546,7 +678,7 @@
       "tags": [
         "재택·작업 효율"
       ],
-      "priceCheckedAt": "2026-12-06 12:55",
+      "priceCheckedAt": "2026-12-06 22:29",
       "faqs": [
         [
           "노트북 USB-C 케이블 하나만 연결해도 화면과 전원이 동시에 들어오나요?",
@@ -639,7 +771,7 @@
       "recommendedFor": "노트북·스마트폰·이어폰 충전기를 하나로 통합하려는 직장인·여행자",
       "notRecommendedFor": "100W 이상 고출력 게이밍 노트북 메인 어댑터 대용",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8501971941&itemId=24611924547&vendorItemId=93748804168&traceid=V0-153-f69ba702c57f12b4&requestid=20261206125517173309113464&token=31850C%7CMIXED&pt=0&slot=7",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8501971941&itemId=24611924547&vendorItemId=93748804168&traceid=V0-153-f69ba702c57f12b4&requestid=20261206222945036298171252&token=31850C%7CGM&pt=0&slot=2",
         "naver": "",
         "official": ""
       },
@@ -660,7 +792,7 @@
         "재택·작업 효율",
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-06 12:55",
+      "priceCheckedAt": "2026-12-06 22:29",
       "faqs": [
         [
           "3개 포트를 동시에 꽂으면 최대 65W가 그대로 유지되나요?",
@@ -753,7 +885,7 @@
       "recommendedFor": "차량 내부·책상·키보드·창틀 틈새를 깔끔하게 관리하려는 운전자 및 1인 가구",
       "notRecommendedFor": "거실·방 전체를 청소하는 메인 스틱 청소기 대용",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8810716494&itemId=25665946695&vendorItemId=95337328755&traceid=V0-153-a1b1ca1db3b79a86&requestid=20261206125519045124750388&token=31850C%7CMIXED&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8810716494&itemId=25665946695&vendorItemId=95337328755&traceid=V0-153-a1b1ca1db3b79a86&requestid=20261206222946915298171716&token=31850C%7CGM&pt=0&slot=1",
         "naver": "",
         "official": ""
       },
@@ -773,7 +905,7 @@
       "tags": [
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-06 12:55",
+      "priceCheckedAt": "2026-12-06 22:29",
       "faqs": [
         [
           "차량 매트에 박힌 모래나 반려동물 털도 잘 빨아들이나요?",
@@ -867,7 +999,7 @@
       "recommendedFor": "생수 페트병 쓰레기가 부담스러운 1~3인 가구·전월세 거주자",
       "notRecommendedFor": "얼음·온수가 즉시 나오는 직수 정수기 편의성이 꼭 필요한 분",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8776260509&itemId=25532502894&vendorItemId=92524190293&traceid=V0-153-8427cacfc9a3c6ac&requestid=20261206125520895024745545&token=31850C%7CMIXED&pt=0&slot=7",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8776260509&itemId=25532502894&vendorItemId=92524190293&traceid=V0-153-8427cacfc9a3c6ac&requestid=20261206222948964001605791&token=31850C%7CGM&pt=0&slot=2",
         "naver": "",
         "official": ""
       },
@@ -887,7 +1019,7 @@
       "tags": [
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-06 12:55",
+      "priceCheckedAt": "2026-12-06 22:29",
       "faqs": [
         [
           "수돗물 소독약(염소) 냄새가 진짜 안 나나요?",
@@ -911,7 +1043,7 @@
       "releaseDate": "2026-11-27",
       "updatedAt": "2026-12-01",
       "msrp": "36,000원",
-      "coupangPrice": "29,900원",
+      "coupangPrice": "25,020원",
       "isRocket": true,
       "imageUrl": "https://ads-partners.coupang.com/image1/nGk-fpwe44s-9O6YnPi6BhfTqiuCVlT6wT6FoXT6a8OHLqx5qgj2D-EPzvj00Q82t2ZTzjuT31POEaD9t74he-j1ytVftv0ncH9hRYXxCK93O0SJn6ScJRLoIK04v7lUMtbgTtA7ofwpQ69y0u0IXI8fKG-yAt5-UN7U3I5kIQW9VBr_QN2nMl6i_fFPNAlvs1U6wse01iq_wObjSqCj0gD8ExsObUQxctZtMKRW1ybqsZqTi36EC1JsMm40D6im6K9n69KzcYj76iEGSexq9GIjkUjk-yXRbUKMwwLM0X0NE4oRNe4wRN4x62Qm_7gOzNhgbE-F0fxo4_346DVKDfykvepJdcSAh_tCtuL5hzhOuQoewdKpN5BPO3locN5vh_iXEzZdckdDrklxHX8p8UXPEE2PJ60gkzmQgyYThfeByasGDZ2U8NoLRbKiJFBSJ7DoBkJ1jI5HweXNOWr635qOrrmJXyn4zKDE2dEalzaRK63XFs42rPbSf3BAlxBPPqEgonHcxby88F8=",
       "verdict": "쉐이커 세척의 귀찮음을 없앤 파우치형 + 당류 1~2g대 저당 설계로, 바쁜 출근길이나 야간 근무 중 식사 대용으로 실용성이 높다.",
@@ -972,7 +1104,7 @@
       "recommendedFor": "아침 거르기 쉬운 직장인, 야간·외근 중 간편하고 든든한 한 끼가 필요한 분",
       "notRecommendedFor": "1회당 최저 단가만 따지는 대용량 헬스 보충제 사용자",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9591420190&itemId=28645981901&vendorItemId=95588561040&traceid=V0-153-96c2628807775531&clickBeacon=dcb52180-f128-11f1-8a29-cab74425f053%7E3&requestid=20261206125522813024746074&token=31850C%7CMIXED&pt=1&slot=2",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9468118165&itemId=28186470565&vendorItemId=95140977679&traceid=V0-153-9ee5d4012e7ebf2b&requestid=20261206222950838086052243&token=31850C%7CMIXED&pt=0&slot=9",
         "naver": "",
         "official": ""
       },
@@ -993,7 +1125,7 @@
         "재택·작업 효율",
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-06 12:55",
+      "priceCheckedAt": "2026-12-06 22:29",
       "faqs": [
         [
           "우유 대신 물만 넣어도 비리지 않고 잘 섞이나요?",
@@ -1078,7 +1210,7 @@
       "recommendedFor": "겨울철 출퇴근·야간 이동·야외 대기가 잦아 양손 보온이 필요한 분",
       "notRecommendedFor": "하루 12시간 이상 충전 없이 초장시간 발열이 필요한 극한 야외 작업",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9192039458&itemId=27040677659&vendorItemId=94009139543&traceid=V0-153-163126df16ed64ad&requestid=20261206125524699192106058&token=31850C%7CGM&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9192039458&itemId=27040677659&vendorItemId=94009139543&traceid=V0-153-163126df16ed64ad&requestid=20261206222952671131473182&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": ""
       },
@@ -1098,7 +1230,7 @@
       "tags": [
         "겨울 방한"
       ],
-      "priceCheckedAt": "2026-12-06 12:55",
+      "priceCheckedAt": "2026-12-06 22:29",
       "faqs": [
         [
           "양쪽 분리했을 때 각각 몇 시간 정도 따뜻한가요?",
