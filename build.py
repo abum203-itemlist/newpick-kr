@@ -731,6 +731,7 @@ def layout(site, title, desc, body_html, canonical_path="/", ld_json=None, body_
   <link rel="icon" type="image/png" href="/assets/favicon.png" />
   <meta name="google-site-verification" content="Jf1EddXbU1SasXWr0PgY8LExEmYtsbLtgVSDlVWWygU" />
   <meta name="naver-site-verification" content="b598a7a58fd88c54d1255d2460d2e2f1af23650e" />
+  <script>(function(){try{if(navigator.webdriver||localStorage.getItem('sk_ignore')==='1'){var ob=navigator.sendBeacon&&navigator.sendBeacon.bind(navigator);if(ob)navigator.sendBeacon=function(u,d){return String(u).indexOf('cloudflareinsights')!==-1?true:ob(u,d);};var of=window.fetch;if(of)window.fetch=function(u,o){return String(u&&u.url||u).indexOf('cloudflareinsights')!==-1?Promise.resolve(new Response('',{status:204})):of.apply(this,arguments);};document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('script[src*="cloudflareinsights"]').forEach(function(s){s.remove();});});}}catch(e){}})();</script>
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <style>{CSS}</style>
   {ld_tag}
@@ -1363,6 +1364,7 @@ ADMIN_TEMPLATE = """<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="robots" content="noindex, nofollow" />
 <title>신상콕 관리자</title>
+<script>(function(){try{var ob=navigator.sendBeacon&&navigator.sendBeacon.bind(navigator);if(ob)navigator.sendBeacon=function(u,d){return String(u).indexOf('cloudflareinsights')!==-1?true:ob(u,d);};document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('script[src*="cloudflareinsights"]').forEach(function(s){s.remove();});});}catch(e){}})();</script>
 <style>
   body { margin:0; font-family:Pretendard,-apple-system,"Malgun Gothic",sans-serif; background:#f8f8f6; color:#111; padding:24px 16px 60px; }
   .wrap { max-width:900px; margin:0 auto; }
@@ -1421,7 +1423,7 @@ ADMIN_TEMPLATE = """<!DOCTYPE html>
     </div>
     <div class="box"><h2>많이 본 페이지</h2><table id="pages"></table></div>
     <div class="box"><h2>유입 경로</h2><table id="refs"></table></div>
-    <p class="note">· 방문은 한 사람이 여러 페이지를 봐도 1번으로 세고, 조회는 페이지를 연 횟수예요.<br>· 대표님과 운영자의 접속도 같이 집계돼요. 날짜는 UTC 기준이라 한국 시간과 최대 9시간 차이가 날 수 있어요.<br>· 통계는 5분마다 갱신돼요.</p>
+    <p class="note">· ✓ 현재 브라우저는 방문자 통계에서 자동 제외 설정됐어요.<br>· 방문은 한 사람이 여러 페이지를 봐도 1번으로 세고, 조회는 페이지를 연 횟수예요.<br>· 날짜는 UTC 기준이라 한국 시간과 최대 9시간 차이가 날 수 있어요. 통계는 5분마다 갱신돼요.</p>
   </div>
 </div>
 <script>
@@ -1437,6 +1439,7 @@ ADMIN_TEMPLATE = """<!DOCTYPE html>
       const res = await fetch(API, { method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify({ action:'admin_stats', pin: pin }) });
       const d = await res.json();
       if (!d.ok) { msg.style.color = '#dc2626'; msg.textContent = d.message || '불러오지 못했어요.'; return; }
+      try { localStorage.setItem('sk_ignore', '1'); } catch (e) {}
       render(d);
       document.getElementById('loginBox').style.display = 'none';
       document.getElementById('dash').style.display = 'block';

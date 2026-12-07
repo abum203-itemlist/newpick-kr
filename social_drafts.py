@@ -133,6 +133,7 @@ def build_drafts():
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
   <title>신상콕 SNS 홍보 초안 복붙함 (관리자용)</title>
+  <script>(function(){try{localStorage.setItem('sk_ignore','1');var ob=navigator.sendBeacon&&navigator.sendBeacon.bind(navigator);if(ob)navigator.sendBeacon=function(u,d){return String(u).indexOf('cloudflareinsights')!==-1?true:ob(u,d);};document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('script[src*="cloudflareinsights"]').forEach(function(s){s.remove();});});}catch(e){}})();</script>
   <style>
     body {{ margin:0; font-family:Pretendard,-apple-system,sans-serif; background:#f8f8f6; color:#111; padding:24px 16px 60px; }}
     .wrap {{ max-width:1120px; margin:0 auto; }}
