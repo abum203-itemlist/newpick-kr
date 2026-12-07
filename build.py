@@ -751,7 +751,7 @@ def layout(site, title, desc, body_html, canonical_path="/", ld_json=None, body_
   <footer>
     <div class="wrap foot-in">
       <div><strong>{esc(site["name"])} ({esc(site["englishName"])})</strong> · {esc(site["tagline"])}</div>
-      <div><a href="/about/">편집 원칙</a> · <a href="/privacy/">개인정보처리방침</a> · <a href="/contact/">문의</a></div>
+      <div><a href="/about/">편집 원칙</a> · <a href="/privacy/">개인정보처리방침</a> · <a href="/contact/">문의</a> · <a href="/admin/" rel="nofollow">관리자</a></div>
     </div>
     <div class="wrap" style="margin-top:8px; font-size:11.5px; color:#a1a1aa;">{esc(site["ftcNotice"])}</div>
   </footer>
