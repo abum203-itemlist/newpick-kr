@@ -14,9 +14,9 @@ SVG_SEARCH = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke
 SVG_CHECK = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#15803d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>'
 SVG_MINUS = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#b91c1c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg>'
 ASSETS_DIR = os.path.join(ROOT, "assets")
-BRAND_LOGO_HTML = '<img src="/assets/logo-np.png" alt="뉴픽 로고" width="30" height="30" style="display:block; object-fit:contain; flex-shrink:0;" />'
-MAGPIE_HERO_HTML = '<img src="/assets/mascot-magpie.png" alt="뉴픽 까치 마스코트" width="56" height="48" style="display:block; object-fit:contain; flex-shrink:0;" />'
-MAGPIE_VERDICT_HTML = '<img src="/assets/mascot-magpie.png" alt="뉴픽 에디터" width="52" height="44" style="display:block; object-fit:contain; flex-shrink:0;" />'
+BRAND_LOGO_HTML = '<img src="/assets/logo-np.png" alt="신상콕 로고" width="30" height="30" style="display:block; object-fit:contain; flex-shrink:0;" />'
+MAGPIE_HERO_HTML = '<img src="/assets/mascot-magpie.png" alt="신상콕 까치 마스코트" width="56" height="48" style="display:block; object-fit:contain; flex-shrink:0;" />'
+MAGPIE_VERDICT_HTML = '<img src="/assets/mascot-magpie.png" alt="신상콕 에디터" width="52" height="44" style="display:block; object-fit:contain; flex-shrink:0;" />'
 
 CSS = """
 :root {
@@ -1237,7 +1237,7 @@ def build():
         <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
           <div>
             <label for="cName" style="display:block; font-size:13px; font-weight:700; margin-bottom:6px;">이름 또는 닉네임 <span style="font-weight:400; color:#71717a;">(선택)</span></label>
-            <input id="cName" type="text" placeholder="예: 김뉴픽" style="width:100%; padding:10px 12px; border:1px solid #d4d4d8; border-radius:8px; font:inherit; font-size:14px;" />
+            <input id="cName" type="text" placeholder="예: 김신상콕" style="width:100%; padding:10px 12px; border:1px solid #d4d4d8; border-radius:8px; font:inherit; font-size:14px;" />
           </div>
           <div>
             <label for="cEmail" style="display:block; font-size:13px; font-weight:700; margin-bottom:6px;">회신받을 이메일 <span style="font-weight:400; color:#71717a;">(답변 필요 시)</span></label>
@@ -1286,8 +1286,8 @@ def build():
     </article>"""
 
     static_pages = [
-        ("about", "편집 원칙", f'<article class="article-wrap"><div class="kicker">ABOUT NEWPICK</div><h1 class="article-title">뉴픽 편집 원칙</h1><p>뉴픽(NewPick)은 새롭게 출시되거나 주목받는 소비재·IT·생활 신제품의 공식 스펙, 전문 매체 평가, 실사용자 후기를 교차 검증해 구매 전 꼭 필요한 정보만 정리하는 독립 제품 리서치 미디어입니다.</p><p>광고성 찬사를 배제하고, 모든 리뷰에 장점뿐 아니라 단점·구매 전 체크포인트·동급 대안 모델을 함께 제시합니다.</p></article>'),
-        ("privacy", "개인정보처리방침", f'<article class="article-wrap"><div class="kicker">PRIVACY</div><h1 class="article-title">개인정보처리방침</h1><p>뉴픽은 회원가입을 요구하지 않으며 이용자의 개인정보를 직접 수집·저장하지 않습니다. 온라인 문의를 통해 자발적으로 입력된 이름·이메일은 문의 답변 목적에만 사용 후 파기됩니다. 제휴 링크(쿠팡 파트너스, 네이버 쇼핑커넥트, 토스쇼핑, 링크프라이스, 애드픽 등) 이동 시 해당 외부 플랫폼의 정책이 적용됩니다.</p><p>문의: <a href="/contact/" style="text-decoration:underline; color:#0f766e; font-weight:600;">뉴픽 온라인 문의 페이지</a></p></article>'),
+        ("about", "편집 원칙", f'<article class="article-wrap"><div class="kicker">ABOUT NEWPICK</div><h1 class="article-title">신상콕 편집 원칙</h1><p>신상콕(SinsangKok)은 새롭게 출시되거나 주목받는 소비재·IT·생활 신제품의 공식 스펙, 전문 매체 평가, 실사용자 후기를 교차 검증해 구매 전 꼭 필요한 정보만 정리하는 독립 제품 리서치 미디어입니다.</p><p>광고성 찬사를 배제하고, 모든 리뷰에 장점뿐 아니라 단점·구매 전 체크포인트·동급 대안 모델을 함께 제시합니다.</p></article>'),
+        ("privacy", "개인정보처리방침", f'<article class="article-wrap"><div class="kicker">PRIVACY</div><h1 class="article-title">개인정보처리방침</h1><p>신상콕은 회원가입을 요구하지 않으며 이용자의 개인정보를 직접 수집·저장하지 않습니다. 온라인 문의를 통해 자발적으로 입력된 이름·이메일은 문의 답변 목적에만 사용 후 파기됩니다. 제휴 링크(쿠팡 파트너스, 네이버 쇼핑커넥트, 토스쇼핑, 링크프라이스, 애드픽 등) 이동 시 해당 외부 플랫폼의 정책이 적용됩니다.</p><p>문의: <a href="/contact/" style="text-decoration:underline; color:#0f766e; font-weight:600;">신상콕 온라인 문의 페이지</a></p></article>'),
         ("contact", "제보 · 문의", contact_form_html)
     ]
     for slug, label, body in static_pages:
@@ -1358,7 +1358,7 @@ ADMIN_TEMPLATE = """<!DOCTYPE html>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="robots" content="noindex, nofollow" />
-<title>뉴픽 관리자</title>
+<title>신상콕 관리자</title>
 <style>
   body { margin:0; font-family:Pretendard,-apple-system,"Malgun Gothic",sans-serif; background:#f8f8f6; color:#111; padding:24px 16px 60px; }
   .wrap { max-width:900px; margin:0 auto; }
@@ -1388,7 +1388,7 @@ ADMIN_TEMPLATE = """<!DOCTYPE html>
 </head>
 <body>
 <div class="wrap">
-  <h1>뉴픽 관리자</h1>
+  <h1>신상콕 관리자</h1>
   <p class="sub">방문자 통계 (Cloudflare Web Analytics) · 이 페이지는 검색에 노출되지 않아요</p>
 
   <div class="box" id="loginBox">

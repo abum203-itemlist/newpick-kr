@@ -65,9 +65,9 @@ def build_drafts():
             f"⚠ {caution}\n"
             f"{cons_lines}\n\n"
             f"📌 상세 스펙·최저가 확인 방법\n"
-            f"👉 프로필 링크(뉴픽) 접속 → 검색창에 [{code3}] 입력!\n"
-            f"(틱톡에서 링크 안 보이면 네이버/구글에 '뉴픽' 검색 → {code3})\n\n"
-            f"#뉴픽 #내돈내산검증 #신제품리뷰 #{p['brand'].split()[0]}"
+            f"👉 프로필 링크(신상콕) 접속 → 검색창에 [{code3}] 입력!\n"
+            f"(틱톡에서 링크 안 보이면 네이버/구글에 '신상콕' 검색 → {code3})\n\n"
+            f"#신상콕 #내돈내산검증 #신제품리뷰 #{p['brand'].split()[0]}"
         )
 
         # 3. Pinterest (Direct destination URL + visual description)
@@ -77,10 +77,10 @@ def build_drafts():
             f"설명:\n{p.get('verdict', '')}\n"
             f"• 핵심 주의: {caution}\n"
             f"• 참고 가격: {price_line}\n"
-            f"실구매 후기 기반 장단점과 판매처별 가격 비교를 뉴픽에서 확인하세요."
+            f"실구매 후기 기반 장단점과 판매처별 가격 비교를 신상콕에서 확인하세요."
         )
 
-        # 4. Naver Blog (700-char safe summary + bridge link to NewPick)
+        # 4. Naver Blog (700-char safe summary + bridge link to SinsangKok)
         blog_post = (
             f"제목: {p['brand']} {p['modelName']} 솔직 단점 정리 — 사기 전 꼭 볼 3가지\n\n"
             f"출시 직후 홍보 글만 보고 결제하기 전에, 스펙과 실구매자 불만부터 교차 정리해 봤습니다.\n\n"
@@ -89,7 +89,7 @@ def build_drafts():
             f"■ 실구매자 공통 아쉬운 점\n{cons_lines}\n\n"
             f"■ 참고 가격 ({p.get('priceCheckedAt', '최근')} 확인)\n{price_line}\n\n"
             f"■ 전체 스펙표 · 동급 경쟁 모델 비교 · 판매처별 최저가\n"
-            f"아래 뉴픽(NewPick) 상세 리포트에서 한눈에 확인하실 수 있습니다.\n{url}"
+            f"아래 신상콕(SinsangKok) 상세 리포트에서 한눈에 확인하실 수 있습니다.\n{url}"
         )
 
         cards_html.append(f"""
@@ -105,7 +105,7 @@ def build_drafts():
             <div class="box">
               <div class="bar"><strong>스레드 · 페북 본문 (링크 제외)</strong><button onclick="copyEl('th-b-{idx}', this)">복사</button></div>
               <textarea id="th-b-{idx}" rows="8" readonly>{esc(threads_body)}</textarea>
-              <div class="bar" style="margin-top:8px;"><strong>첫 댓글용 뉴픽 단축링크</strong><button onclick="copyEl('th-c-{idx}', this)">복사</button></div>
+              <div class="bar" style="margin-top:8px;"><strong>첫 댓글용 신상콕 단축링크</strong><button onclick="copyEl('th-c-{idx}', this)">복사</button></div>
               <textarea id="th-c-{idx}" rows="2" readonly>{esc(threads_comment)}</textarea>
             </div>
             <div class="box">
@@ -129,7 +129,7 @@ def build_drafts():
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>뉴픽 SNS 홍보 초안 복붙함 (관리자용)</title>
+  <title>신상콕 SNS 홍보 초안 복붙함 (관리자용)</title>
   <style>
     body {{ margin:0; font-family:Pretendard,-apple-system,sans-serif; background:#f8f8f6; color:#111; padding:24px 16px 60px; }}
     .wrap {{ max-width:1120px; margin:0 auto; }}
@@ -149,7 +149,7 @@ def build_drafts():
 </head>
 <body>
   <div class="wrap">
-    <h1>뉴픽 (NewPick) SNS 홍보 초안 자동 생성함</h1>
+    <h1>신상콕 (SinsangKok) SNS 홍보 초안 자동 생성함</h1>
     <p class="sub">새 제품이 올라오거나 가격이 갱신될 때마다 자동 업데이트됩니다. 폰에서 복사 버튼만 눌러 스레드·X·네이버 블로그에 바로 올리세요. (검색엔진 미노출 noindex)</p>
     {"".join(cards_html)}
   </div>
