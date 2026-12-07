@@ -1338,7 +1338,127 @@ def build():
     with open(os.path.join(DIST, "llms.txt"), "w", encoding="utf-8") as f:
         f.write("\n".join(llms_lines))
 
-    print(f"BUILT {len(products)} editorial reviews + {len(static_pages)} trust pages + llms.txt -> {DIST}")
+    # Private admin dashboard (/admin/): PIN-protected visitor stats via ledger web app (noindex)
+    path_names = {"/": "홈 (메인)", "/contact/": "문의 페이지", "/about/": "편집 원칙", "/privacy/": "개인정보처리방침", "/sns-drafts/": "SNS 초안함"}
+    for p in products:
+        nm = re.search(r"(\d+)", p["id"])
+        c3 = nm.group(1).zfill(3) if nm else p["id"]
+        path_names[f'/p/{p["slug"]}/'] = f'#{c3} {p["brand"]} {p["modelName"]}'
+        path_names[f"/{c3}/"] = f"#{c3} 단축주소"
+    admin_html = ADMIN_TEMPLATE.replace("__API__", "https://script.google.com/macros/s/AKfycbye1vDqQ9sjDAlgNMGHJ3v6ZpMSoQCkWAqW9iISmCI_smRrZOCfjJW41pVH7VUYv4Kt/exec").replace("__NAMES__", json.dumps(path_names, ensure_ascii=False))
+    os.makedirs(os.path.join(DIST, "admin"), exist_ok=True)
+    with open(os.path.join(DIST, "admin", "index.html"), "w", encoding="utf-8") as f:
+        f.write(admin_html)
+
+    print(f"BUILT {len(products)} editorial reviews + {len(static_pages)} trust pages + llms.txt + admin -> {DIST}")
+
+ADMIN_TEMPLATE = """<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>뉴픽 관리자</title>
+<style>
+  body { margin:0; font-family:Pretendard,-apple-system,"Malgun Gothic",sans-serif; background:#f8f8f6; color:#111; padding:24px 16px 60px; }
+  .wrap { max-width:900px; margin:0 auto; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { font-size:13px; color:#71717a; margin:0 0 20px; }
+  .box { background:#fff; border:1px solid #e4e4e7; border-radius:12px; padding:18px; margin-bottom:16px; }
+  .box h2 { font-size:15px; margin:0 0 12px; }
+  .login { display:flex; gap:8px; }
+  input { flex:1; padding:10px 12px; border:1px solid #d4d4d8; border-radius:8px; font-size:14px; }
+  button { background:#111; color:#fff; border:none; border-radius:8px; padding:10px 18px; font-weight:700; cursor:pointer; }
+  .msg { font-size:13px; margin-top:10px; color:#dc2626; min-height:18px; }
+  .cards { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+  .card { background:#f4f4f5; border-radius:10px; padding:12px; }
+  .card b { display:block; font-size:22px; }
+  .card span { font-size:12px; color:#52525b; }
+  .bars { display:flex; align-items:flex-end; gap:6px; height:130px; padding-top:8px; }
+  .bar { flex:1; background:#0f766e; border-radius:4px 4px 0 0; min-height:2px; position:relative; }
+  .bar i { position:absolute; top:-16px; left:0; right:0; text-align:center; font-size:11px; font-style:normal; color:#52525b; }
+  .labels { display:flex; gap:6px; font-size:10.5px; color:#71717a; margin-top:4px; }
+  .labels span { flex:1; text-align:center; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  td { padding:7px 4px; border-bottom:1px solid #f4f4f5; }
+  td.n { text-align:right; font-weight:700; width:60px; }
+  .note { font-size:12px; color:#71717a; line-height:1.6; }
+  @media (max-width:640px) { .cards { grid-template-columns:repeat(2,1fr); } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>뉴픽 관리자</h1>
+  <p class="sub">방문자 통계 (Cloudflare Web Analytics) · 이 페이지는 검색에 노출되지 않아요</p>
+
+  <div class="box" id="loginBox">
+    <h2>관리자 비밀번호</h2>
+    <div class="login">
+      <input id="pin" type="password" placeholder="비밀번호 입력" autocomplete="off" onkeydown="if(event.key==='Enter')load()" />
+      <button onclick="load()">보기</button>
+    </div>
+    <div class="msg" id="msg"></div>
+  </div>
+
+  <div id="dash" style="display:none;">
+    <div class="box">
+      <h2>방문 요약 <span style="font-weight:400; font-size:12px; color:#71717a;" id="upd"></span></h2>
+      <div class="cards">
+        <div class="card"><b id="cToday">-</b><span>오늘 방문</span></div>
+        <div class="card"><b id="cYest">-</b><span>어제 방문</span></div>
+        <div class="card"><b id="c7">-</b><span>최근 7일 방문</span></div>
+        <div class="card"><b id="cV7">-</b><span>최근 7일 페이지 조회</span></div>
+      </div>
+    </div>
+    <div class="box">
+      <h2>일별 방문 (최근 14일)</h2>
+      <div class="bars" id="bars"></div>
+      <div class="labels" id="labels"></div>
+    </div>
+    <div class="box"><h2>많이 본 페이지</h2><table id="pages"></table></div>
+    <div class="box"><h2>유입 경로</h2><table id="refs"></table></div>
+    <p class="note">· 방문은 한 사람이 여러 페이지를 봐도 1번으로 세고, 조회는 페이지를 연 횟수예요.<br>· 대표님과 운영자의 접속도 같이 집계돼요. 날짜는 UTC 기준이라 한국 시간과 최대 9시간 차이가 날 수 있어요.<br>· 통계는 5분마다 갱신돼요.</p>
+  </div>
+</div>
+<script>
+  const API = "__API__";
+  const NAMES = __NAMES__;
+  function esc(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+  async function load() {
+    const pin = document.getElementById('pin').value.trim();
+    const msg = document.getElementById('msg');
+    if (!pin) { msg.textContent = '비밀번호를 입력해 주세요.'; return; }
+    msg.style.color = '#71717a'; msg.textContent = '불러오는 중...';
+    try {
+      const res = await fetch(API, { method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify({ action:'admin_stats', pin: pin }) });
+      const d = await res.json();
+      if (!d.ok) { msg.style.color = '#dc2626'; msg.textContent = d.message || '불러오지 못했어요.'; return; }
+      render(d);
+      document.getElementById('loginBox').style.display = 'none';
+      document.getElementById('dash').style.display = 'block';
+    } catch (e) { msg.style.color = '#dc2626'; msg.textContent = '연결에 실패했어요. 잠시 뒤 다시 시도해 주세요.'; }
+  }
+  function render(d) {
+    document.getElementById('upd').textContent = '· ' + d.updatedAt + ' 기준';
+    const daily = d.daily || [];
+    const last = daily.slice(-14);
+    const today = last.length ? last[last.length-1] : null;
+    const yest = last.length > 1 ? last[last.length-2] : null;
+    const w = daily.slice(-7);
+    document.getElementById('cToday').textContent = today ? today.visits : 0;
+    document.getElementById('cYest').textContent = yest ? yest.visits : 0;
+    document.getElementById('c7').textContent = w.reduce((a,x)=>a+x.visits,0);
+    document.getElementById('cV7').textContent = w.reduce((a,x)=>a+x.views,0);
+    const max = Math.max(1, ...last.map(x=>x.visits));
+    document.getElementById('bars').innerHTML = last.map(x => '<div class="bar" style="height:' + Math.max(2, Math.round(x.visits/max*110)) + 'px"><i>' + x.visits + '</i></div>').join('');
+    document.getElementById('labels').innerHTML = last.map(x => '<span>' + esc(x.date.slice(5)) + '</span>').join('');
+    document.getElementById('pages').innerHTML = (d.pages||[]).map(x => '<tr><td>' + esc(NAMES[x.path] || x.path) + '<div style="font-size:11px;color:#a1a1aa;">' + esc(x.path) + '</div></td><td class="n">' + x.views + '</td></tr>').join('') || '<tr><td>데이터 없음</td></tr>';
+    document.getElementById('refs').innerHTML = (d.refs||[]).map(x => '<tr><td>' + esc(x.host) + '</td><td class="n">' + x.views + '</td></tr>').join('') || '<tr><td>데이터 없음</td></tr>';
+  }
+</script>
+</body>
+</html>
+"""
 
 if __name__ == "__main__":
     build()
