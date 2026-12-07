@@ -41,7 +41,10 @@ def build_drafts():
         cp = p.get("coupangPrice") or p.get("msrp", "")
         msrp = p.get("msrp", "")
         pct = disc_pct(msrp, p.get("coupangPrice"))
-        price_line = f"정가 {msrp} → 쿠팡 {cp} ({pct}%↓)" if pct > 0 else f"쿠팡 확인가 {cp}"
+        cp_num = parse_price(cp)
+        approx_man = round(cp_num / 10000) if cp_num >= 10000 else 0
+        approx_txt = f"약 {approx_man}만원대" if approx_man >= 1 else (cp or "실시간 변동")
+        price_line = f"출고가 {msrp} → 확인 시점 {approx_txt} ({pct}%↓ · 실시간 할인가 신상콕 확인)" if pct > 0 else f"출고가 {msrp} · 확인 시점 {approx_txt} (실시간 할인가 신상콕 확인)"
         cons = p.get("buyerCons") or []
         pros = p.get("buyerPros") or []
         cons_lines = "\n".join(f"- {c}" for c in cons[:3])

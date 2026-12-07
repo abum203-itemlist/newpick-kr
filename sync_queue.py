@@ -77,10 +77,18 @@ def run():
             max_num = max(max_num, int(m.group(1)))
 
     today = datetime.now(KST).strftime("%Y-%m-%d")
+    max_per_day = int(os.environ.get("NEWPICK_MAX_PER_DAY", "1"))
+    if any(p.get("releaseDate") == today for p in products):
+        print(f"QUEUE: already published a product today ({today}); keeping remaining drafts in backlog.")
+        sync_affiliate_links()
+        return
+
     added = 0
     valid_cats = {"it", "living", "food", "global"}
 
     for item in reversed(pending):
+        if added >= max_per_day:
+            break
         try:
             draft = json.loads(item.get("draftJson") or "{}")
         except Exception:

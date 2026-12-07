@@ -763,7 +763,11 @@ def build():
         data = json.load(f)
     site = data["site"]
     cats = {c["id"]: c for c in data["categories"]}
-    products = data["products"]
+    all_products = data["products"]
+    # Only expose products that have a verified imageUrl so empty cards never appear on live site
+    products = [p for p in all_products if str(p.get("imageUrl") or "").strip().startswith("http")]
+    if not products:
+        products = all_products
 
     if os.path.exists(DIST):
         shutil.rmtree(DIST)

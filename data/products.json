@@ -174,13 +174,13 @@
       "brand": "심플모던",
       "modelName": "트렉 사이드 핸들 텀블러 40oz 1.18L",
       "title": "심플모던 트렉 텀블러 40oz — 스탠리 대안 대용량 텀블러, 국내 출시 첫 검증",
-      "coupangKeyword": "심플모던 트렉 사이드 핸들 텀블러 40oz 1.18L",
+      "coupangKeyword": "심플모던 트렉 텀블러 40oz",
       "releaseDate": "2026-12-05",
       "updatedAt": "2026-12-05",
       "msrp": "85,440원",
-      "coupangPrice": "",
+      "coupangPrice": "77,900원",
       "isRocket": false,
-      "imageUrl": "",
+      "imageUrl": "https://ads-partners.coupang.com/image1/nmVkG9oj4Oz_pBJ6nqW2RW5cAn7Zu5R91eMsOCQWIFx_fsu-1OqpDLjj1-daQ7VqZkpREQo45jZnC_PEzlknhb0NJmfLecRGhmxOapchTgfOEMTvwCBIXu3TNDhpwMZ-J5K9RwSsyFs_RLx2MWtZhDvhaEgPZQBEBUm5kLr9iqWfW13ApKhL6GD_cvYeL3TdyO6AgZSWF4-XeCat3xmbwLMhIqRPK9D_waFTbQJSR8yArOE0XawD4fpLYqs2rTa2Z4SiaPPZreT6dv-FJ4ALybskEPsQTazNbciU_bdKZRLkSpXcSEB8KFeJL8AMJVAJRL6ZjGnSmoE_iklMiQqggo3RF0-OaxIJoLPRYdfCmIjcSylOwWEyj49iFy7E1YJD2gUsPyTvc-YYUNonGWBqZjkSDrK7lcddRwUVYdesxkf6938fVE8SedOWNdSr37u_HKrevn3eq_3PPML_As02m7ikRtxj7Aw1MdMGXKGDewUhGECmk7XqTMUDz6-uSIbtWXkXJa5TCCB5dNuDHl6odueu4dyr24GqznOrgUwnUjhaybI=",
       "verdict": "미국서 검증된 대용량 텀블러가 국내 정식 출시로 구매가 쉬워졌지만, 배송비와 국내 후기 부족은 확인하고 사는 게 낫다",
       "badge": "검증 완료",
       "badgeType": "pick",
@@ -243,7 +243,7 @@
         ]
       ],
       "links": {
-        "coupang": "",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9793832511&itemId=29323724474&vendorItemId=96238181635&traceid=V0-153-03929e725f7cd868&requestid=20261207143632354042543007&token=31850C%7CMIXED&pt=0&slot=8",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/RxkuUR",
@@ -258,7 +258,9 @@
           "name": "네이버 쇼핑 심플모던 트렉 사이드 핸들 텀블러 40oz 1.18L 비교 검색",
           "url": "https://search.shopping.naver.com/search/all?query=%EC%8B%AC%ED%94%8C%EB%AA%A8%EB%8D%98+%ED%8A%B8%EB%A0%89+%EC%82%AC%EC%9D%B4%EB%93%9C+%ED%95%B8%EB%93%A4+%ED%85%80%EB%B8%94%EB%9F%AC+40oz+1.18L"
         }
-      ]
+      ],
+      "priceCheckedAt": "2026-12-07 14:36",
+      "imageLocked": true
     },
     {
       "id": "NP-009",
@@ -473,8 +475,8 @@
       "slug": "lezen-lzhd-p20-dualpot-humidifier",
       "category": "global",
       "brand": "르젠 (LEZEN)",
-      "modelName": "퓨어드롭 2L 가열식 가습기 (LZHD-200Y)",
-      "title": "르젠 퓨어드롭 LZHD-200Y — 간편 통세척 스텐 2L 가열식 가습기, 진짜 살 만할까?",
+      "modelName": "듀웰팟 2L 가열식 가습기 (LZHD-P20 / LZHD-200Y)",
+      "title": "르젠 듀웰팟 LZHD-P20 (LZHD-200Y) — 간편 통세척 스텐 2L 가열식 가습기, 진짜 살 만할까?",
       "coupangKeyword": "르젠 퓨어드롭 LZHD-200Y 가열식 가습기",
       "releaseDate": "2026-10-15",
       "updatedAt": "2026-12-03",
@@ -531,7 +533,7 @@
       ],
       "alternatives": [
         [
-          "르젠 퓨어드롭 LZHD-200Y (본 제품)",
+          "르젠 듀웰팟 LZHD-P20 / LZHD-200Y (본 제품)",
           "119,000원",
           "2L · 스텐 수조 · 간편 통세척",
           "원룸·침실 위생 중시 입문"

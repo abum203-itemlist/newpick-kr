@@ -88,7 +88,7 @@ def extract_keyword_rules(keyword, brand_tokens, title=""):
         last_ko = ko_words[-1]
         category_nouns.append(last_ko)
         # Handle compound nouns like 고속충전기->충전기, 큐브히터->히터, 진공청소기->청소기
-        for suf in ("충전기", "청소기", "정수기", "가습기", "제습기", "선풍기", "손난로", "모니터", "히터", "드링크", "배터리", "마우스", "키보드", "이어폰", "헤드폰", "냉장고"):
+        for suf in ("충전기", "청소기", "정수기", "가습기", "제습기", "선풍기", "손난로", "모니터", "히터", "드링크", "배터리", "마우스", "키보드", "이어폰", "헤드폰", "냉장고", "텀블러", "온풍기"):
             if last_ko.endswith(suf) and suf not in category_nouns:
                 category_nouns.append(suf)
 
@@ -191,6 +191,22 @@ def search_coupang(keyword, access_key, secret_key, msrp_int=None, brand_str="",
     return pick_best_item(items, msrp_int, brand_str=brand_str, keyword=keyword, title=title)
 
 
+def short_keyword_fallback(kw, brand_str):
+    words = [w for w in str(kw or "").split() if w]
+    if len(words) <= 3:
+        return []
+    b = (extract_brand_tokens(brand_str) or [words[0]])[0]
+    ko = re.findall(r"[가-힣]{2,}", kw)
+    cat = ko[-1] if ko else ""
+    mid = [w for w in words[1:] if w != cat and w.lower() != b.lower()]
+    cands = []
+    if mid and cat:
+        cands.append(f"{b} {mid[0]} {cat}")
+    if cat:
+        cands.append(f"{b} {cat}")
+    return [c for c in cands if c != kw]
+
+
 def sync_all():
     ak, sk = load_keys()
     with open(DATA_PATH, "r", encoding="utf-8") as f:
@@ -211,6 +227,13 @@ def sync_all():
         brand_str = p.get("brand", "")
         try:
             hit = search_coupang(kw, ak, sk, msrp_int=msrp_int, brand_str=brand_str, title=p.get("title", ""), limit=10)
+            if not hit:
+                for skw in short_keyword_fallback(kw, brand_str):
+                    time.sleep(0.6)
+                    hit = search_coupang(skw, ak, sk, msrp_int=msrp_int, brand_str=brand_str, title=p.get("title", ""), limit=10)
+                    if hit:
+                        print(f"[FALLBACK-KW] {p['id']} matched via '{skw}'")
+                        break
             if hit:
                 price = hit.get("productPrice")
                 if price:
