@@ -754,7 +754,7 @@ def render_buy_gauge_html(p):
       </div>
       <div>
         <span class="buy-signal-tag" style="background:{sig["bg"]}; color:{sig["color"]};">{esc(sig["label"])}</span>
-        <div class="buy-signal-note">{esc(sig["sub"])}<br><span style="color:#a1a1aa;">80%↑ 추천 · 65~79% 조건부 · 65%↓ 보류</span></div>
+        <div class="buy-signal-note">{esc(sig["sub"])}<div style="display:flex; gap:6px; flex-wrap:wrap; margin-top:6px;"><span style="background:#ccfbf1; color:#0f766e; padding:1px 7px; border-radius:999px; font-size:10.5px; font-weight:700;">● 80%↑ 추천</span><span style="background:#fef3c7; color:#b45309; padding:1px 7px; border-radius:999px; font-size:10.5px; font-weight:700;">● 65~79% 조건부</span><span style="background:#fee2e2; color:#dc2626; padding:1px 7px; border-radius:999px; font-size:10.5px; font-weight:700;">● 65%↓ 보류</span></div></div>
       </div>
       <script>
         (function(){{
