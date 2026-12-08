@@ -713,15 +713,25 @@ def naver_aff_url(lk):
 
 
 def compute_buy_signal(p):
-    """Compute a 35-95% buy-recommendation score from editorial ratings and price merit."""
+    """Compute a 40-94% buy-recommendation score calibrated to badgeType, scores, and discount."""
     scores = [float(v) for v in (p.get("scores") or {}).values() if v is not None]
-    base = (sum(scores) / len(scores) / 5.0 * 100.0) if scores else 74.0
+    avg = (sum(scores) / len(scores)) if scores else 4.2
+    min_s = min(scores) if scores else avg
+    # Calibrate 5-point scale strictly: 4.0 -> 65%, 4.5 -> 80%, 4.8 -> 89%
+    base = 50.0 + (avg - 3.5) * 30.0
+    if min_s <= 4.1:
+        base -= 3.0
+    b_type = p.get("badgeType", "pick")
+    if b_type == "strong":
+        base += 4.0
+    elif b_type == "cond":
+        base -= 8.0
     pct = discount_pct(p.get("msrp"), p.get("coupangPrice")) or 0
-    bonus = min(5, max(0, pct // 5))
+    bonus = min(4, max(0, pct // 8))
     cons = len(p.get("buyerCons") or [])
     pros = len(p.get("buyerPros") or [])
     penalty = 3 if cons > pros else 0
-    val = int(round(max(35, min(95, base + bonus - penalty))))
+    val = int(round(max(40, min(94, base + bonus - penalty))))
     if val >= 80:
         return {"pct": val, "label": "구매 추천", "color": "#0f766e", "bg": "#ccfbf1", "sub": "장점과 가격 메리트가 뚜렷해요"}
     if val >= 65:
