@@ -408,6 +408,10 @@ nav a:hover { color: var(--ink); }
 /* Article Detail */
 .article-wrap { max-width: 820px; margin: 0 auto; padding: 32px 0 64px; }
 .crumb { font-size: 12px; color: var(--muted); margin-bottom: 14px; }
+.back-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+.back-row-bottom { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border); margin-bottom: 0; }
+.back-btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 13px; border-radius: 8px; background: #fff; border: 1px solid var(--border); color: var(--ink); font-size: 13px; font-weight: 700; cursor: pointer; text-decoration: none; font-family: inherit; }
+.back-btn:hover { background: var(--surface); border-color: #a1a1aa; }
 .article-title { font-size: 30px; line-height: 1.3; letter-spacing: -0.03em; margin: 0 0 12px; font-weight: 800; }
 .verdict-box {
   background: var(--surface);
@@ -1121,8 +1125,12 @@ def build():
         <h2 class="sec-h">함께 비교해 본 검증 신제품</h2>
         <div class="rel-grid">{"".join(rel_cards)}</div>''' if rel_cards else ""
 
+        back_bar_top = '<div class="back-row"><button type="button" class="back-btn" onclick="if(history.length>1&&document.referrer){history.back()}else{location.href=\'/\'}">← 뒤로가기</button><a href="/" class="back-btn">전체 리뷰 목록</a></div>'
+        back_bar_bottom = '<div class="back-row back-row-bottom"><button type="button" class="back-btn" onclick="if(history.length>1&&document.referrer){history.back()}else{location.href=\'/\'}">← 뒤로가기</button><a href="/" class="back-btn">전체 리뷰 목록 →</a></div>'
+
         detail_body = f"""
         <article class="article-wrap">
+          {back_bar_top}
           <div class="crumb"><a href="/">홈</a> &nbsp;/&nbsp; {esc(c["name"])} &nbsp;/&nbsp; {esc(p["brand"])}</div>
           <div class="kicker">{esc(c["name"])} · UPDATED {esc(p.get("updatedAt", p["releaseDate"]))}</div>
           <h1 class="article-title">{esc(p["title"])}</h1>
@@ -1178,6 +1186,7 @@ def build():
           {f'<div style="margin-top:20px; font-size:12.5px; color:#71717a;"><strong>참고 출처:</strong><ul style="margin:6px 0 0; padding-left:18px;">{src_li}</ul></div>' if src_li else ''}
 
           {related_html}
+          {back_bar_bottom}
         </article>{sticky_bar_html}"""
 
         product_ld = {
@@ -1295,12 +1304,14 @@ def build():
         ("privacy", "개인정보처리방침", f'<article class="article-wrap"><div class="kicker">PRIVACY</div><h1 class="article-title">개인정보처리방침</h1><p>신상콕은 회원가입을 요구하지 않으며 이용자의 개인정보를 직접 수집·저장하지 않습니다. 온라인 문의를 통해 자발적으로 입력된 이름·이메일은 문의 답변 목적에만 사용 후 파기됩니다. 제휴 링크(쿠팡 파트너스, 네이버 쇼핑커넥트, 토스쇼핑, 링크프라이스, 애드픽 등) 이동 시 해당 외부 플랫폼의 정책이 적용됩니다.</p><p>문의: <a href="/contact/" style="text-decoration:underline; color:#0f766e; font-weight:600;">신상콕 온라인 문의 페이지</a></p></article>'),
         ("contact", "제보 · 문의", contact_form_html)
     ]
+    static_back = '<div class="back-row"><button type="button" class="back-btn" onclick="if(history.length>1&&document.referrer){history.back()}else{location.href=\'/\'}">← 뒤로가기</button><a href="/" class="back-btn">홈으로</a></div>'
     for slug, label, body in static_pages:
         sdir = os.path.join(DIST, slug)
         os.makedirs(sdir, exist_ok=True)
         urls.append(f'{site["baseUrl"].rstrip("/")}/{slug}/')
+        body_with_back = body.replace('<article class="article-wrap">', f'<article class="article-wrap">{static_back}', 1)
         with open(os.path.join(sdir, "index.html"), "w", encoding="utf-8") as f:
-            f.write(layout(site, f'{label} — {site["name"]}', f'{site["name"]} {label}', body, f'/{slug}/'))
+            f.write(layout(site, f'{label} — {site["name"]}', f'{site["name"]} {label}', body_with_back, f'/{slug}/'))
 
     today = datetime.now().strftime("%Y-%m-%d")
     sm_items = "\n".join(f"  <url><loc>{esc(u)}</loc><lastmod>{today}</lastmod></url>" for u in urls)
