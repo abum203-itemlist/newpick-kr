@@ -422,7 +422,40 @@ nav a:hover { color: var(--ink); }
   color: var(--ink);
   display: flex;
   align-items: center;
+  gap: 16px;
+}
+.buy-gauge-wrap {
+  display: flex;
+  align-items: center;
   gap: 14px;
+  flex-shrink: 0;
+  padding-right: 16px;
+  border-right: 1px solid var(--border);
+}
+.buy-gauge {
+  position: relative;
+  width: 82px;
+  height: 82px;
+  flex-shrink: 0;
+}
+.buy-gauge svg { transform: rotate(-90deg); width: 82px; height: 82px; display: block; }
+.buy-gauge-val {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  line-height: 1.05;
+}
+.buy-gauge-val b { font-size: 20px; letter-spacing: -0.03em; }
+.buy-gauge-val small { font-size: 10px; color: var(--muted); font-weight: 600; margin-top: 2px; }
+.buy-signal-tag { display: inline-block; font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 999px; margin-bottom: 5px; }
+.buy-signal-note { font-size: 11.5px; color: var(--muted); margin-top: 4px; line-height: 1.45; }
+@media (max-width: 640px) {
+  .verdict-box { flex-direction: column; align-items: flex-start; }
+  .buy-gauge-wrap { width: 100%; border-right: none; border-bottom: 1px solid var(--border); padding-right: 0; padding-bottom: 12px; }
 }
 .score-row { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
 .score-chip {
@@ -678,6 +711,43 @@ def naver_aff_url(lk):
     return u
 
 
+def compute_buy_signal(p):
+    """Compute a 35-95% buy-recommendation score from editorial ratings and price merit."""
+    scores = [float(v) for v in (p.get("scores") or {}).values() if v is not None]
+    base = (sum(scores) / len(scores) / 5.0 * 100.0) if scores else 74.0
+    pct = discount_pct(p.get("msrp"), p.get("coupangPrice")) or 0
+    bonus = min(5, max(0, pct // 5))
+    cons = len(p.get("buyerCons") or [])
+    pros = len(p.get("buyerPros") or [])
+    penalty = 3 if cons > pros else 0
+    val = int(round(max(35, min(95, base + bonus - penalty))))
+    if val >= 80:
+        return {"pct": val, "label": "구매 추천", "color": "#0f766e", "bg": "#ccfbf1", "sub": "장점과 가격 메리트가 뚜렷해요"}
+    if val >= 65:
+        return {"pct": val, "label": "조건부 추천", "color": "#b45309", "bg": "#fef3c7", "sub": "단점을 감안할 수 있다면 추천해요"}
+    return {"pct": val, "label": "신중 보류", "color": "#dc2626", "bg": "#fee2e2", "sub": "단점·가격 비중이 커 대안 비교 권장"}
+
+
+def render_buy_gauge_html(p):
+    sig = compute_buy_signal(p)
+    r = 34
+    circ = 2 * 3.14159 * r
+    offset = circ * (1 - sig["pct"] / 100.0)
+    return f'''<div class="buy-gauge-wrap">
+      <div class="buy-gauge" aria-label="구매 추천 지수 {sig["pct"]}% ({sig["label"]})">
+        <svg viewBox="0 0 82 82">
+          <circle cx="41" cy="41" r="{r}" fill="none" stroke="#e4e4e7" stroke-width="7"></circle>
+          <circle cx="41" cy="41" r="{r}" fill="none" stroke="{sig["color"]}" stroke-width="7" stroke-linecap="round" stroke-dasharray="{circ:.2f}" stroke-dashoffset="{offset:.2f}"></circle>
+        </svg>
+        <div class="buy-gauge-val" style="color:{sig["color"]};"><b>{sig["pct"]}%</b><small>구매지수</small></div>
+      </div>
+      <div>
+        <span class="buy-signal-tag" style="background:{sig["bg"]}; color:{sig["color"]};">{esc(sig["label"])}</span>
+        <div class="buy-signal-note">{esc(sig["sub"])}<br><span style="color:#a1a1aa;">80%↑ 추천 · 65~79% 조건부 · 65%↓ 보류</span></div>
+      </div>
+    </div>'''
+
+
 def render_card_links(p):
     lk = p.get("links") or {}
     pills = []
@@ -808,9 +878,10 @@ def build():
         c = cats.get(p["category"], {"name": p["category"]})
         price_html = render_price_block(p, mode="card")
         img_tag = f'<img src="{esc(p["imageUrl"])}" alt="{esc(p["modelName"])}" loading="lazy" />' if p.get("imageUrl") else ""
+        sig = compute_buy_signal(p)
         b_type = p.get("badgeType", "pick")
         b_cls = "vp-strong" if b_type == "strong" else ("vp-cond" if b_type == "cond" else "vp-pick")
-        badge_html = f'<span class="verdict-pill {b_cls}">{esc(p.get("badge", "검증 완료"))}</span>'
+        badge_html = f'<span class="verdict-pill {b_cls}">{esc(p.get("badge", "검증 완료"))} · {sig["pct"]}%</span>'
         caution_html = f'<div class="caution-hook">{esc(p["cautionHook"])}</div>' if p.get("cautionHook") else ""
         tags_str = "|".join(p.get("tags", []))
         num_m = re.search(r"(\d+)", p["id"])
@@ -1074,7 +1145,7 @@ def build():
             <div class="quick-buy">
               {qb_price}
               <div class="quick-buy-actions">
-                <a href="{esc(links["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-primary">쿠팡 최저가 보기 {SVG_ARROW}</a>
+                <a href="{esc(links["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-primary">쿠팡 최저가·후기 확인 {SVG_ARROW}</a>
                 <a href="#price-compare" class="btn-outline">판매처 비교</a>
               </div>
               <div style="width:100%; font-size:11px; color:#a1a1aa; border-top:1px solid #f4f4f5; padding-top:8px; margin-top:2px;">쿠팡 파트너스 활동으로 소정의 수수료를 제공받을 수 있으며, 가격은 실시간 변동됩니다.</div>
@@ -1134,7 +1205,7 @@ def build():
           <div class="crumb"><a href="/">홈</a> &nbsp;/&nbsp; {esc(c["name"])} &nbsp;/&nbsp; {esc(p["brand"])}</div>
           <div class="kicker">{esc(c["name"])} · UPDATED {esc(p.get("updatedAt", p["releaseDate"]))}</div>
           <h1 class="article-title">{esc(p["title"])}</h1>
-          <div class="verdict-box">{MAGPIE_VERDICT_HTML}<div><strong>에디터 결론</strong> — {esc(p.get("verdict", ""))}</div></div>
+          <div class="verdict-box">{render_buy_gauge_html(p)}<div>{MAGPIE_VERDICT_HTML} <strong>에디터 결론</strong> — {esc(p.get("verdict", ""))}</div></div>
           {quick_buy_html}
           <div class="score-row">{scores_html}</div>
 
