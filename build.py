@@ -1176,29 +1176,29 @@ def build():
         primary_note = ""
         if links.get("coupang"):
             primary_url = links["coupang"]
-            primary_cta = "쿠팡 최저가·후기 확인"
-            primary_sticky_cta = "쿠팡 최저가"
+            primary_cta = "쿠팡에서 가격·후기·재고 보기"
+            primary_sticky_cta = "가격·후기 보기"
             primary_note = "쿠팡 파트너스 활동으로 소정의 수수료를 제공받을 수 있으며, 가격은 실시간 변동됩니다."
         elif links.get("naver"):
             primary_url = links["naver"]
-            primary_cta = "네이버 최저가·후기 확인"
-            primary_sticky_cta = "네이버 최저가"
+            primary_cta = "네이버에서 가격·후기·재고 보기"
+            primary_sticky_cta = "가격·후기 보기"
             primary_note = "네이버 쇼핑 커넥트 등 제휴 링크를 통해 소정의 수수료를 제공받을 수 있으며, 가격은 실시간 변동됩니다."
         elif links.get("linkprice"):
             lp_nm = links.get("linkpriceLabel") or "제휴몰"
             primary_url = links["linkprice"]
-            primary_cta = f"{lp_nm} 최저가 확인"
-            primary_sticky_cta = f"{lp_nm} 가격"
+            primary_cta = f"{lp_nm} 실시간 가격·재고 보기"
+            primary_sticky_cta = f"{lp_nm} 보기"
             primary_note = "제휴 마케팅 링크를 통해 소정의 수수료를 제공받을 수 있으며, 가격은 실시간 변동됩니다."
         elif links.get("adpick"):
             ap_nm = links.get("adpickLabel") or "오픈마켓"
             primary_url = links["adpick"]
-            primary_cta = f"{ap_nm} 최저가 확인"
-            primary_sticky_cta = f"{ap_nm} 가격"
+            primary_cta = f"{ap_nm} 실시간 가격·재고 보기"
+            primary_sticky_cta = f"{ap_nm} 보기"
             primary_note = "제휴 마케팅 링크를 통해 소정의 수수료를 제공받을 수 있으며, 가격은 실시간 변동됩니다."
         elif links.get("official"):
             primary_url = links["official"]
-            primary_cta = "공식몰 가격·상세 확인"
+            primary_cta = "공식몰 가격·옵션 보기"
             primary_sticky_cta = "공식몰 보기"
             primary_note = "제조사·브랜드 공식 판매처 기준이며, 가격은 실시간 변동됩니다."
 
