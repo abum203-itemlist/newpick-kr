@@ -1167,31 +1167,63 @@ def build():
 
         src_li = "".join(f'<li><a href="{esc(s["url"])}" target="_blank" rel="nofollow noopener" style="text-decoration:underline; color:#3f3f46;">{esc(s["name"])}</a></li>' for s in p.get("sources", []))
 
-        # 1. Top Quick-Buy Price Bar
+        # 1. Top Quick-Buy Price Bar (supports Coupang, Naver, LinkPrice, AdPick, Official)
         quick_buy_html = ""
         sticky_bar_html = ""
+        primary_url = ""
+        primary_cta = ""
+        primary_sticky_cta = ""
+        primary_note = ""
         if links.get("coupang"):
+            primary_url = links["coupang"]
+            primary_cta = "쿠팡 최저가·후기 확인"
+            primary_sticky_cta = "쿠팡 최저가"
+            primary_note = "쿠팡 파트너스 활동으로 소정의 수수료를 제공받을 수 있으며, 가격은 실시간 변동됩니다."
+        elif links.get("naver"):
+            primary_url = links["naver"]
+            primary_cta = "네이버 최저가·후기 확인"
+            primary_sticky_cta = "네이버 최저가"
+            primary_note = "네이버 쇼핑 커넥트 등 제휴 링크를 통해 소정의 수수료를 제공받을 수 있으며, 가격은 실시간 변동됩니다."
+        elif links.get("linkprice"):
+            lp_nm = links.get("linkpriceLabel") or "제휴몰"
+            primary_url = links["linkprice"]
+            primary_cta = f"{lp_nm} 최저가 확인"
+            primary_sticky_cta = f"{lp_nm} 가격"
+            primary_note = "제휴 마케팅 링크를 통해 소정의 수수료를 제공받을 수 있으며, 가격은 실시간 변동됩니다."
+        elif links.get("adpick"):
+            ap_nm = links.get("adpickLabel") or "오픈마켓"
+            primary_url = links["adpick"]
+            primary_cta = f"{ap_nm} 최저가 확인"
+            primary_sticky_cta = f"{ap_nm} 가격"
+            primary_note = "제휴 마케팅 링크를 통해 소정의 수수료를 제공받을 수 있으며, 가격은 실시간 변동됩니다."
+        elif links.get("official"):
+            primary_url = links["official"]
+            primary_cta = "공식몰 가격·상세 확인"
+            primary_sticky_cta = "공식몰 보기"
+            primary_note = "제조사·브랜드 공식 판매처 기준이며, 가격은 실시간 변동됩니다."
+
+        if primary_url:
             qb_price = render_price_block(p, mode="hero")
             quick_buy_html = f'''
             <div class="quick-buy">
               {qb_price}
               <div class="quick-buy-actions">
-                <a href="{esc(links["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-primary">쿠팡 최저가·후기 확인 {SVG_ARROW}</a>
+                <a href="{esc(primary_url)}" target="_blank" rel="nofollow sponsored noopener" class="btn-primary">{esc(primary_cta)} {SVG_ARROW}</a>
                 <a href="#price-compare" class="btn-outline">판매처 비교</a>
               </div>
-              <div style="width:100%; font-size:11px; color:#a1a1aa; border-top:1px solid #f4f4f5; padding-top:8px; margin-top:2px;">쿠팡 파트너스 활동으로 소정의 수수료를 제공받을 수 있으며, 가격은 실시간 변동됩니다.</div>
+              <div style="width:100%; font-size:11px; color:#a1a1aa; border-top:1px solid #f4f4f5; padding-top:8px; margin-top:2px;">{esc(primary_note)}</div>
             </div>'''
             st_pct = f'<span class="discount-pill">{p_pct}%↓</span>' if p_pct > 0 else ""
-            st_rk = '<span class="rocket-tag">로켓</span>' if p.get("isRocket") else ""
+            st_rk = '<span class="rocket-tag">로켓</span>' if (p.get("isRocket") and links.get("coupang")) else ""
             sticky_bar_html = f'''
             <div class="mobile-sticky-bar">
               <div style="display:flex; flex-direction:column; gap:2px;">
                 <div style="display:flex; align-items:baseline; gap:5px;">
                   <strong style="font-size:16px;">{esc(p.get("coupangPrice") or p.get("msrp",""))}</strong>{st_pct}{st_rk}
                 </div>
-                <span class="checked-at">{f"{esc(p_checked)} 확인" if p_checked else "쿠팡 실시간가"}</span>
+                <span class="checked-at">{f"{esc(p_checked)} 확인" if p_checked else "실시간 가격"}</span>
               </div>
-              <a href="{esc(links["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-primary" style="padding:9px 16px; white-space:nowrap;">쿠팡 최저가 {SVG_ARROW}</a>
+              <a href="{esc(primary_url)}" target="_blank" rel="nofollow sponsored noopener" class="btn-primary" style="padding:9px 16px; white-space:nowrap;">{esc(primary_sticky_cta)} {SVG_ARROW}</a>
             </div>'''
 
         # 2. FAQ Section
