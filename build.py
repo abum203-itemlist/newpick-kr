@@ -1394,8 +1394,14 @@ ADMIN_TEMPLATE = """<!DOCTYPE html>
 </head>
 <body>
 <div class="wrap">
-  <h1>신상콕 관리자</h1>
-  <p class="sub">방문자 통계 (Cloudflare Web Analytics) · 이 페이지는 검색에 노출되지 않아요</p>
+  <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;">
+    <div>
+      <h1>신상콕 관리자</h1>
+      <p class="sub" style="margin-bottom:0;">방문자 통계 (Cloudflare Web Analytics) · 이 페이지는 검색에 노출되지 않아요</p>
+    </div>
+    <a href="/" style="display:inline-block; padding:9px 14px; border-radius:8px; background:#fff; border:1px solid #d4d4d8; color:#18181b; text-decoration:none; font-size:13px; font-weight:700;">← 신상콕 홈으로</a>
+  </div>
+  <div style="height:18px;"></div>
 
   <div class="box" id="loginBox">
     <h2>관리자 비밀번호</h2>
