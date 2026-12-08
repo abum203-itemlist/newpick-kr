@@ -439,6 +439,7 @@ nav a:hover { color: var(--ink); }
   flex-shrink: 0;
 }
 .buy-gauge svg { transform: rotate(-90deg); width: 82px; height: 82px; display: block; }
+.buy-gauge-ring { transition: stroke-dashoffset 0.9s cubic-bezier(0.22, 1, 0.36, 1); }
 .buy-gauge-val {
   position: absolute;
   inset: 0;
@@ -737,14 +738,34 @@ def render_buy_gauge_html(p):
       <div class="buy-gauge" aria-label="구매 추천 지수 {sig["pct"]}% ({sig["label"]})">
         <svg viewBox="0 0 82 82">
           <circle cx="41" cy="41" r="{r}" fill="none" stroke="#e4e4e7" stroke-width="7"></circle>
-          <circle cx="41" cy="41" r="{r}" fill="none" stroke="{sig["color"]}" stroke-width="7" stroke-linecap="round" stroke-dasharray="{circ:.2f}" stroke-dashoffset="{offset:.2f}"></circle>
+          <circle class="buy-gauge-ring" cx="41" cy="41" r="{r}" fill="none" stroke="{sig["color"]}" stroke-width="7" stroke-linecap="round" stroke-dasharray="{circ:.2f}" stroke-dashoffset="{circ:.2f}" data-offset="{offset:.2f}"></circle>
         </svg>
-        <div class="buy-gauge-val" style="color:{sig["color"]};"><b>{sig["pct"]}%</b><small>구매지수</small></div>
+        <div class="buy-gauge-val" style="color:{sig["color"]};"><b class="buy-gauge-num" data-target="{sig["pct"]}">0%</b><small>구매지수</small></div>
       </div>
       <div>
         <span class="buy-signal-tag" style="background:{sig["bg"]}; color:{sig["color"]};">{esc(sig["label"])}</span>
         <div class="buy-signal-note">{esc(sig["sub"])}<br><span style="color:#a1a1aa;">80%↑ 추천 · 65~79% 조건부 · 65%↓ 보류</span></div>
       </div>
+      <script>
+        (function(){{
+          var ring = document.currentScript.parentElement.querySelector('.buy-gauge-ring');
+          var num = document.currentScript.parentElement.querySelector('.buy-gauge-num');
+          if (!ring || !num) return;
+          var target = Number(num.getAttribute('data-target') || 0);
+          var dest = ring.getAttribute('data-offset');
+          requestAnimationFrame(function(){{
+            requestAnimationFrame(function(){{ ring.style.strokeDashoffset = dest; }});
+          }});
+          var start = performance.now(), dur = 780;
+          function tick(now){{
+            var t = Math.min(1, (now - start) / dur);
+            var ease = 1 - Math.pow(1 - t, 3);
+            num.textContent = Math.round(target * ease) + '%';
+            if (t < 1) requestAnimationFrame(tick);
+          }}
+          requestAnimationFrame(tick);
+        }})();
+      </script>
     </div>'''
 
 
