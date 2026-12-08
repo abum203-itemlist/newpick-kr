@@ -77,9 +77,10 @@ def run():
             max_num = max(max_num, int(m.group(1)))
 
     today = datetime.now(KST).strftime("%Y-%m-%d")
-    max_per_day = int(os.environ.get("NEWPICK_MAX_PER_DAY", "1"))
-    if any(p.get("releaseDate") == today for p in products):
-        print(f"QUEUE: already published a product today ({today}); keeping remaining drafts in backlog.")
+    max_per_day = int(os.environ.get("NEWPICK_MAX_PER_DAY", "5"))
+    today_count = sum(1 for p in products if p.get("releaseDate") == today)
+    if today_count >= max_per_day:
+        print(f"QUEUE: reached daily limit ({today_count}/{max_per_day}) for {today}; keeping remaining drafts in backlog.")
         sync_affiliate_links()
         return
 
@@ -87,7 +88,7 @@ def run():
     valid_cats = {"it", "living", "food", "global"}
 
     for item in reversed(pending):
-        if added >= max_per_day:
+        if today_count + added >= max_per_day:
             break
         try:
             draft = json.loads(item.get("draftJson") or "{}")
@@ -138,7 +139,7 @@ def run():
             "msrp": raw_msrp,
             "coupangPrice": "",
             "isRocket": False,
-            "imageUrl": "",
+            "imageUrl": str(draft.get("imageUrl") or "").strip(),
             "verdict": draft.get("verdict") or "",
             "badge": draft.get("badge") or "검증 완료",
             "badgeType": draft.get("badgeType") or "pick",
@@ -155,9 +156,9 @@ def run():
             "notRecommendedFor": draft.get("notRecommendedFor") or "",
             "faqs": draft.get("faqs") or [],
             "links": {
-                "coupang": "",
-                "naver": "",
-                "official": "",
+                "coupang": str(draft.get("coupangUrl") or "").strip(),
+                "naver": str(draft.get("naverUrl") or "").strip(),
+                "official": str(draft.get("officialUrl") or "").strip(),
             },
             "sources": draft.get("sources") or [
                 {"name": "쿠팡 파트너스 공식 상품 정보", "url": "https://www.coupang.com"},

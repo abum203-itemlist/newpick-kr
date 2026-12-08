@@ -2,10 +2,8 @@ name: NewPick Auto Sync & Deploy
 
 on:
   schedule:
-    # 08:17, 13:17, 17:17 KST (offset from :00 to avoid GitHub Actions top-of-hour cron drops)
-    - cron: "17 23 * * *"
-    - cron: "17 4 * * *"
-    - cron: "17 8 * * *"
+    # Every 30 minutes (:17 and :47) to match 30-min AI ledger polling without top-of-hour cron drops
+    - cron: "17,47 * * * *"
   workflow_dispatch:
   push:
     branches: ["main"]
