@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-08 15:33"
+    "lastPriceSync": "2026-12-09 03:31"
   },
   "categories": [
     {
@@ -32,6 +32,131 @@
   ],
   "products": [
     {
+      "id": "NP-013",
+      "slug": "np-013",
+      "category": "living",
+      "brand": "모나리자",
+      "modelName": "붕어빵 미용티슈 200매",
+      "title": "모나리자 붕어빵 미용티슈 200매 6개입",
+      "coupangKeyword": "모나리자 붕어빵 미용티슈 200매",
+      "releaseDate": "2026-12-09",
+      "updatedAt": "2026-12-09",
+      "msrp": "11,900원",
+      "coupangPrice": "11,900원",
+      "isRocket": false,
+      "imageUrl": "https://ads-partners.coupang.com/image1/D45FKW3frmnVeL7tDyfrAQWo9hi1BKOVQ0Y-afzqmnQwZesUVUYgzBtjOmyxb0BV1A64zV8DY8wcyxsy0WQUQKRE2ExFCO57_fYpXYF3nmMRdcCqhqqAVCu7QIk7XTz9FqNOBgOF_VS0P4bd4JIlXB3k0laP-2-vXBtP4pE8dAez4-HS3F_k99bYTnjnzJNPhhndjcSZZM-ImuMA7OrvwUxWo8yOMzOJNUzZ3jowlkO5iJQG1qVRnb0hYemLDZu2HKO3gYBdt4Ke69r3Rtre5y64q7A_FZr8zpSKZXI7K6gWwccz7UaPhyi2OkCrmcXcIfUS7cI5YsDmS15pKLYAL1EdYHd1QMoA3mvPEm4si6WnRLBIeJkAzuNLmMTvlWa03D1ZcI9YrjPC57wm6-4323E-GL1xKTexE7HhDu5teyLjX3UFz6EmM8aPaMqC_WXn3IwJzLHKRckXQCWpv9id_nrwczYxmkjWip2xPpD5g3g4TySZDucUWjEHK0t3ZaS-zLOhuco_gYLhZdcI2qw5xpY364ess88=",
+      "verdict": "향 하나 때문에 티슈를 고른다는 게 의외지만, 뽑을 때마다 나는 붕어빵 향과 마지막 한 장까지 쉽게 뽑히는 푸시업 구조, 먼지 날림을 줄인 원단까지 겨울 한정 감성템으로는 제법 알찬 구성",
+      "badge": "검증 완료",
+      "badgeType": "pick",
+      "cautionHook": "단, 붕어빵 향은 호불호가 갈리고 일반 티슈보다 개당 단가가 높습니다. 향 때문에 사는 거라면, 향이 얼마나 오래 가는지 먼저 확인하고 사는 게 좋습니다.",
+      "tags": [],
+      "scores": {
+        "가성비": 4.4,
+        "성능·품질": 4.3,
+        "실용성": 4.5
+      },
+      "specs": [
+        [
+          "형태",
+          "미용티슈(각티슈) 200매 x 6개입"
+        ],
+        [
+          "브랜드",
+          "모나리자"
+        ],
+        [
+          "출시",
+          "2026년 11월 12일"
+        ],
+        [
+          "향",
+          "붕어빵 향(달콤한 겨울 간식 향)"
+        ],
+        [
+          "원단",
+          "100% 천연펄프, 형광증백제 무첨가 무색 원단"
+        ],
+        [
+          "먼지",
+          "지분 포집 시스템으로 먼지 날림 최소화"
+        ],
+        [
+          "구조",
+          "포장 밑면 PUSH-UP 기능, 마지막 한 장까지 쉽게 뽑힘"
+        ],
+        [
+          "패키지",
+          "붕어빵 모티브 디자인, 실내 장식·연말 선물용"
+        ],
+        [
+          "판매",
+          "쿠팡 6개입, 마켓컬리 3개입"
+        ]
+      ],
+      "mediaSummary": "향 하나 때문에 티슈를 고른다는 게 의외지만, 뽑을 때마다 나는 붕어빵 향과 마지막 한 장까지 쉽게 뽑히는 푸시업 구조, 먼지 날림을 줄인 원단까지 겨울 한정 감성템으로는 제법 알찬 구성",
+      "buyerPros": [
+        "티슈를 뽑을 때마다 달콤한 붕어빵 향이 나서 겨울 분위기가 바로 남",
+        "100% 천연펄프에 형광증백제 무첨가라 얼굴에 닿는 티슈로 안심되는 구성",
+        "지분 포집 시스템으로 티슈 뽑을 때 먼지 날림이 적음",
+        "포장 밑면 푸시업 구조라 티슈가 얼마 안 남았을 때도 마지막 장까지 쉽게 뽑힘",
+        "붕어빵 패키지 디자인이 귀여워 책상·침실에 두면 인테리어 소품 역할도 함",
+        "겨울 한정이라 연말 선물·집들이 소품으로 주기 부담 없는 가격대"
+      ],
+      "buyerCons": [
+        "6개입 기준 개당 단가가 일반 무향 미용티슈보다 높음",
+        "붕어빵 향은 취향이 갈림. 향 있는 티슈가 싫은 사람에게는 단점",
+        "향이 얼마나 오래 유지되는지 아직 확인된 후기가 없음",
+        "겨울 한정 제품이라 겨울이 지나면 구하기 어려울 수 있음",
+        "향이 있는 티슈라 피부가 예민한 사람은 얼굴에 쓰기 전 확인이 필요함"
+      ],
+      "checkpoints": [
+        "쿠팡 리스팅이 모나리자 붕어빵 미용티슈 200매 6개입인지 확인",
+        "향이 있는 티슈가 맞는지, 가족 중에 향에 민감한 사람이 있는지 확인",
+        "개당 단가를 평소 쓰는 미용티슈와 비교해보기",
+        "얼굴에 직접 쓸 거라면 향 지속·자극 여부를 구매 후기에서 확인",
+        "겨울 한정이라 필요하면 겨울 안에 여유분 확보",
+        "구매 전 가격 재확인(쿠팡가 실시간 변동)"
+      ],
+      "alternatives": [],
+      "recommendedFor": "겨울 감성 소품을 좋아하는 사람|책상·침실에 두는 티슈도 예쁜 걸로 고르고 싶은 사람|연말 선물·집들이용으로 부담 없는 소품을 찾는 사람|티슈 먼지 날림이 신경 쓰이는 사람",
+      "notRecommendedFor": "향 있는 티슈가 싫은 사람|가성비만 보고 티슈를 고르는 사람|피부가 예민해 향이 있는 티슈를 얼굴에 쓰기 꺼리는 사람",
+      "faqs": [
+        [
+          "향이 얼마나 오래 가나요?",
+          "뽑을 때마다 붕어빵 향이 난다고 안내돼 있지만, 향 지속 시간에 대한 확인된 후기는 아직 없습니다. 향이 핵심이라면 구매 전 최근 후기를 확인하는 게 좋습니다."
+        ],
+        [
+          "일반 티슈랑 뭐가 다른가요?",
+          "100% 천연펄프·형광증백제 무첨가 원단에 먼지 날림을 줄이는 지분 포집 시스템, 포장 밑면 푸시업 구조가 들어간 점이 다릅니다. 향과 패키지 디자인이 더해진 겨울 한정 제품입니다."
+        ],
+        [
+          "얼굴에 써도 되나요?",
+          "미용티슈라 얼굴에 쓰는 용도지만 향이 있는 제품이라 피부가 예민한 사람은 먼저 한 장 써보고 확인하는 게 좋습니다."
+        ],
+        [
+          "낱개로 살 수 있나요?",
+          "쿠팡은 6개입·12개입, 마켓컬리는 3개입 단위로 판매 중입니다. 낱개 1개 단위 판매는 확인되지 않았습니다."
+        ]
+      ],
+      "links": {
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9811545045&itemId=29383736465&vendorItemId=96295353716&traceid=V0-153-c332385b703c7b3e&clickBeacon=a221dae0-f335-11f1-ba23-46b0e7f414a2%7E3&requestid=20261209033150337126688527&token=31850C%7CMIXED&pt=1&slot=2",
+        "naver": "",
+        "official": ""
+      },
+      "sources": [
+        {
+          "name": "쿠팡 파트너스 공식 상품 정보",
+          "url": "https://www.coupang.com"
+        },
+        {
+          "name": "네이버 쇼핑 모나리자 붕어빵 미용티슈 200매 비교 검색",
+          "url": "https://search.shopping.naver.com/search/all?query=%EB%AA%A8%EB%82%98%EB%A6%AC%EC%9E%90+%EB%B6%95%EC%96%B4%EB%B9%B5+%EB%AF%B8%EC%9A%A9%ED%8B%B0%EC%8A%88+200%EB%A7%A4"
+        }
+      ],
+      "imageLocked": true,
+      "priceCheckedAt": "2026-12-09 03:31"
+    },
+    {
       "id": "NP-012",
       "slug": "sm-u600n",
       "category": "it",
@@ -42,7 +167,7 @@
       "releaseDate": "2026-12-08",
       "updatedAt": "2026-12-08",
       "msrp": "299,000원",
-      "coupangPrice": "",
+      "coupangPrice": "179,000원",
       "isRocket": false,
       "imageUrl": "https://images.samsung.com/is/image/samsung/assets/us/mobile/audio-sound/galaxy-buds/galaxy-buds-on/261028/BudsOn_Overview_SCOM-155593_SCOM_BuyPageGallery_800x600.jpg",
       "imageLocked": true,
@@ -158,9 +283,13 @@
         ]
       ],
       "links": {
-        "coupang": "",
-        "naver": "",
-        "official": "https://www.samsung.com/sec/buds/"
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778503909&itemId=29273882047&vendorItemId=96190843387&traceid=V0-153-5fb978b8bbbf6f60&clickBeacon=a3452530-f335-11f1-b1d1-5c58b9160833%7E3&requestid=20261209033152258126688929&token=31850C%7CMIXED&pt=1&slot=3",
+        "naver": "https://naver.me/GIIgDnC0",
+        "official": "https://www.samsung.com/sec/buds/",
+        "linkprice": "https://lpweb.kr/click.php?m=himart&a=A100710978&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2Fgoods%2FgoodsDetail%3FgoodsNo%3D0073264008",
+        "linkpriceLabel": "하이마트",
+        "adpick": "https://bitl.bz/U9WCZy",
+        "adpickLabel": "하이마트"
       },
       "sources": [
         {
@@ -171,7 +300,8 @@
           "name": "네이버 쇼핑 삼성전자 SM-U600N 비교 검색",
           "url": "https://search.shopping.naver.com/search/all?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90+SM-U600N"
         }
-      ]
+      ],
+      "priceCheckedAt": "2026-12-09 03:31"
     },
     {
       "id": "NP-011",
@@ -288,7 +418,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9828138782&itemId=29437110974&vendorItemId=96420523118&traceid=V0-153-74580bed4078225d&requestid=20261208153303924138536606&token=31850C%7CMIXED&pt=0&slot=2",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9828138782&itemId=29437110974&vendorItemId=96420523118&traceid=V0-153-74580bed4078225d&requestid=20261209033156662112455390&token=31850C%7CMIXED&pt=0&slot=5",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/lTAydZ",
@@ -307,7 +437,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-08 15:33"
+      "priceCheckedAt": "2026-12-09 03:31"
     },
     {
       "id": "NP-010",
@@ -385,7 +515,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9866818247&itemId=29555494783&vendorItemId=96351349913&traceid=V0-153-e7ebf71c81f74e83&requestid=20261208153305748307846273&token=31850C%7CMIXED&pt=0&slot=10",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9866818247&itemId=29555494783&vendorItemId=96351349913&traceid=V0-153-e7ebf71c81f74e83&requestid=20261209033158572239022990&token=31850C%7CMIXED&pt=0&slot=10",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/RxkuUR",
@@ -401,7 +531,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EC%8B%AC%ED%94%8C%EB%AA%A8%EB%8D%98+%ED%8A%B8%EB%A0%89+%EC%82%AC%EC%9D%B4%EB%93%9C+%ED%95%B8%EB%93%A4+%ED%85%80%EB%B8%94%EB%9F%AC+40oz+1.18L"
         }
       ],
-      "priceCheckedAt": "2026-12-08 15:33",
+      "priceCheckedAt": "2026-12-09 03:31",
       "imageLocked": true
     },
     {
@@ -595,7 +725,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9795096982&itemId=29547983684&vendorItemId=96453728771&traceid=V0-153-f64ae86566e95e25&requestid=20261208153307547213245754&token=31850C%7CMIXED&pt=0&slot=9",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9795096982&itemId=29547983684&vendorItemId=96453728771&traceid=V0-153-f64ae86566e95e25&requestid=20261209033200841186094323&token=31850C%7CMIXED&pt=0&slot=8",
         "naver": "",
         "official": ""
       },
@@ -609,7 +739,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EC%8B%A0%EC%9D%BC+SEH-H800V"
         }
       ],
-      "priceCheckedAt": "2026-12-08 15:33",
+      "priceCheckedAt": "2026-12-09 03:32",
       "imageLocked": true
     },
     {
@@ -706,7 +836,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8438320635&itemId=24406651640&vendorItemId=91421384761&traceid=V0-153-6ef2c7aa7c3d7bc8&clickBeacon=3bfe6350-f2d1-11f1-bf0b-508bc8fe62d5%7E3&requestid=20261208153309359307847352&token=31850C%7CMIXED&pt=1&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8438320635&itemId=24406651640&vendorItemId=91421384761&traceid=V0-153-6ef2c7aa7c3d7bc8&clickBeacon=a9a16920-f335-11f1-8195-2c04e9920a40%7E3&requestid=20261209033202897239024062&token=31850C%7CMIXED&pt=1&slot=1",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/2amhnY",
@@ -722,7 +852,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EB%A5%B4%EC%A0%A0+LZHD-P20"
         }
       ],
-      "priceCheckedAt": "2026-12-08 15:33",
+      "priceCheckedAt": "2026-12-09 03:32",
       "imageLocked": true
     },
     {
@@ -806,7 +936,7 @@
       "recommendedFor": "재택근무·엑셀·웹리서치·노트북 투잡으로 10만원대 듀얼모니터가 필요한 분",
       "notRecommendedFor": "인쇄·디자인용 정밀 색보정이나 144Hz FPS 게이밍이 목적인 분",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8238773437&itemId=23711594437&vendorItemId=96026893751&traceid=V0-153-8d080851425f813c&requestid=20261208153311244213246957&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8238773437&itemId=23711594437&vendorItemId=96026893751&traceid=V0-153-8d080851425f813c&requestid=20261209033204877082104417&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": ""
       },
@@ -826,7 +956,7 @@
       "tags": [
         "재택·작업 효율"
       ],
-      "priceCheckedAt": "2026-12-08 15:33",
+      "priceCheckedAt": "2026-12-09 03:32",
       "faqs": [
         [
           "노트북 USB-C 케이블 하나만 연결해도 화면과 전원이 동시에 들어오나요?",
@@ -919,7 +1049,7 @@
       "recommendedFor": "노트북·스마트폰·이어폰 충전기를 하나로 통합하려는 직장인·여행자",
       "notRecommendedFor": "100W 이상 고출력 게이밍 노트북 메인 어댑터 대용",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8501971941&itemId=24611924547&vendorItemId=93748804168&traceid=V0-153-f69ba702c57f12b4&requestid=20261208153313204307848375&token=31850C%7CMIXED&pt=0&slot=7",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8501971941&itemId=24611924547&vendorItemId=93748804168&traceid=V0-153-f69ba702c57f12b4&requestid=20261209033206716130579351&token=31850C%7CMIXED&pt=0&slot=7",
         "naver": "",
         "official": ""
       },
@@ -940,7 +1070,7 @@
         "재택·작업 효율",
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-08 15:33",
+      "priceCheckedAt": "2026-12-09 03:32",
       "faqs": [
         [
           "3개 포트를 동시에 꽂으면 최대 65W가 그대로 유지되나요?",
@@ -1033,7 +1163,7 @@
       "recommendedFor": "차량 내부·책상·키보드·창틀 틈새를 깔끔하게 관리하려는 운전자 및 1인 가구",
       "notRecommendedFor": "거실·방 전체를 청소하는 메인 스틱 청소기 대용",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8810716494&itemId=25665946695&vendorItemId=95337328755&traceid=V0-153-a1b1ca1db3b79a86&requestid=20261208153315168106755359&token=31850C%7CMIXED&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8810716494&itemId=25665946695&vendorItemId=95337328755&traceid=V0-153-a1b1ca1db3b79a86&requestid=20261209033208970042540885&token=31850C%7CMIXED&pt=0&slot=1",
         "naver": "",
         "official": ""
       },
@@ -1053,7 +1183,7 @@
       "tags": [
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-08 15:33",
+      "priceCheckedAt": "2026-12-09 03:32",
       "faqs": [
         [
           "차량 매트에 박힌 모래나 반려동물 털도 잘 빨아들이나요?",
@@ -1147,7 +1277,7 @@
       "recommendedFor": "생수 페트병 쓰레기가 부담스러운 1~3인 가구·전월세 거주자",
       "notRecommendedFor": "얼음·온수가 즉시 나오는 직수 정수기 편의성이 꼭 필요한 분",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8776260509&itemId=25532502894&vendorItemId=92524190293&traceid=V0-153-8427cacfc9a3c6ac&requestid=20261208153316986159156404&token=31850C%7CMIXED&pt=0&slot=7",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8776260509&itemId=25532502894&vendorItemId=92524190293&traceid=V0-153-8427cacfc9a3c6ac&requestid=20261209033210923112458783&token=31850C%7CMIXED&pt=0&slot=7",
         "naver": "",
         "official": ""
       },
@@ -1167,7 +1297,7 @@
       "tags": [
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-08 15:33",
+      "priceCheckedAt": "2026-12-09 03:32",
       "faqs": [
         [
           "수돗물 소독약(염소) 냄새가 진짜 안 나나요?",
@@ -1191,7 +1321,7 @@
       "releaseDate": "2026-11-27",
       "updatedAt": "2026-12-01",
       "msrp": "36,000원",
-      "coupangPrice": "25,900원",
+      "coupangPrice": "29,640원",
       "isRocket": true,
       "imageUrl": "https://ads-partners.coupang.com/image1/nGk-fpwe44s-9O6YnPi6BhfTqiuCVlT6wT6FoXT6a8OHLqx5qgj2D-EPzvj00Q82t2ZTzjuT31POEaD9t74he-j1ytVftv0ncH9hRYXxCK93O0SJn6ScJRLoIK04v7lUMtbgTtA7ofwpQ69y0u0IXI8fKG-yAt5-UN7U3I5kIQW9VBr_QN2nMl6i_fFPNAlvs1U6wse01iq_wObjSqCj0gD8ExsObUQxctZtMKRW1ybqsZqTi36EC1JsMm40D6im6K9n69KzcYj76iEGSexq9GIjkUjk-yXRbUKMwwLM0X0NE4oRNe4wRN4x62Qm_7gOzNhgbE-F0fxo4_346DVKDfykvepJdcSAh_tCtuL5hzhOuQoewdKpN5BPO3locN5vh_iXEzZdckdDrklxHX8p8UXPEE2PJ60gkzmQgyYThfeByasGDZ2U8NoLRbKiJFBSJ7DoBkJ1jI5HweXNOWr635qOrrmJXyn4zKDE2dEalzaRK63XFs42rPbSf3BAlxBPPqEgonHcxby88F8=",
       "verdict": "쉐이커 세척의 귀찮음을 없앤 파우치형 + 당류 1~2g대 저당 설계로, 바쁜 출근길이나 야간 근무 중 식사 대용으로 실용성이 높다.",
@@ -1252,7 +1382,7 @@
       "recommendedFor": "아침 거르기 쉬운 직장인, 야간·외근 중 간편하고 든든한 한 끼가 필요한 분",
       "notRecommendedFor": "1회당 최저 단가만 따지는 대용량 헬스 보충제 사용자",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9591420190&itemId=28645981901&vendorItemId=95588561040&traceid=V0-153-96c2628807775531&clickBeacon=41a16960-f2d1-11f1-a793-320e5f19cb62%7E3&requestid=20261208153318805033417105&token=31850C%7CMIXED&pt=1&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9648184067&itemId=28847491107&vendorItemId=95781385023&traceid=V0-153-0d26f66cd919ec1c&clickBeacon=afb24c30-f335-11f1-8da7-642380808982%7E3&requestid=20261209033213149023553619&token=31850C%7CMIXED&pt=1&slot=1",
         "naver": "",
         "official": ""
       },
@@ -1273,7 +1403,7 @@
         "재택·작업 효율",
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-08 15:33",
+      "priceCheckedAt": "2026-12-09 03:32",
       "faqs": [
         [
           "우유 대신 물만 넣어도 비리지 않고 잘 섞이나요?",
@@ -1358,7 +1488,7 @@
       "recommendedFor": "겨울철 출퇴근·야간 이동·야외 대기가 잦아 양손 보온이 필요한 분",
       "notRecommendedFor": "하루 12시간 이상 충전 없이 초장시간 발열이 필요한 극한 야외 작업",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9192039458&itemId=27040677659&vendorItemId=94009139543&traceid=V0-153-163126df16ed64ad&requestid=20261208153320862121846999&token=31850C%7CGM&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9192039458&itemId=27040677659&vendorItemId=94009139543&traceid=V0-153-163126df16ed64ad&requestid=20261209033215006234834065&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": ""
       },
@@ -1378,7 +1508,7 @@
       "tags": [
         "겨울 방한"
       ],
-      "priceCheckedAt": "2026-12-08 15:33",
+      "priceCheckedAt": "2026-12-09 03:32",
       "faqs": [
         [
           "양쪽 분리했을 때 각각 몇 시간 정도 따뜻한가요?",
