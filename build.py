@@ -1423,7 +1423,7 @@ ADMIN_TEMPLATE = """<!DOCTYPE html>
     </div>
     <div class="box"><h2>많이 본 페이지</h2><table id="pages"></table></div>
     <div class="box"><h2>유입 경로</h2><table id="refs"></table></div>
-    <p class="note">· ✓ 현재 브라우저는 방문자 통계에서 자동 제외 설정됐어요.<br>· 방문은 한 사람이 여러 페이지를 봐도 1번으로 세고, 조회는 페이지를 연 횟수예요.<br>· 날짜는 UTC 기준이라 한국 시간과 최대 9시간 차이가 날 수 있어요. 통계는 5분마다 갱신돼요.</p>
+    <p class="note">· ✓ 현재 브라우저는 방문자 통계에서 자동 제외 설정됐어요.<br>· Cloudflare 무료 Web Analytics의 10배 샘플링 추정치를 실제 건수(÷10)로 환산해 표시해요.<br>· 방문은 한 사람이 여러 페이지를 봐도 1번으로 세고, 조회는 페이지를 연 횟수예요.<br>· 날짜는 UTC 기준이라 한국 시간과 최대 9시간 차이가 날 수 있어요. 통계는 5분마다 갱신돼요.</p>
   </div>
 </div>
 <script>
@@ -1445,9 +1445,10 @@ ADMIN_TEMPLATE = """<!DOCTYPE html>
       document.getElementById('dash').style.display = 'block';
     } catch (e) { msg.style.color = '#dc2626'; msg.textContent = '연결에 실패했어요. 잠시 뒤 다시 시도해 주세요.'; }
   }
+  function est(n) { n = Number(n || 0); return n > 0 ? Math.max(1, Math.round(n / 10)) : 0; }
   function render(d) {
     document.getElementById('upd').textContent = '· ' + d.updatedAt + ' 기준';
-    const daily = d.daily || [];
+    const daily = (d.daily || []).map(x => ({ date: x.date, visits: est(x.visits), views: est(x.views) }));
     const last = daily.slice(-14);
     const today = last.length ? last[last.length-1] : null;
     const yest = last.length > 1 ? last[last.length-2] : null;
@@ -1459,8 +1460,8 @@ ADMIN_TEMPLATE = """<!DOCTYPE html>
     const max = Math.max(1, ...last.map(x=>x.visits));
     document.getElementById('bars').innerHTML = last.map(x => '<div class="bar" style="height:' + Math.max(2, Math.round(x.visits/max*110)) + 'px"><i>' + x.visits + '</i></div>').join('');
     document.getElementById('labels').innerHTML = last.map(x => '<span>' + esc(x.date.slice(5)) + '</span>').join('');
-    document.getElementById('pages').innerHTML = (d.pages||[]).map(x => '<tr><td>' + esc(NAMES[x.path] || x.path) + '<div style="font-size:11px;color:#a1a1aa;">' + esc(x.path) + '</div></td><td class="n">' + x.views + '</td></tr>').join('') || '<tr><td>데이터 없음</td></tr>';
-    document.getElementById('refs').innerHTML = (d.refs||[]).map(x => '<tr><td>' + esc(x.host) + '</td><td class="n">' + x.views + '</td></tr>').join('') || '<tr><td>데이터 없음</td></tr>';
+    document.getElementById('pages').innerHTML = (d.pages||[]).map(x => '<tr><td>' + esc(NAMES[x.path] || x.path) + '<div style="font-size:11px;color:#a1a1aa;">' + esc(x.path) + '</div></td><td class="n">' + est(x.views) + '</td></tr>').join('') || '<tr><td>데이터 없음</td></tr>';
+    document.getElementById('refs').innerHTML = (d.refs||[]).map(x => '<tr><td>' + esc(x.host) + '</td><td class="n">' + est(x.views) + '</td></tr>').join('') || '<tr><td>데이터 없음</td></tr>';
   }
 </script>
 </body>
