@@ -467,6 +467,10 @@ nav a:hover { color: var(--ink); }
   font-size: 13px;
 }
 .score-chip strong { color: var(--accent); margin-left: 6px; font-size: 15px; }
+.spec-extra { display: none; }
+.specs-expanded .spec-extra { display: table-row; }
+.spec-toggle-btn { margin-top: 8px; width: 100%; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); font-size: 12.5px; font-weight: 700; cursor: pointer; font-family: inherit; }
+.spec-toggle-btn:hover { background: #e4e4e7; }
 
 .top-split {
   display: grid;
@@ -478,6 +482,8 @@ nav a:hover { color: var(--ink); }
 .detail-img {
   border: 1px solid var(--line);
   border-radius: 12px;
+  position: sticky;
+  top: 84px;
   background: #fff;
   padding: 20px;
   display: flex;
@@ -1080,7 +1086,18 @@ def build():
         pdir = os.path.join(DIST, "p", p["slug"])
         os.makedirs(pdir, exist_ok=True)
         scores_html = "".join(f'<div class="score-chip">{esc(k)}<strong>{v} / 5.0</strong></div>' for k, v in p.get("scores", {}).items())
-        specs_rows = "".join(f'<tr><th style="width:34%;">{esc(k)}</th><td>{esc(v)}</td></tr>' for k, v in p.get("specs", []))
+        specs_list = p.get("specs", [])
+        specs_rows = "".join(
+            f'<tr{(" class=" + chr(34) + "spec-extra" + chr(34) if idx >= 6 else "")}><th style="width:34%;">{esc(k)}</th><td>{esc(v)}</td></tr>'
+            for idx, (k, v) in enumerate(specs_list)
+        )
+        specs_extra_cnt = max(0, len(specs_list) - 6)
+        specs_toggle_html = (
+            f'<button type="button" class="spec-toggle-btn" data-more="{specs_extra_cnt}" '
+            f'onclick="var box=this.parentElement; var open=box.classList.toggle(\'specs-expanded\'); '
+            f'this.textContent=open?\'▲ 핵심 스펙 접기\':\'▼ 나머지 \'+this.getAttribute(\'data-more\')+\'개 스펙 펼쳐보기\';">'
+            f'▼ 나머지 {specs_extra_cnt}개 스펙 펼쳐보기</button>'
+        ) if specs_extra_cnt > 0 else ""
         pros_li = "".join(f'<li>{SVG_CHECK}<span>{esc(x)}</span></li>' for x in p.get("buyerPros", []))
         cons_li = "".join(f'<li>{SVG_MINUS}<span>{esc(x)}</span></li>' for x in p.get("buyerCons", []))
         chk_li = "".join(f'<li><span class="chk-num">{str(i).zfill(2)}</span><span>{esc(x)}</span></li>' for i, x in enumerate(p.get("checkpoints", []), 1))
@@ -1277,6 +1294,7 @@ def build():
             <div>
               <h2 style="margin:0 0 10px; font-size:15px; font-weight:800;">핵심 스펙</h2>
               <table class="clean"><tbody>{specs_rows}</tbody></table>
+              {specs_toggle_html}
             </div>
           </div>
 
