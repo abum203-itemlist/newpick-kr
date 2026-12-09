@@ -1578,7 +1578,7 @@ ADMIN_TEMPLATE = """<!DOCTYPE html>
 
   <div id="dash" style="display:none;">
     <div class="box">
-      <h2 style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">방문 요약 <span style="font-weight:400; font-size:12px; color:#71717a;" id="upd"></span><span style="margin-left:auto;display:inline-flex;gap:6px;"><button type="button" id="srcGa4" onclick="switchSrc('ga4')" style="padding:4px 10px;border-radius:6px;border:1px solid #18181b;background:#18181b;color:#fff;font-size:12px;font-weight:600;cursor:pointer;">GA4 (정확)</button><button type="button" id="srcCf" onclick="switchSrc('cf')" style="padding:4px 10px;border-radius:6px;border:1px solid #d4d4d8;background:#fff;color:#52525b;font-size:12px;font-weight:600;cursor:pointer;">Cloudflare (기존)</button></span></h2>
+      <h2 style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">방문 요약 <span style="font-weight:400; font-size:12px; color:#71717a;" id="upd"></span><span style="margin-left:auto;display:inline-flex;gap:6px;"><span style="padding:4px 10px;border-radius:6px;border:1px solid #18181b;background:#18181b;color:#fff;font-size:12px;font-weight:600;">GA4 (정확)</span></span></h2>
       <div class="cards">
         <div class="card"><b id="cToday">-</b><span>오늘 방문</span></div>
         <div class="card"><b id="cYest">-</b><span>어제 방문</span></div>
