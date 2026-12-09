@@ -1578,7 +1578,7 @@ ADMIN_TEMPLATE = """<!DOCTYPE html>
 
   <div id="dash" style="display:none;">
     <div class="box">
-      <h2>방문 요약 <span style="font-weight:400; font-size:12px; color:#71717a;" id="upd"></span></h2>
+      <h2 style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">방문 요약 <span style="font-weight:400; font-size:12px; color:#71717a;" id="upd"></span><span style="margin-left:auto;display:inline-flex;gap:6px;"><button type="button" id="srcGa4" onclick="switchSrc('ga4')" style="padding:4px 10px;border-radius:6px;border:1px solid #18181b;background:#18181b;color:#fff;font-size:12px;font-weight:600;cursor:pointer;">GA4 (정확)</button><button type="button" id="srcCf" onclick="switchSrc('cf')" style="padding:4px 10px;border-radius:6px;border:1px solid #d4d4d8;background:#fff;color:#52525b;font-size:12px;font-weight:600;cursor:pointer;">Cloudflare (기존)</button></span></h2>
       <div class="cards">
         <div class="card"><b id="cToday">-</b><span>오늘 방문</span></div>
         <div class="card"><b id="cYest">-</b><span>어제 방문</span></div>
@@ -1593,23 +1593,43 @@ ADMIN_TEMPLATE = """<!DOCTYPE html>
     </div>
     <div class="box"><h2>많이 본 페이지</h2><table id="pages"></table></div>
     <div class="box"><h2>유입 경로</h2><table id="refs"></table></div>
-    <p class="note">· ✓ 현재 브라우저는 방문자 통계에서 자동 제외 설정됐어요.<br>· Cloudflare 무료 Web Analytics의 10배 샘플링 추정치를 실제 건수(÷10)로 환산해 표시해요.<br>· 방문은 한 사람이 여러 페이지를 봐도 1번으로 세고, 조회는 페이지를 연 횟수예요.<br>· 날짜는 UTC 기준이라 한국 시간과 최대 9시간 차이가 날 수 있어요. 통계는 5분마다 갱신돼요.</p>
+    <p class="note" id="srcNote">· ✓ 현재 브라우저는 방문자 통계에서 자동 제외 설정됐어요.<br>· GA4 실제 방문자(1:1 정확한 수치, 봇·비서 자동 제외) 기준이에요. (방금 연동한 경우 첫 데이터 반영까지 최대 몇 시간 걸릴 수 있어요.)<br>· 방문은 한 사람이 여러 페이지를 봐도 1번으로 세고, 조회는 페이지를 연 횟수예요.</p>
   </div>
 </div>
 <script>
   const API = "__API__";
   const NAMES = __NAMES__;
+  let curSrc = 'ga4', lastPin = '';
   function esc(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
-  async function load() {
-    const pin = document.getElementById('pin').value.trim();
+  function paintSrcBtn() {
+    const g = document.getElementById('srcGa4'), c = document.getElementById('srcCf');
+    if (!g || !c) return;
+    g.style.background = curSrc === 'ga4' ? '#18181b' : '#fff';
+    g.style.color = curSrc === 'ga4' ? '#fff' : '#52525b';
+    g.style.borderColor = curSrc === 'ga4' ? '#18181b' : '#d4d4d8';
+    c.style.background = curSrc === 'cf' ? '#18181b' : '#fff';
+    c.style.color = curSrc === 'cf' ? '#fff' : '#52525b';
+    c.style.borderColor = curSrc === 'cf' ? '#18181b' : '#d4d4d8';
+  }
+  function switchSrc(s) {
+    if (curSrc === s) return;
+    curSrc = s;
+    paintSrcBtn();
+    if (lastPin) load(lastPin);
+  }
+  async function load(overridePin) {
+    const pin = (overridePin || document.getElementById('pin').value).trim();
     const msg = document.getElementById('msg');
     if (!pin) { msg.textContent = '비밀번호를 입력해 주세요.'; return; }
+    lastPin = pin;
+    document.getElementById('upd').textContent = '· 불러오는 중...';
     msg.style.color = '#71717a'; msg.textContent = '불러오는 중...';
     try {
-      const res = await fetch(API, { method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify({ action:'admin_stats', pin: pin }) });
+      const res = await fetch(API, { method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify({ action:'admin_stats', pin: pin, source: curSrc }) });
       const d = await res.json();
-      if (!d.ok) { msg.style.color = '#dc2626'; msg.textContent = d.message || '불러오지 못했어요.'; return; }
+      if (!d.ok) { msg.style.color = '#dc2626'; msg.textContent = d.message || '불러오지 못했어요.'; document.getElementById('upd').textContent = '· ' + (d.message || '오류'); return; }
       try { localStorage.setItem('sk_ignore', '1'); } catch (e) {}
+      paintSrcBtn();
       render(d);
       document.getElementById('loginBox').style.display = 'none';
       document.getElementById('dash').style.display = 'block';
@@ -1617,8 +1637,13 @@ ADMIN_TEMPLATE = """<!DOCTYPE html>
   }
   function est(n) { n = Number(n || 0); return n > 0 ? Math.max(1, Math.round(n / 10)) : 0; }
   function render(d) {
-    document.getElementById('upd').textContent = '· ' + d.updatedAt + ' 기준';
-    const daily = (d.daily || []).map(x => ({ date: x.date, visits: est(x.visits), views: est(x.views) }));
+    const isGa4 = d.source === 'ga4';
+    const val = function(n) { return isGa4 ? Number(n || 0) : est(n); };
+    document.getElementById('upd').textContent = '· ' + d.updatedAt + ' 기준 (' + (isGa4 ? 'GA4' : 'Cloudflare') + ')';
+    document.getElementById('srcNote').innerHTML = isGa4
+      ? '· ✓ 현재 브라우저는 방문자 통계에서 자동 제외 설정됐어요.<br>· GA4 실제 방문자(1:1 정확한 수치, 봇·비서 자동 제외) 기준이에요. (방금 연동한 경우 첫 데이터 반영까지 최대 몇 시간 걸릴 수 있어요.)<br>· 방문은 한 사람이 여러 페이지를 봐도 1번으로 세고, 조회는 페이지를 연 횟수예요.'
+      : '· ✓ 현재 브라우저는 방문자 통계에서 자동 제외 설정됐어요.<br>· Cloudflare 무료 Web Analytics의 10배 샘플링 추정치를 실제 건수(÷10)로 환산해 표시해요.<br>· 방문은 한 사람이 여러 페이지를 봐도 1번으로 세고, 조회는 페이지를 연 횟수예요.<br>· 날짜는 UTC 기준이라 한국 시간과 최대 9시간 차이가 날 수 있어요. 통계는 5분마다 갱신돼요.';
+    const daily = (d.daily || []).map(x => ({ date: x.date, visits: val(x.visits), views: val(x.views) }));
     const last = daily.slice(-14);
     const today = last.length ? last[last.length-1] : null;
     const yest = last.length > 1 ? last[last.length-2] : null;
@@ -1630,8 +1655,8 @@ ADMIN_TEMPLATE = """<!DOCTYPE html>
     const max = Math.max(1, ...last.map(x=>x.visits));
     document.getElementById('bars').innerHTML = last.map(x => '<div class="bar" style="height:' + Math.max(2, Math.round(x.visits/max*110)) + 'px"><i>' + x.visits + '</i></div>').join('');
     document.getElementById('labels').innerHTML = last.map(x => '<span>' + esc(x.date.slice(5)) + '</span>').join('');
-    document.getElementById('pages').innerHTML = (d.pages||[]).map(x => '<tr><td>' + esc(NAMES[x.path] || x.path) + '<div style="font-size:11px;color:#a1a1aa;">' + esc(x.path) + '</div></td><td class="n">' + est(x.views) + '</td></tr>').join('') || '<tr><td>데이터 없음</td></tr>';
-    document.getElementById('refs').innerHTML = (d.refs||[]).map(x => '<tr><td>' + esc(x.host) + '</td><td class="n">' + est(x.views) + '</td></tr>').join('') || '<tr><td>데이터 없음</td></tr>';
+    document.getElementById('pages').innerHTML = (d.pages||[]).map(x => '<tr><td>' + esc(NAMES[x.path] || x.path) + '<div style="font-size:11px;color:#a1a1aa;">' + esc(x.path) + '</div></td><td class="n">' + val(x.views) + '</td></tr>').join('') || '<tr><td>데이터 없음</td></tr>';
+    document.getElementById('refs').innerHTML = (d.refs||[]).map(x => '<tr><td>' + esc(x.host) + '</td><td class="n">' + val(x.views) + '</td></tr>').join('') || '<tr><td>데이터 없음</td></tr>';
   }
 </script>
 </body>
