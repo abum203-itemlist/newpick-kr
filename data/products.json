@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-09 14:46"
+    "lastPriceSync": "2026-12-09 16:32"
   },
   "categories": [
     {
@@ -31,6 +31,125 @@
     }
   ],
   "products": [
+    {
+      "id": "NP-015",
+      "slug": "k2-al-paca-parka-caya-w",
+      "category": "living",
+      "brand": "K2",
+      "modelName": "AL-PACA PARKA 카야(CAYA) 다운 W",
+      "title": "K2 알파카 파카 다운 카야(CAYA) W",
+      "coupangKeyword": "K2 AL-PACA PARKA 카야(CAYA) 다운 W",
+      "releaseDate": "2026-12-09",
+      "updatedAt": "2026-12-09",
+      "msrp": "259,000원",
+      "coupangPrice": "252,910원",
+      "isRocket": false,
+      "imageUrl": "https://ads-partners.coupang.com/image1/66utZHAD8jWahFfh68kquO9mfXJWcO1TktLG08_M1edWBFyzEaIsl6vKyeaQV7nIbrnkLOfcHf9-BbEiJGKGjTmp8Hax2PAz7kkoq7HuyuYxnG1px7Z3AY39r-DUtbBKUxOYrigtSViM1mbXvqJwLLepoFkGZFBYWEALhSDPzOYSPHpC4KRmc-NHxlzhM3vtkG7q3_Axxn-9F2izglBi1MIqgk3rkziFPVadu3_XQZ9ihGiIWBPxQnifr34KDpeTdhBNfSX_AZbd-xYfqe_4-sPFHYyZxN1vc0T2IlOS_HPd9ndaCkmTbec4dlUNKzEVzP2JxSNLkwE8OS6cbzlwWR83UfNJeP6U5lCWsSXvi8oWiuTQ0SE7fcK5JUTyteOkUnYse3QTUVtcwFep-c5dnNdCPLxVzPgV_1jHB52OZzk-fp74dMXiv-Oyu_usknFPHJ-OLhADLcnNVesAXA6lSdP2EfpCWvor5isHmlPvFKxFdSwVfwQ2gALIgAherK53asQtS4R82-gsYmuiE-mQkaPCcBqX3O_i8rcDcl7nW44JMu1u",
+      "verdict": "수지가 입어 완판 직전까지 간 올겨울 화제 패딩. 알파카와 구스를 섞은 충전재가 가볍고 따뜻하고, 플리스 겉감의 몽글한 촉감이 포인트다. 정가 259,000원이라 싸진 않지만, 크림 컬러가 갖고 싶다면 재고부터 확인해야 한다",
+      "badge": "검증 완료",
+      "badgeType": "pick",
+      "cautionHook": "인기 크림 컬러는 판매율 90%로 완판 임박이라 원하는 색상·사이즈가 없을 수 있습니다. 정가 259,000원이라 가격 부담이 있고, 여성용이라 남성에게는 맞지 않습니다. 그래도 수지 패딩의 포근한 감성이 끌린다면 볼 만합니다.",
+      "tags": [],
+      "scores": {
+        "가성비": 4.4,
+        "성능·품질": 4.3,
+        "실용성": 4.5
+      },
+      "specs": [
+        [
+          "형태",
+          "여성 경량 구스다운 파카"
+        ],
+        [
+          "모델명",
+          "AL-PACA PARKA 카야(CAYA) 다운 W (KWU26546)"
+        ],
+        [
+          "출시",
+          "2026년 10월 국내 출시"
+        ],
+        [
+          "충전재",
+          "K2·임보텍스 공동개발 AERO ALPACA FLOCK, 등판·소매 구스 80:20 650FP, 앞판·후드 알파카 충전재"
+        ],
+        [
+          "겉감",
+          "폴리에스터 90%·레이온 5%·알파카 5% 플리스"
+        ],
+        [
+          "디자인",
+          "동백꽃 프린트, 알파카 인형 키링 증정"
+        ],
+        [
+          "색상",
+          "크림·파스텔 코랄·소이·블랙"
+        ],
+        [
+          "판매",
+          "쿠팡·GS SHOP·K2 공식몰"
+        ]
+      ],
+      "mediaSummary": "수지가 입어 완판 직전까지 간 올겨울 화제 패딩. 알파카와 구스를 섞은 충전재가 가볍고 따뜻하고, 플리스 겉감의 몽글한 촉감이 포인트다. 정가 259,000원이라 싸진 않지만, 크림 컬러가 갖고 싶다면 재고부터 확인해야 한다",
+      "buyerPros": [
+        "수지 착용으로 누적 판매 1만5,000장, 크림 컬러 판매율 90%의 화제 패딩",
+        "알파카+구스 하이브리드 충전재로 가볍고 따뜻함",
+        "플리스 겉감의 몽글한 촉감과 동백꽃 프린트 포인트",
+        "알파카 인형 키링 증정",
+        "쿠팡·GS SHOP·공식몰에서 바로 구매 가능"
+      ],
+      "buyerCons": [
+        "정가 259,000원으로 패딩치고 가격 부담이 큼",
+        "인기 크림 컬러 완판 임박, 일부 색상·사이즈는 이미 일시품절",
+        "쿠팡 판매가가 정가보다 비싼 28만원대 리스팅도 있어 가격 비교 필수",
+        "여성용이라 남성·공용으로 입기 어려움",
+        "출시 2개월 차라 실구매자 후기가 아직 적음(GS SHOP 리뷰 15건)"
+      ],
+      "checkpoints": [
+        "원하는 색상(특히 크림) 재고·사이즈부터 확인",
+        "쿠팡·GS SHOP·공식몰 가격 비교(쿠팡 28만원대 리스팅도 있음)",
+        "여성용 핏이라 사이즈표 확인",
+        "구매 전 실구매자 후기·평점 확인",
+        "알파카·구스 충전재 세탁 방법 확인"
+      ],
+      "alternatives": [],
+      "recommendedFor": "수지 패딩을 찾는 사람|가볍고 따뜻한 겨울 아우터를 찾는 여성|알파카 플리스의 포근한 감성을 좋아하는 사람",
+      "notRecommendedFor": "25만원대 패딩이 부담스러운 사람|남성·공용 패딩을 찾는 사람|가성비 위주로 패딩을 고르는 사람",
+      "faqs": [
+        [
+          "수지가 입은 색상은?",
+          "크림 컬러입니다. 판매율 90%로 완판 임박이라 재고 확인이 필요합니다."
+        ],
+        [
+          "정가가 얼마인가요?",
+          "K2 공식몰 기준 259,000원입니다. GS SHOP 229,000원, 쿠팡 28만원대 리스팅도 있으니 비교해 보세요."
+        ],
+        [
+          "충전재가 뭐가 다른가요?",
+          "K2와 이탈리아 임보텍스가 공동 개발한 에어로 알파카 플록 충전재로, 등판·소매는 구스다운, 앞판·후드는 알파카 충전재를 쓴 하이브리드 구조입니다."
+        ],
+        [
+          "남성도 입을 수 있나요?",
+          "여성용 모델이라 남성에게는 맞지 않습니다. 남성용은 K2 에어로스피어 등 다른 라인을 확인하세요."
+        ]
+      ],
+      "links": {
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9719495955&itemId=29161706856&vendorItemId=96161979623&traceid=V0-153-47cfd80e0cc8d033&requestid=20261209163211456190211595&token=31850C%7CMIXED&pt=0&slot=5",
+        "naver": "",
+        "official": ""
+      },
+      "sources": [
+        {
+          "name": "쿠팡 파트너스 공식 상품 정보",
+          "url": "https://www.coupang.com"
+        },
+        {
+          "name": "네이버 쇼핑 K2 AL-PACA PARKA 카야(CAYA) 다운 W 비교 검색",
+          "url": "https://search.shopping.naver.com/search/all?query=K2+AL-PACA+PARKA+%EC%B9%B4%EC%95%BC%28CAYA%29+%EB%8B%A4%EC%9A%B4+W"
+        }
+      ],
+      "imageLocked": true,
+      "priceCheckedAt": "2026-12-09 16:32"
+    },
     {
       "id": "NP-014",
       "slug": "mdr-3r",
@@ -272,7 +391,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9811545045&itemId=29450134681&vendorItemId=96359396983&traceid=V0-153-c332385b703c7b3e&requestid=20261209144628295099745758&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9811545045&itemId=29450134681&vendorItemId=96359396983&traceid=V0-153-c332385b703c7b3e&requestid=20261209163218969108631439&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": ""
       },
@@ -287,7 +406,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-09 14:46"
+      "priceCheckedAt": "2026-12-09 16:32"
     },
     {
       "id": "NP-012",
@@ -416,7 +535,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9779817165&itemId=29278242465&vendorItemId=96194986212&traceid=V0-153-096c107769207613&requestid=20261209144630692190210612&token=31850C%7CMIXED&pt=0&slot=3",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9779817165&itemId=29278242465&vendorItemId=96194986212&traceid=V0-153-096c107769207613&requestid=20261209163220808067167699&token=31850C%7CMIXED&pt=0&slot=4",
         "naver": "https://naver.me/GIIgDnC0",
         "official": "https://www.samsung.com/sec/buds/",
         "linkprice": "https://lpweb.kr/click.php?m=himart&a=A100710978&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2Fgoods%2FgoodsDetail%3FgoodsNo%3D0073264008",
@@ -434,7 +553,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90+SM-U600N"
         }
       ],
-      "priceCheckedAt": "2026-12-09 14:46"
+      "priceCheckedAt": "2026-12-09 16:32"
     },
     {
       "id": "NP-011",
@@ -551,7 +670,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9828138782&itemId=29437110974&vendorItemId=96420523118&traceid=V0-153-74580bed4078225d&requestid=20261209144633099321404377&token=31850C%7CMIXED&pt=0&slot=4",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9828138782&itemId=29437110974&vendorItemId=96420523118&traceid=V0-153-74580bed4078225d&requestid=20261209163222873147428120&token=31850C%7CMIXED&pt=0&slot=2",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/lTAydZ",
@@ -570,7 +689,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-09 14:46"
+      "priceCheckedAt": "2026-12-09 16:32"
     },
     {
       "id": "NP-010",
@@ -648,7 +767,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9866818247&itemId=29555494783&vendorItemId=96351349913&traceid=V0-153-e7ebf71c81f74e83&requestid=20261209144635512152335418&token=31850C%7CMIXED&pt=0&slot=8",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9866818247&itemId=29555494783&vendorItemId=96351349913&traceid=V0-153-e7ebf71c81f74e83&requestid=20261209163224682321401056&token=31850C%7CMIXED&pt=0&slot=7",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/RxkuUR",
@@ -664,7 +783,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EC%8B%AC%ED%94%8C%EB%AA%A8%EB%8D%98+%ED%8A%B8%EB%A0%89+%EC%82%AC%EC%9D%B4%EB%93%9C+%ED%95%B8%EB%93%A4+%ED%85%80%EB%B8%94%EB%9F%AC+40oz+1.18L"
         }
       ],
-      "priceCheckedAt": "2026-12-09 14:46",
+      "priceCheckedAt": "2026-12-09 16:32",
       "imageLocked": true
     },
     {
@@ -858,7 +977,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9795096982&itemId=29547983684&vendorItemId=96453728771&traceid=V0-153-f64ae86566e95e25&requestid=20261209144637901190212732&token=31850C%7CMIXED&pt=0&slot=8",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9795096982&itemId=29547983684&vendorItemId=96453728771&traceid=V0-153-f64ae86566e95e25&requestid=20261209163226645280127428&token=31850C%7CMIXED&pt=0&slot=8",
         "naver": "",
         "official": ""
       },
@@ -872,7 +991,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EC%8B%A0%EC%9D%BC+SEH-H800V"
         }
       ],
-      "priceCheckedAt": "2026-12-09 14:46",
+      "priceCheckedAt": "2026-12-09 16:32",
       "imageLocked": true
     },
     {
@@ -969,7 +1088,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8438320635&itemId=24406651640&vendorItemId=91421384761&traceid=V0-153-6ef2c7aa7c3d7bc8&clickBeacon=e80c5360-f393-11f1-9766-1799f1c3413e%7E3&requestid=20261209144640362161327463&token=31850C%7CMIXED&pt=1&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8438320635&itemId=24406651640&vendorItemId=91421384761&traceid=V0-153-6ef2c7aa7c3d7bc8&clickBeacon=afdcca10-f3a2-11f1-b462-e0de5bc723bc%7E3&requestid=20261209163228495194492627&token=31850C%7CMIXED&pt=1&slot=1",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/2amhnY",
@@ -985,7 +1104,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EB%A5%B4%EC%A0%A0+LZHD-P20"
         }
       ],
-      "priceCheckedAt": "2026-12-09 14:46",
+      "priceCheckedAt": "2026-12-09 16:32",
       "imageLocked": true
     },
     {
@@ -1069,7 +1188,7 @@
       "recommendedFor": "재택근무·엑셀·웹리서치·노트북 투잡으로 10만원대 듀얼모니터가 필요한 분",
       "notRecommendedFor": "인쇄·디자인용 정밀 색보정이나 144Hz FPS 게이밍이 목적인 분",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8238773437&itemId=23711594437&vendorItemId=96026893751&traceid=V0-153-8d080851425f813c&requestid=20261209144642608277385599&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8238773437&itemId=23711594437&vendorItemId=96026893751&traceid=V0-153-8d080851425f813c&requestid=20261209163230366213242110&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": ""
       },
@@ -1089,7 +1208,7 @@
       "tags": [
         "재택·작업 효율"
       ],
-      "priceCheckedAt": "2026-12-09 14:46",
+      "priceCheckedAt": "2026-12-09 16:32",
       "faqs": [
         [
           "노트북 USB-C 케이블 하나만 연결해도 화면과 전원이 동시에 들어오나요?",
@@ -1182,7 +1301,7 @@
       "recommendedFor": "노트북·스마트폰·이어폰 충전기를 하나로 통합하려는 직장인·여행자",
       "notRecommendedFor": "100W 이상 고출력 게이밍 노트북 메인 어댑터 대용",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8501971941&itemId=24611924547&vendorItemId=93748804168&traceid=V0-153-f69ba702c57f12b4&requestid=20261209144644921017397820&token=31850C%7CMIXED&pt=0&slot=7",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8501971941&itemId=24611924547&vendorItemId=93748804168&traceid=V0-153-f69ba702c57f12b4&requestid=20261209163232337031607837&token=31850C%7CMIXED&pt=0&slot=7",
         "naver": "",
         "official": ""
       },
@@ -1203,7 +1322,7 @@
         "재택·작업 효율",
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-09 14:46",
+      "priceCheckedAt": "2026-12-09 16:32",
       "faqs": [
         [
           "3개 포트를 동시에 꽂으면 최대 65W가 그대로 유지되나요?",
@@ -1296,7 +1415,7 @@
       "recommendedFor": "차량 내부·책상·키보드·창틀 틈새를 깔끔하게 관리하려는 운전자 및 1인 가구",
       "notRecommendedFor": "거실·방 전체를 청소하는 메인 스틱 청소기 대용",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8810716494&itemId=25665946695&vendorItemId=95337328755&traceid=V0-153-a1b1ca1db3b79a86&requestid=20261209144647090088620466&token=31850C%7CMIXED&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8810716494&itemId=25665946695&vendorItemId=95337328755&traceid=V0-153-a1b1ca1db3b79a86&requestid=20261209163234222319575566&token=31850C%7CMIXED&pt=0&slot=1",
         "naver": "",
         "official": ""
       },
@@ -1316,7 +1435,7 @@
       "tags": [
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-09 14:46",
+      "priceCheckedAt": "2026-12-09 16:32",
       "faqs": [
         [
           "차량 매트에 박힌 모래나 반려동물 털도 잘 빨아들이나요?",
@@ -1410,7 +1529,7 @@
       "recommendedFor": "생수 페트병 쓰레기가 부담스러운 1~3인 가구·전월세 거주자",
       "notRecommendedFor": "얼음·온수가 즉시 나오는 직수 정수기 편의성이 꼭 필요한 분",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=7915886531&itemId=22316518886&vendorItemId=89361897945&traceid=V0-153-1bcba2ca4510ad54&requestid=20261209144651676277387936&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=7915886531&itemId=22316518886&vendorItemId=89361897945&traceid=V0-153-1bcba2ca4510ad54&requestid=20261209163237202011649723&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": ""
       },
@@ -1430,7 +1549,7 @@
       "tags": [
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-09 14:46",
+      "priceCheckedAt": "2026-12-09 16:32",
       "faqs": [
         [
           "수돗물 소독약(염소) 냄새가 진짜 안 나나요?",
@@ -1515,7 +1634,7 @@
       "recommendedFor": "아침 거르기 쉬운 직장인, 야간·외근 중 간편하고 든든한 한 끼가 필요한 분",
       "notRecommendedFor": "1회당 최저 단가만 따지는 대용량 헬스 보충제 사용자",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9392371253&itemId=27623214656&vendorItemId=94586156196&traceid=V0-153-49fb4684cb3e9a24&requestid=20261209144653730041513566&token=31850C%7CMIXED&pt=0&slot=3",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9392371253&itemId=27623214656&vendorItemId=94586156196&traceid=V0-153-49fb4684cb3e9a24&requestid=20261209163239046140407418&token=31850C%7CMIXED&pt=0&slot=2",
         "naver": "",
         "official": ""
       },
@@ -1536,7 +1655,7 @@
         "재택·작업 효율",
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-09 14:46",
+      "priceCheckedAt": "2026-12-09 16:32",
       "faqs": [
         [
           "우유 대신 물만 넣어도 비리지 않고 잘 섞이나요?",
@@ -1621,7 +1740,7 @@
       "recommendedFor": "겨울철 출퇴근·야간 이동·야외 대기가 잦아 양손 보온이 필요한 분",
       "notRecommendedFor": "하루 12시간 이상 충전 없이 초장시간 발열이 필요한 극한 야외 작업",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9192039458&itemId=27040677659&vendorItemId=94009139543&traceid=V0-153-163126df16ed64ad&requestid=20261209144655572023552189&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9192039458&itemId=27040677659&vendorItemId=94009139543&traceid=V0-153-163126df16ed64ad&requestid=20261209163240846184171841&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": ""
       },
@@ -1641,7 +1760,7 @@
       "tags": [
         "겨울 방한"
       ],
-      "priceCheckedAt": "2026-12-09 14:46",
+      "priceCheckedAt": "2026-12-09 16:32",
       "faqs": [
         [
           "양쪽 분리했을 때 각각 몇 시간 정도 따뜻한가요?",
