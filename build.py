@@ -1599,7 +1599,7 @@ ADMIN_TEMPLATE = """<!DOCTYPE html>
 <script>
   const API = "__API__";
   const NAMES = __NAMES__;
-  let curSrc = 'cf', lastPin = '';
+  let curSrc = 'ga4', lastPin = '';
   function esc(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
   function paintSrcBtn() {
     const g = document.getElementById('srcGa4'), c = document.getElementById('srcCf');
