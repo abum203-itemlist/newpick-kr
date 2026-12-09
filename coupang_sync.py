@@ -264,6 +264,42 @@ def sync_all():
     with open(DATA_PATH, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
     print(f"SYNC DONE: {updated}/{len(batch)} batch ({len(products)} total) updated at {sync_ts}.")
+    notify_missing_affiliates(products)
+
+
+def notify_missing_affiliates(products):
+    """Auto-post a deduplicated notice to 피클 when a product has no affiliate links yet."""
+    ledger_url = os.environ.get(
+        "LEDGER_URL",
+        "https://script.google.com/macros/s/AKfycbye1vDqQ9sjDAlgNMGHJ3v6ZpMSoQCkWAqW9iISmCI_smRrZOCfjJW41pVH7VUYv4Kt/exec",
+    )
+    pin = os.environ.get("LEDGER_PIN", "1234")
+    missing = [
+        p for p in products
+        if not any((p.get("links") or {}).get(k) for k in ("coupang", "naver", "linkprice", "adpick"))
+    ]
+    if not missing:
+        return
+    try:
+        res = json.loads(urllib.request.urlopen(f"{ledger_url}?action=notices&ai=피클", timeout=20).read().decode("utf-8"))
+        existing_texts = "\n".join(str(n.get("content") or "") for n in (res.get("notices") or []))
+    except Exception as e:
+        print(f"[WARN] Could not check existing notices for missing affiliates: {e}")
+        return
+    for p in missing:
+        pid = p.get("id", "")
+        if not pid or pid in existing_texts:
+            continue
+        msg = (
+            f"[자동 제휴 요청] {pid} ({p.get('title', '')})에 쿠팡 및 타제휴 링크가 아직 없습니다. "
+            f"링크프라이스·네이버·애드픽 제휴링크를 add_affiliate_link(productId={pid})로 등록한 뒤 notice_done 처리하세요."
+        )
+        qs = urllib.parse.urlencode({"action": "add_notice", "targetAi": "피클", "content": msg, "pin": pin})
+        try:
+            urllib.request.urlopen(f"{ledger_url}?{qs}", timeout=20).read()
+            print(f"[AUTO-NOTICE] Sent missing-affiliate notice to 피클 for {pid}")
+        except Exception as e:
+            print(f"[WARN] Failed auto-notice for {pid}: {e}")
 
 
 if __name__ == "__main__":
