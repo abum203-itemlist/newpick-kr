@@ -795,10 +795,12 @@ def render_card_links(p):
         pills.append(f'<a href="{esc(nv)}" target="_blank" rel="nofollow sponsored noopener" class="mall-pill">네이버 ↗</a>')
     if lk.get("toss"):
         pills.append(f'<a href="{esc(lk["toss"])}" target="_blank" rel="nofollow sponsored noopener" class="mall-pill toss">토스쇼핑 ↗</a>')
+    lp_lbl = lk.get("linkpriceLabel") or "제휴몰"
     if lk.get("linkprice"):
-        pills.append(f'<a href="{esc(lk["linkprice"])}" target="_blank" rel="nofollow sponsored noopener" class="mall-pill">{esc(lk.get("linkpriceLabel") or "제휴몰")} ↗</a>')
-    if lk.get("adpick"):
-        pills.append(f'<a href="{esc(lk["adpick"])}" target="_blank" rel="nofollow sponsored noopener" class="mall-pill">{esc(lk.get("adpickLabel") or "오픈마켓")} ↗</a>')
+        pills.append(f'<a href="{esc(lk["linkprice"])}" target="_blank" rel="nofollow sponsored noopener" class="mall-pill">{esc(lp_lbl)} ↗</a>')
+    ap_lbl = lk.get("adpickLabel") or "오픈마켓"
+    if lk.get("adpick") and not (lk.get("linkprice") and ap_lbl == lp_lbl):
+        pills.append(f'<a href="{esc(lk["adpick"])}" target="_blank" rel="nofollow sponsored noopener" class="mall-pill">{esc(ap_lbl)} ↗</a>')
     return f'<div class="card-links">{"".join(pills)}</div>' if pills else ""
 
 
