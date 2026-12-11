@@ -25,7 +25,9 @@ def make_slug(brand, model, fallback_id):
 
 
 def norm_key(s):
-    return re.sub(r"\s+", "", str(s or "")).lower()
+    t = str(s or "").lower()
+    t = re.sub(r"\d+(?:\.\d+)?\s*(?:kg|g|ml|l|개입|입|매|포|팩|ea|p|box|박스|세대)", "", t)
+    return re.sub(r"[\s,.\-_/()\[\]]+", "", t)
 
 
 def fetch_queue():
