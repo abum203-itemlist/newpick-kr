@@ -993,7 +993,7 @@ def build():
             {f'<a href="{esc(naver_aff_url(feat.get("links")))}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline">네이버 {SVG_ARROW}</a>' if naver_aff_url(feat.get("links")) else ''}
             {f'<a href="{esc(feat["links"]["toss"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline" style="border-color:#99f6e4; color:#0f766e;">토스쇼핑 {SVG_ARROW}</a>' if feat.get("links",{}).get("toss") else ''}
             {f'<a href="{esc(feat["links"]["linkprice"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline">{esc(feat["links"].get("linkpriceLabel") or "제휴몰")} {SVG_ARROW}</a>' if feat.get("links",{}).get("linkprice") else ''}
-            {f'<a href="{esc(feat["links"]["adpick"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline">{esc(feat["links"].get("adpickLabel") or "제휴특가")} {SVG_ARROW}</a>' if feat.get("links",{}).get("adpick") else ''}
+            {f'<a href="{esc(feat["links"]["adpick"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline">{esc(feat["links"].get("adpickLabel") or "제휴특가")} {SVG_ARROW}</a>' if feat.get("links",{}).get("adpick") and not (feat.get("links",{}).get("linkprice") and (feat.get("links",{}).get("adpickLabel") or "제휴특가") == (feat.get("links",{}).get("linkpriceLabel") or "제휴몰")) else ''}
           </div>
         </div>
         <a href="/p/{esc(feat["slug"])}/" class="hero-img">{feat_img}</a>
