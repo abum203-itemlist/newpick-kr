@@ -57,7 +57,7 @@ def run():
         print(f"[WARN] Could not fetch NewPickQueue: {e}")
         return
 
-    allowed = {"발행승인", "승인대기"} if AUTO_APPROVE else {"발행승인"}
+    allowed = {"발행승인", "수정반영", "승인대기"} if AUTO_APPROVE else {"발행승인", "수정반영"}
     pending = [x for x in queue if x.get("status") in allowed]
     if not pending:
         print(f"QUEUE: 0 items ready to publish ({len(queue)} total in queue).")
@@ -95,6 +95,19 @@ def run():
         except Exception:
             draft = {}
         model = (draft.get("modelName") or item.get("modelName") or "").strip()
+        if item.get("status") == "수정반영" and norm_key(model) in existing_models:
+            target = next((p for p in products if norm_key(p.get("modelName")) == norm_key(model)), None)
+            if target:
+                for k in ("title", "msrp", "coupangPrice", "imageUrl", "verdict", "cautionHook", "recommendedFor", "notRecommendedFor", "badge", "badgeType", "specs", "buyerPros", "buyerCons", "checkpoints", "faqs", "tags"):
+                    if draft.get(k):
+                        target[k] = draft[k]
+                if draft.get("officialUrl"):
+                    target.setdefault("links", {})["official"] = draft["officialUrl"]
+                target["updatedAt"] = today
+                added += 1
+                mark_published(item.get("id"))
+                print(f"[UPDATE] {item.get('id')} -> {target.get('id')} ({target.get('title')})")
+                continue
         title = (draft.get("title") or item.get("title") or "").strip()
         brand = (draft.get("brand") or item.get("brand") or "").strip()
         verdict = (draft.get("verdict") or "").strip()
