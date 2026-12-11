@@ -79,7 +79,8 @@ def run():
     today = datetime.now(KST).strftime("%Y-%m-%d")
     max_per_day = int(os.environ.get("NEWPICK_MAX_PER_DAY", "5"))
     today_count = sum(1 for p in products if p.get("releaseDate") == today)
-    if today_count >= max_per_day:
+    has_updates = any(x.get("status") == "수정반영" for x in pending)
+    if today_count >= max_per_day and not has_updates:
         print(f"QUEUE: reached daily limit ({today_count}/{max_per_day}) for {today}; keeping remaining drafts in backlog.")
         sync_affiliate_links()
         return
@@ -88,8 +89,8 @@ def run():
     valid_cats = {"it", "living", "food", "global"}
 
     for item in reversed(pending):
-        if today_count + added >= max_per_day:
-            break
+        if item.get("status") != "수정반영" and today_count + added >= max_per_day:
+            continue
         try:
             draft = json.loads(item.get("draftJson") or "{}")
         except Exception:
