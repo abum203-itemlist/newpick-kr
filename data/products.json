@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-11 14:01"
+    "lastPriceSync": "2026-12-11 14:18"
   },
   "categories": [
     {
@@ -31,6 +31,105 @@
     }
   ],
   "products": [
+    {
+      "id": "NP-020",
+      "slug": "np-020",
+      "category": "food",
+      "brand": "롯데웰푸드",
+      "modelName": "칸쵸 초코호빵",
+      "title": "칸쵸 초코호빵 4입 — 이름 찾는 재미까지 담은 겨울 한정 호빵",
+      "coupangKeyword": "롯데웰푸드 칸쵸 초코호빵",
+      "releaseDate": "2026-12-11",
+      "updatedAt": "2026-12-11",
+      "msrp": "5,880원",
+      "coupangPrice": "",
+      "isRocket": false,
+      "imageUrl": "https://ads-partners.coupang.com/image1/NAgUSXT2XWZEECLKNBV2dq41hoki43S1zamGcuM3xNIt-u76HYimnU3XhwO1BIBRML2zLOzs1IUC5cHNiVgd-n1-bmKwxBtNWP0O5XVazNZtSMtHtVQS4a15Zo0LeRJMeVNLxYkUj-U4f4pWdOPu1PeGCwjE28q55g6dMSemi8Dazk2wwIcBwZ0-kOkT1-oylZYtSDxsDsahW0KctNUAQc8L0OXMPOuqyocHNzGVk1TrBxIlzwKoTCT8fDBe9vgrDWtqCtMAwGxP51E7jeyv6I8XYkaH_MRKufKXTsjdA5M3hW0O-5496hdNywVLSlZNM1wlnm_OtiTd6uwTe84DdM5gdT6f2bZ-GLTHkyrWejY90pKMIrZ798pLArjQZWFAvD4w-fcAhG1L__DQrZVFCsE-gU4o34vfoTCDAbB77yhDCNpB1eWq3zVMKT8xgQSdDjkbgUHOFJM5k4TRAar2o_M3gGpdc_B7Cu3MbvQ95BZixNfOQdetjiyZtrfY5AjRu_y2tDkqgnQgnRh2-AlyTeOJo6n1r6P6TqnuQ=",
+      "verdict": "초코 필링이 듬뿍 들고 이름 찾기 재미까지 더해진 겨울 한정 호빵, 품절 전에 맛볼 가치 충분",
+      "badge": "검증 완료",
+      "badgeType": "pick",
+      "cautionHook": "단, 인기 폭발로 품절이 잦고 점포별 가격과 재고가 다르다",
+      "tags": [],
+      "scores": {
+        "가성비": 4.4,
+        "성능·품질": 4.3,
+        "실용성": 4.5
+      },
+      "specs": [
+        [
+          "구성",
+          "4입 340g"
+        ],
+        [
+          "개당 중량",
+          "85g"
+        ],
+        [
+          "열량",
+          "1개 255kcal"
+        ],
+        [
+          "당류",
+          "1개 20g"
+        ],
+        [
+          "초코 필링",
+          "42%"
+        ],
+        [
+          "출시",
+          "2026년 11월 25일"
+        ],
+        [
+          "판매처",
+          "롯데마트 제타·롯데웰푸드 스위트몰"
+        ]
+      ],
+      "mediaSummary": "초코 필링이 듬뿍 들고 이름 찾기 재미까지 더해진 겨울 한정 호빵, 품절 전에 맛볼 가치 충분",
+      "buyerPros": [
+        "진한 초코 필링이 듬뿍 들어 있다",
+        "호빵 윗면에 칸쵸 캐릭터와 이름을 새겨 찾는 재미가 있다",
+        "전자레인지 30초면 따뜻하게 먹을 수 있다"
+      ],
+      "buyerCons": [
+        "인기 폭발로 품절이 잦고 주문이 밀린다",
+        "1개 255kcal·당류 20g으로 가볍지 않다",
+        "내 이름이 나올지는 랜덤이라 원하는 이름을 못 찾을 수 있다"
+      ],
+      "checkpoints": [
+        "4입과 16개 묶음 중 필요한 수량으로 고르기",
+        "점포·채널별 가격과 배송비를 결제 전 확인하기",
+        "소비기한이 짧으니 수령 후 바로 확인하기"
+      ],
+      "alternatives": [],
+      "recommendedFor": "초코호빵과 칸쵸 캐릭터를 좋아하는 사람",
+      "notRecommendedFor": "당류·칼로리를 엄격히 관리하는 사람, 원하는 이름이 꼭 나와야 하는 사람",
+      "faqs": [
+        [
+          "어디서 사나요?",
+          "롯데마트 제타 4입과 롯데웰푸드 스위트몰 16개 묶음에서 살 수 있다"
+        ],
+        [
+          "내 이름이 꼭 나오나요?",
+          "호빵에 새겨지는 이름은 300개에서 500개로 늘었지만 랜덤이라 원하는 이름이 안 나올 수 있다"
+        ]
+      ],
+      "links": {
+        "coupang": "",
+        "naver": "",
+        "official": "https://www.lottesweetmall.com/product/%EB%AC%B4%EB%B0%B0-%EA%B8%B0%EB%A6%B0-%EC%B9%B8%EC%B5%B8-%EC%B4%88%EC%BD%94-%ED%98%B8%EB%B9%B5-4%EC%9E%85-4%EA%B0%9C/5667/category/342/display/1/"
+      },
+      "sources": [
+        {
+          "name": "쿠팡 파트너스 공식 상품 정보",
+          "url": "https://www.coupang.com"
+        },
+        {
+          "name": "네이버 쇼핑 롯데웰푸드 칸쵸 초코호빵 비교 검색",
+          "url": "https://search.shopping.naver.com/search/all?query=%EB%A1%AF%EB%8D%B0%EC%9B%B0%ED%91%B8%EB%93%9C+%EC%B9%B8%EC%B5%B8+%EC%B4%88%EC%BD%94%ED%98%B8%EB%B9%B5"
+        }
+      ]
+    },
     {
       "id": "NP-019",
       "slug": "np-019",
@@ -218,7 +317,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9816326400&itemId=29399573631&vendorItemId=96310433993&traceid=V0-153-17f685a543569672&clickBeacon=f87d7980-f51f-11f1-8c24-f541a9080f6e%7E3&requestid=20261211140148652277388298&token=31850C%7CMIXED&pt=1&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9816326400&itemId=29399573631&vendorItemId=96310433993&traceid=V0-153-17f685a543569672&clickBeacon=60ec7b40-f522-11f1-8ae1-026f40d2dbd8%7E3&requestid=20261211141902869072249878&token=31850C%7CMIXED&pt=1&slot=1",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/clTwqb",
@@ -237,7 +336,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-11 14:01"
+      "priceCheckedAt": "2026-12-11 14:19"
     },
     {
       "id": "NP-017",
@@ -333,7 +432,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9856274201&itemId=29521138861&vendorItemId=96427863365&traceid=V0-153-62e1fb98fbebcaae&requestid=20261211140150544258814593&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9856274201&itemId=29521138861&vendorItemId=96427863365&traceid=V0-153-62e1fb98fbebcaae&requestid=20261211141904784310705284&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/3Uhe3L",
@@ -352,7 +451,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-11 14:01"
+      "priceCheckedAt": "2026-12-11 14:19"
     },
     {
       "id": "NP-016",
@@ -569,7 +668,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9719495955&itemId=29161706856&vendorItemId=96161979623&traceid=V0-153-47cfd80e0cc8d033&requestid=20261211140152333073096920&token=31850C%7CGM&pt=0&slot=3",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9719495955&itemId=29161706856&vendorItemId=96161979623&traceid=V0-153-47cfd80e0cc8d033&requestid=20261211141906662090519698&token=31850C%7CGM&pt=0&slot=3",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/GB3Tqr",
@@ -586,7 +685,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-11 14:01"
+      "priceCheckedAt": "2026-12-11 14:19"
     },
     {
       "id": "NP-014",
@@ -829,7 +928,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9811545045&itemId=29450134681&vendorItemId=96359396983&traceid=V0-153-c332385b703c7b3e&requestid=20261211140154260130042570&token=31850C%7CMIXED&pt=0&slot=3",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9811545045&itemId=29450134681&vendorItemId=96359396983&traceid=V0-153-c332385b703c7b3e&requestid=20261211141908486151145668&token=31850C%7CMIXED&pt=0&slot=3",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/IMkO8E",
@@ -846,7 +945,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-11 14:01"
+      "priceCheckedAt": "2026-12-11 14:19"
     },
     {
       "id": "NP-012",
@@ -975,7 +1074,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9779817165&itemId=29278242465&vendorItemId=96194986212&traceid=V0-153-096c107769207613&requestid=20261211140156375017131068&token=31850C%7CGM&pt=0&slot=2",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9779817165&itemId=29278242465&vendorItemId=96194986212&traceid=V0-153-096c107769207613&requestid=20261211141910351169407684&token=31850C%7CGM&pt=0&slot=2",
         "naver": "https://naver.me/GIIgDnC0",
         "official": "https://www.samsung.com/sec/buds/",
         "linkprice": "https://lpweb.kr/click.php?m=himart&a=A100710978&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2Fgoods%2FgoodsDetail%3FgoodsNo%3D0073264008",
@@ -993,7 +1092,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90+SM-U600N"
         }
       ],
-      "priceCheckedAt": "2026-12-11 14:01"
+      "priceCheckedAt": "2026-12-11 14:19"
     },
     {
       "id": "NP-011",
@@ -1110,7 +1209,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9828138782&itemId=29437110974&vendorItemId=96420523118&traceid=V0-153-74580bed4078225d&requestid=20261211140158158130043579&token=31850C%7CGM&pt=0&slot=2",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9828138782&itemId=29437110974&vendorItemId=96420523118&traceid=V0-153-74580bed4078225d&requestid=20261211141912197151146500&token=31850C%7CGM&pt=0&slot=2",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/lTAydZ",
@@ -1129,7 +1228,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-11 14:01"
+      "priceCheckedAt": "2026-12-11 14:19"
     },
     {
       "id": "NP-010",
@@ -1207,7 +1306,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9782805056&itemId=29288184405&vendorItemId=96204512572&traceid=V0-153-ce7827892aff1870&requestid=20261211140159928123009062&token=31850C%7CGM&pt=0&slot=9",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9782805056&itemId=29288184405&vendorItemId=96204512572&traceid=V0-153-ce7827892aff1870&requestid=20261211141914155084675313&token=31850C%7CGM&pt=0&slot=9",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/RxkuUR",
@@ -1223,7 +1322,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EC%8B%AC%ED%94%8C%EB%AA%A8%EB%8D%98+%ED%8A%B8%EB%A0%89+%EC%82%AC%EC%9D%B4%EB%93%9C+%ED%95%B8%EB%93%A4+%ED%85%80%EB%B8%94%EB%9F%AC+40oz+1.18L"
         }
       ],
-      "priceCheckedAt": "2026-12-11 14:02",
+      "priceCheckedAt": "2026-12-11 14:19",
       "imageLocked": true
     },
     {
@@ -1302,7 +1401,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9775790316&itemId=29263947405&vendorItemId=96181576106&traceid=V0-153-8f242dcaec2ae39f&requestid=20261211140201686073099254&token=31850C%7CGM&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9775790316&itemId=29263947405&vendorItemId=96181576106&traceid=V0-153-8f242dcaec2ae39f&requestid=20261211141916040072243374&token=31850C%7CGM&pt=0&slot=1",
         "naver": "https://naver.me/539r1fwv",
         "official": "",
         "adpick": "https://bitl.bz/rmcQ1P",
@@ -1321,7 +1420,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-11 14:02"
+      "priceCheckedAt": "2026-12-11 14:19"
     },
     {
       "id": "NP-007",
@@ -1417,7 +1516,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9795096982&itemId=29547983684&vendorItemId=96453728771&traceid=V0-153-f64ae86566e95e25&requestid=20261211140203525151148157&token=31850C%7CGM&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9795096982&itemId=29547983684&vendorItemId=96453728771&traceid=V0-153-f64ae86566e95e25&requestid=20261211141918061307479547&token=31850C%7CGM&pt=0&slot=1",
         "naver": "",
         "official": ""
       },
@@ -1431,7 +1530,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EC%8B%A0%EC%9D%BC+SEH-H800V"
         }
       ],
-      "priceCheckedAt": "2026-12-11 14:02",
+      "priceCheckedAt": "2026-12-11 14:19",
       "imageLocked": true
     },
     {
@@ -1528,7 +1627,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8438320635&itemId=24406651640&vendorItemId=91421384761&traceid=V0-153-6ef2c7aa7c3d7bc8&clickBeacon=02679f20-f520-11f1-af0c-e9ce799b5abf%7E3&requestid=20261211140205288248386432&token=31850C%7CMIXED&pt=1&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8438320635&itemId=24406651640&vendorItemId=91421384761&traceid=V0-153-6ef2c7aa7c3d7bc8&clickBeacon=6b0f3d10-f522-11f1-a913-9a0bed78912a%7E3&requestid=20261211141919882097245552&token=31850C%7CMIXED&pt=1&slot=1",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/2amhnY",
@@ -1544,7 +1643,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EB%A5%B4%EC%A0%A0+LZHD-P20"
         }
       ],
-      "priceCheckedAt": "2026-12-11 14:02",
+      "priceCheckedAt": "2026-12-11 14:19",
       "imageLocked": true
     },
     {
@@ -1628,7 +1727,7 @@
       "recommendedFor": "재택근무·엑셀·웹리서치·노트북 투잡으로 10만원대 듀얼모니터가 필요한 분",
       "notRecommendedFor": "인쇄·디자인용 정밀 색보정이나 144Hz FPS 게이밍이 목적인 분",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8238773437&itemId=23711594437&vendorItemId=96026893751&traceid=V0-153-8d080851425f813c&requestid=20261211140207288307474097&token=31850C%7CGM&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8238773437&itemId=23711594437&vendorItemId=96026893751&traceid=V0-153-8d080851425f813c&requestid=20261211141921714307470336&token=31850C%7CGM&pt=0&slot=1",
         "naver": "",
         "official": ""
       },
@@ -1648,7 +1747,7 @@
       "tags": [
         "재택·작업 효율"
       ],
-      "priceCheckedAt": "2026-12-11 14:02",
+      "priceCheckedAt": "2026-12-11 14:19",
       "faqs": [
         [
           "노트북 USB-C 케이블 하나만 연결해도 화면과 전원이 동시에 들어오나요?",
@@ -1741,7 +1840,7 @@
       "recommendedFor": "노트북·스마트폰·이어폰 충전기를 하나로 통합하려는 직장인·여행자",
       "notRecommendedFor": "100W 이상 고출력 게이밍 노트북 메인 어댑터 대용",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8501971941&itemId=24611924547&vendorItemId=93748804168&traceid=V0-153-f69ba702c57f12b4&requestid=20261211140209179253673526&token=31850C%7CGM&pt=0&slot=2",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8501971941&itemId=24611924547&vendorItemId=93748804168&traceid=V0-153-f69ba702c57f12b4&requestid=20261211141923544072245068&token=31850C%7CGM&pt=0&slot=2",
         "naver": "",
         "official": ""
       },
@@ -1762,7 +1861,7 @@
         "재택·작업 효율",
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-11 14:02",
+      "priceCheckedAt": "2026-12-11 14:19",
       "faqs": [
         [
           "3개 포트를 동시에 꽂으면 최대 65W가 그대로 유지되나요?",
@@ -1855,7 +1954,7 @@
       "recommendedFor": "차량 내부·책상·키보드·창틀 틈새를 깔끔하게 관리하려는 운전자 및 1인 가구",
       "notRecommendedFor": "거실·방 전체를 청소하는 메인 스틱 청소기 대용",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8810716494&itemId=25665946695&vendorItemId=92655552053&traceid=V0-153-a1b1ca1db3b79a86&requestid=20261211140211103277384588&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8810716494&itemId=25665946695&vendorItemId=92655552053&traceid=V0-153-a1b1ca1db3b79a86&requestid=20261211141925399090514248&token=31850C%7CMIXED&pt=0&slot=2",
         "naver": "",
         "official": ""
       },
@@ -1875,7 +1974,7 @@
       "tags": [
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-11 14:02",
+      "priceCheckedAt": "2026-12-11 14:19",
       "faqs": [
         [
           "차량 매트에 박힌 모래나 반려동물 털도 잘 빨아들이나요?",
@@ -1969,7 +2068,7 @@
       "recommendedFor": "생수 페트병 쓰레기가 부담스러운 1~3인 가구·전월세 거주자",
       "notRecommendedFor": "얼음·온수가 즉시 나오는 직수 정수기 편의성이 꼭 필요한 분",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=7915886531&itemId=22316518886&vendorItemId=89361897945&traceid=V0-153-1bcba2ca4510ad54&requestid=20261211140213845070489526&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=7915886531&itemId=22316518886&vendorItemId=89361897945&traceid=V0-153-1bcba2ca4510ad54&requestid=20261211141928194284576231&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": ""
       },
@@ -1989,7 +2088,7 @@
       "tags": [
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-11 14:02",
+      "priceCheckedAt": "2026-12-11 14:19",
       "faqs": [
         [
           "수돗물 소독약(염소) 냄새가 진짜 안 나나요?",
@@ -2074,7 +2173,7 @@
       "recommendedFor": "아침 거르기 쉬운 직장인, 야간·외근 중 간편하고 든든한 한 끼가 필요한 분",
       "notRecommendedFor": "1회당 최저 단가만 따지는 대용량 헬스 보충제 사용자",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9392371253&itemId=27623214656&vendorItemId=94586156196&traceid=V0-153-49fb4684cb3e9a24&requestid=20261211140215658170526554&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9392371253&itemId=27623214656&vendorItemId=94586156196&traceid=V0-153-49fb4684cb3e9a24&requestid=20261211141930064241211934&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": ""
       },
@@ -2095,7 +2194,7 @@
         "재택·작업 효율",
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-11 14:02",
+      "priceCheckedAt": "2026-12-11 14:19",
       "faqs": [
         [
           "우유 대신 물만 넣어도 비리지 않고 잘 섞이나요?",
@@ -2180,7 +2279,7 @@
       "recommendedFor": "겨울철 출퇴근·야간 이동·야외 대기가 잦아 양손 보온이 필요한 분",
       "notRecommendedFor": "하루 12시간 이상 충전 없이 초장시간 발열이 필요한 극한 야외 작업",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9192039458&itemId=27040677659&vendorItemId=94009139543&traceid=V0-153-163126df16ed64ad&requestid=20261211140217473152279804&token=31850C%7CGM&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9192039458&itemId=27040677659&vendorItemId=94009139543&traceid=V0-153-163126df16ed64ad&requestid=20261211141931898190997198&token=31850C%7CGM&pt=0&slot=1",
         "naver": "",
         "official": ""
       },
@@ -2200,7 +2299,7 @@
       "tags": [
         "겨울 방한"
       ],
-      "priceCheckedAt": "2026-12-11 14:02",
+      "priceCheckedAt": "2026-12-11 14:19",
       "faqs": [
         [
           "양쪽 분리했을 때 각각 몇 시간 정도 따뜻한가요?",
