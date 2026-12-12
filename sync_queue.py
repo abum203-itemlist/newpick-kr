@@ -242,7 +242,7 @@ def sync_affiliate_links():
                 changed += 1
                 print(f"[AFF-IMG] {pid} fallback image locked")
             continue
-        if plat not in ("toss", "linkprice", "adpick", "naver", "official"):
+        if plat not in ("coupang", "toss", "linkprice", "adpick", "naver", "official"):
             continue
         links = by_id[pid].setdefault("links", {})
         if links.get(plat) != link:
