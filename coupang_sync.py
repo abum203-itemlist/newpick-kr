@@ -220,6 +220,9 @@ def sync_all():
     updated = 0
     sync_ts = now_kst_str()
     for p in batch:
+        if p.get("coupangLocked"):
+            print(f"[COUPANG-LOCKED] {p['id']} keeping manual Coupang affiliate link")
+            continue
         if p.get("coupangDisabled"):
             # Owner switched off auto Coupang matching for this product (wrong/bundle match etc.)
             p.setdefault("links", {})["coupang"] = ""

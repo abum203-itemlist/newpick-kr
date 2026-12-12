@@ -245,6 +245,8 @@ def sync_affiliate_links():
         if plat not in ("coupang", "toss", "linkprice", "adpick", "naver", "official"):
             continue
         links = by_id[pid].setdefault("links", {})
+        if plat == "coupang":
+            by_id[pid]["coupangLocked"] = True
         if links.get(plat) != link:
             links[plat] = link
             if label and plat in ("linkprice", "adpick"):
