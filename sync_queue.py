@@ -101,9 +101,17 @@ def run():
         if item.get("status") == "수정반영" and norm_key(model) in existing_models:
             target = next((p for p in products if norm_key(p.get("modelName")) == norm_key(model)), None)
             if target:
-                for k in ("title", "msrp", "coupangPrice", "imageUrl", "verdict", "cautionHook", "recommendedFor", "notRecommendedFor", "badge", "badgeType", "specs", "buyerPros", "buyerCons", "checkpoints", "faqs", "tags"):
+                for k in ("title", "msrp", "coupangPrice", "imageUrl", "verdict", "cautionHook", "recommendedFor", "notRecommendedFor", "badge", "badgeType", "specs", "buyerPros", "buyerCons", "checkpoints", "faqs", "tags", "coupangKeyword"):
                     if draft.get(k):
                         target[k] = draft[k]
+                # Secretary-controlled switches (Muse owns the full product lifecycle)
+                if "hidden" in draft:
+                    target["hidden"] = bool(draft["hidden"])
+                if "coupangDisabled" in draft:
+                    target["coupangDisabled"] = bool(draft["coupangDisabled"])
+                    if target["coupangDisabled"]:
+                        target.setdefault("links", {})["coupang"] = ""
+                        target["coupangPrice"] = ""
                 if draft.get("officialUrl"):
                     target.setdefault("links", {})["official"] = draft["officialUrl"]
                 target["updatedAt"] = today

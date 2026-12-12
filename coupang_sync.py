@@ -220,6 +220,13 @@ def sync_all():
     updated = 0
     sync_ts = now_kst_str()
     for p in batch:
+        if p.get("coupangDisabled"):
+            # Owner switched off auto Coupang matching for this product (wrong/bundle match etc.)
+            p.setdefault("links", {})["coupang"] = ""
+            p["coupangPrice"] = ""
+            p["priceCheckedAt"] = now_kst_str()
+            print(f"[COUPANG-OFF] {p['id']} auto-match disabled by owner")
+            continue
         kw = p.get("coupangKeyword") or p.get("title", "")
         if not kw:
             continue

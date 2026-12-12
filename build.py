@@ -897,6 +897,7 @@ def build():
     held = [p for p in all_products if not has_affiliate_link(p)]
     for p in held:
         print(f"[HELD-NO-AFFILIATE] {p.get('id')} {p.get('title')} -> not published until an affiliate link exists")
+    all_products = [p for p in all_products if not p.get("hidden")]
     products = [p for p in all_products
                 if str(p.get("imageUrl") or "").strip().startswith("http") and has_affiliate_link(p)]
     if not products:
