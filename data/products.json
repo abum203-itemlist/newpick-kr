@@ -44,7 +44,7 @@
       "msrp": "17,540원",
       "coupangPrice": "",
       "isRocket": false,
-      "imageUrl": "",
+      "imageUrl": "https://ads-partners.coupang.com/image1/eT94RrzmCgGRl__ceep9G__u6U_k61RoZmlgqdLPqKzxQPrxeqOIkQsnV-VE9S9VfuUtNSMKdBcIC20XoOO-fs0HS6bJjPg5kpJDjaAPRrtpZ4OZGm70I5TQJDTMnISDBTbaT0a7UBho0IaN9_Xjw2JxSPJ0hsqKd3zw3naVksHbvBV9PwY1-3CCq_E5GgrEVWLaxFrd2TCD4TMTK3D8uN-yeirmyqRLfFQK9RTXUkr_ZwPmdQ9t-ysJ2JgDdJ8rdCYJus4pxtKXfV58Oka9BHIAYiB44ELAPMVFWJLPcos0EDOCHjLoNR64A0DuBs47je0kQRff-US4y0zt_x_Hsyv8WS5bYXx4Ke-QFHNRsCXUEgey6fGpIdIzHEIizTrOn1dSnGSzjcBftqh2PvUh9uqN4Wm85kZwKutlMYbthHcdevwYHJS43a8Kuu-Ol6aXmlGfDb5PETRo4bY8QCEOTsCWnLVq8TO3Iu55Bxfnif_i7Fu7IKh3TvpnmxohfYdtBLbtR545jI94cduU5gtbgVAWTVSkVvi_hVN67ZrWAw==",
       "verdict": "불닭 삼양식품이 병아리콩으로 만든 오븐 구이 단백질 스낵. 70g 한 봉지에 단백질 11g, 트랜스지방 0g이라 손이 가는 간식으로는 제법 알차지만, 365kcal라 가벼운 간식은 아니고 과자 분류라 건강식이라기보다 단백질 강화 과자에 가깝다",
       "badge": "검증 완료",
       "badgeType": "pick",
@@ -149,7 +149,8 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EC%82%BC%EC%96%91%EC%8B%9D%ED%92%88+%EC%B9%99%ED%82%A4%ED%94%BC+%ED%94%84%EB%A1%9C%ED%8B%B4+%ED%8C%9D%EC%BD%A9+%EC%B9%98%EC%A6%88%EB%A7%9B"
         }
       ],
-      "coupangLocked": true
+      "coupangLocked": true,
+      "imageLocked": true
     },
     {
       "id": "NP-021",

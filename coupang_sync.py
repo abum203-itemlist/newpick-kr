@@ -220,7 +220,8 @@ def sync_all():
     updated = 0
     sync_ts = now_kst_str()
     for p in batch:
-        if p.get("coupangLocked"):
+        is_locked = bool(p.get("coupangLocked"))
+        if is_locked and str(p.get("imageUrl") or "").strip().startswith("http"):
             print(f"[COUPANG-LOCKED] {p['id']} keeping manual Coupang affiliate link")
             continue
         if p.get("coupangDisabled"):
@@ -245,19 +246,26 @@ def sync_all():
                         print(f"[FALLBACK-KW] {p['id']} matched via '{skw}'")
                         break
             if hit:
-                price = hit.get("productPrice")
-                if price:
-                    p["coupangPrice"] = f"{int(price):,}원"
-                p["isRocket"] = bool(hit.get("isRocket"))
-                # Preserve verified/locked photos: daily sync updates price & Rocket status only
-                if hit.get("productImage") and not (p.get("imageLocked") and p.get("imageUrl")):
-                    p["imageUrl"] = hit["productImage"]
-                    p["imageLocked"] = True
-                if hit.get("productUrl"):
-                    p.setdefault("links", {})["coupang"] = hit["productUrl"]
-                p["priceCheckedAt"] = now_kst_str()
-                updated += 1
-                print(f"[OK] {p['id']} ({kw}) -> msrp={p.get('msrp')} / cp={p.get('coupangPrice')} | rocket={p['isRocket']} | at={p['priceCheckedAt']}")
+                if is_locked:
+                    if hit.get("productImage") and not str(p.get("imageUrl") or "").strip().startswith("http"):
+                        p["imageUrl"] = hit["productImage"]
+                        p["imageLocked"] = True
+                        updated += 1
+                        print(f"[COUPANG-LOCKED-IMG] {p['id']} filled missing imageUrl while keeping manual Coupang link")
+                else:
+                    price = hit.get("productPrice")
+                    if price:
+                        p["coupangPrice"] = f"{int(price):,}원"
+                    p["isRocket"] = bool(hit.get("isRocket"))
+                    # Preserve verified/locked photos: daily sync updates price & Rocket status only
+                    if hit.get("productImage") and not (p.get("imageLocked") and p.get("imageUrl")):
+                        p["imageUrl"] = hit["productImage"]
+                        p["imageLocked"] = True
+                    if hit.get("productUrl"):
+                        p.setdefault("links", {})["coupang"] = hit["productUrl"]
+                    p["priceCheckedAt"] = now_kst_str()
+                    updated += 1
+                    print(f"[OK] {p['id']} ({kw}) -> msrp={p.get('msrp')} / cp={p.get('coupangPrice')} | rocket={p['isRocket']} | at={p['priceCheckedAt']}")
             else:
                 print(f"[SKIP-PRICE] {p['id']} ({kw}) -> no match within price band of {p.get('msrp')}")
         except urllib.error.HTTPError as e:
