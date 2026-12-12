@@ -879,10 +879,28 @@ def build():
     site = data["site"]
     cats = {c["id"]: c for c in data["categories"]}
     all_products = data["products"]
-    # Only expose products that have a verified imageUrl so empty cards never appear on live site
-    products = [p for p in all_products if str(p.get("imageUrl") or "").strip().startswith("http")]
+
+    def has_affiliate_link(p):
+        lk = p.get("links") or {}
+        return any([
+            str(lk.get("coupang") or "").strip(),
+            naver_aff_url(lk),
+            str(lk.get("toss") or "").strip(),
+            str(lk.get("linkprice") or "").strip(),
+            str(lk.get("adpick") or "").strip(),
+        ])
+
+    # Publish gate (single choke point, applies no matter who registered the product):
+    # 1) must have a verified imageUrl, 2) must have at least one affiliate link.
+    # Products failing the gate stay in products.json but are NOT rendered; they appear
+    # automatically on the next build once a link is attached (add_affiliate_link triggers a build).
+    held = [p for p in all_products if not has_affiliate_link(p)]
+    for p in held:
+        print(f"[HELD-NO-AFFILIATE] {p.get('id')} {p.get('title')} -> not published until an affiliate link exists")
+    products = [p for p in all_products
+                if str(p.get("imageUrl") or "").strip().startswith("http") and has_affiliate_link(p)]
     if not products:
-        products = all_products
+        products = [p for p in all_products if has_affiliate_link(p)] or all_products
 
     if os.path.exists(DIST):
         shutil.rmtree(DIST)
