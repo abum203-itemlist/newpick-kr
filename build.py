@@ -1511,6 +1511,37 @@ def build():
     sm_items = "\n".join(f"  <url><loc>{esc(u)}</loc><lastmod>{today}</lastmod></url>" for u in urls)
     with open(os.path.join(DIST, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sm_items}\n</urlset>\n')
+    base_rss = site["baseUrl"].rstrip("/")
+    rss_items = []
+    for p in products[:50]:
+        p_link = f'{base_rss}/p/{p["slug"]}/'
+        p_date = str(p.get("updatedAt") or p.get("releaseDate") or today)[:10]
+        try:
+            pub_dt = datetime.strptime(p_date, "%Y-%m-%d").strftime("%a, %d %b %Y 09:00:00 +0900")
+        except Exception:
+            pub_dt = datetime.now().strftime("%a, %d %b %Y 09:00:00 +0900")
+        rss_items.append(
+            f'  <item>\n'
+            f'    <title>{esc(p.get("title") or p.get("modelName", ""))}</title>\n'
+            f'    <link>{esc(p_link)}</link>\n'
+            f'    <guid>{esc(p_link)}</guid>\n'
+            f'    <pubDate>{pub_dt}</pubDate>\n'
+            f'    <description>{esc(p.get("verdict") or "")}</description>\n'
+            f'  </item>'
+        )
+    rss_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0">\n'
+        '<channel>\n'
+        f'  <title>{esc(site["name"])} ({esc(site["englishName"])})</title>\n'
+        f'  <link>{esc(base_rss)}/</link>\n'
+        f'  <description>{esc(site["tagline"])}</description>\n'
+        f'  <language>ko</language>\n'
+        + "\n".join(rss_items) +
+        '\n</channel>\n</rss>\n'
+    )
+    with open(os.path.join(DIST, "rss.xml"), "w", encoding="utf-8") as f:
+        f.write(rss_xml)
     with open(os.path.join(DIST, "robots.txt"), "w", encoding="utf-8") as f:
         f.write(f'User-agent: *\nAllow: /\nSitemap: {site["baseUrl"].rstrip("/")}/sitemap.xml\n')
 
