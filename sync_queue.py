@@ -101,9 +101,13 @@ def run():
         if item.get("status") == "수정반영" and norm_key(model) in existing_models:
             target = next((p for p in products if norm_key(p.get("modelName")) == norm_key(model)), None)
             if target:
-                for k in ("title", "msrp", "coupangPrice", "imageUrl", "verdict", "cautionHook", "recommendedFor", "notRecommendedFor", "badge", "badgeType", "specs", "buyerPros", "buyerCons", "checkpoints", "faqs", "tags", "coupangKeyword"):
+                for k in ("title", "msrp", "coupangPrice", "imageUrl", "verdict", "cautionHook", "recommendedFor", "notRecommendedFor", "badge", "badgeType", "specs", "buyerPros", "buyerCons", "checkpoints", "alternatives", "faqs", "tags", "coupangKeyword"):
                     if draft.get(k):
                         target[k] = draft[k]
+                if draft.get("verdict"):
+                    target["mediaSummary"] = draft["verdict"]
+                if draft.get("imageUrl"):
+                    target["imageLocked"] = True
                 # Secretary-controlled switches (Muse owns the full product lifecycle)
                 if "hidden" in draft:
                     target["hidden"] = bool(draft["hidden"])
@@ -253,6 +257,14 @@ def sync_affiliate_links():
                 links[f"{plat}Label"] = label
             changed += 1
             print(f"[AFF-LINK] {pid}.{plat} updated")
+        row_price = str(row.get("price") or "").strip()
+        if row_price and plat in ("naver", "toss", "linkprice", "adpick") and links.get(f"{plat}Price") != row_price:
+            links[f"{plat}Price"] = row_price
+            created_str = str(row.get("createdAt") or "").strip()
+            if len(created_str) >= 10:
+                links[f"{plat}PriceDate"] = created_str[5:10].replace("-", ".")
+            changed += 1
+            print(f"[AFF-PRICE] {pid}.{plat}Price = {row_price}")
         # Also accept optional imageUrl field attached to any affiliate link row when product has no photo yet
         row_img = str(row.get("imageUrl") or "").strip()
         if row_img.startswith("http") and not by_id[pid].get("imageUrl"):

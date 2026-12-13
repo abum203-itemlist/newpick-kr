@@ -1132,17 +1132,37 @@ def build():
         p_checked = fmt_checked(p.get("priceCheckedAt"))
         p_pct = discount_pct(p.get("msrp"), p.get("coupangPrice"))
         price_rows = []
+        def _pnum(s):
+            ds = re.sub(r"[^0-9]", "", str(s or ""))
+            return int(ds) if ds else 0
+        _all_p = {}
+        if links.get("coupang") and _pnum(p.get("coupangPrice")):
+            _all_p["coupang"] = _pnum(p.get("coupangPrice"))
+        for _pk in ("naver", "toss", "linkprice", "adpick"):
+            if (naver_aff_url(links) if _pk == "naver" else links.get(_pk)) and _pnum(links.get(f"{_pk}Price")):
+                _all_p[_pk] = _pnum(links.get(f"{_pk}Price"))
+        _min_p = min(_all_p.values()) if len(_all_p) >= 2 else 0
+        def _price_display(plat_key, fallback="실시간 가격 확인"):
+            pv = links.get(f"{plat_key}Price") or ""
+            if not pv:
+                return f'<span class="price-sub-note">{fallback}</span>'
+            pd = links.get(f"{plat_key}PriceDate") or ""
+            low = '<span class="discount-pill" style="background:#dcfce7;color:#15803d;">최저가</span>' if (_min_p and _all_p.get(plat_key) == _min_p) else ""
+            dt = f'<span style="font-size:11px;color:#71717a;">{esc(pd)} 확인</span>' if pd else ""
+            return f'<div style="display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;justify-content:flex-end;"><strong style="font-size:16px;">{esc(pv)}</strong>{low}{dt}</div>'
+
         if links.get("coupang"):
             rk = '<span class="rocket-tag" style="margin-left:6px;">로켓배송</span>' if p.get("isRocket") else ""
             msrp_del = f'<span class="price-msrp">{esc(p.get("msrp"))}</span>' if p_pct > 0 else ""
             pct_tag = f'<span class="discount-pill">{p_pct}%↓</span>' if p_pct > 0 else ""
+            cp_low = '<span class="discount-pill" style="background:#dcfce7;color:#15803d;">최저가</span>' if (_min_p and _all_p.get("coupang") == _min_p) else ""
             price_rows.append(f'''<div class="price-item">
               <div class="price-item-left">
                 <div><strong>쿠팡</strong>{rk}</div>
                 <span style="font-size:12px; color:#71717a;">와우 무료배송 · 익일 도착 · 간편 반품{f" · {esc(p_checked)} 확인" if p_checked else ""}</span>
               </div>
               <div class="price-item-right">
-                <div style="display:flex; align-items:baseline; gap:6px;">{msrp_del}<strong style="font-size:16px;">{esc(p.get("coupangPrice") or "실시간 확인")}</strong>{pct_tag}</div>
+                <div style="display:flex; align-items:baseline; gap:6px;">{msrp_del}<strong style="font-size:16px;">{esc(p.get("coupangPrice") or "실시간 확인")}</strong>{pct_tag}{cp_low}</div>
                 <a href="{esc(links["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-primary price-cta">최저가 보기 {SVG_ARROW}</a>
               </div>
             </div>''')
@@ -1153,7 +1173,7 @@ def build():
                 <span style="font-size:12px; color:#71717a;">네이버페이 기본·멤버십 추가 적립 · 스토어별 비교</span>
               </div>
               <div class="price-item-right">
-                <span class="price-sub-note">실시간 가격 확인</span>
+                {_price_display("naver")}
                 <a href="{esc(naver_aff_url(links))}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline price-cta">가격 확인 {SVG_ARROW}</a>
               </div>
             </div>''')
@@ -1164,7 +1184,7 @@ def build():
                 <span style="font-size:12px; color:#71717a;">토스페이 결제 할인 · 포인트 적립 · 공동구매 특가</span>
               </div>
               <div class="price-item-right">
-                <span class="price-sub-note">실시간 가격 확인</span>
+                {_price_display("toss")}
                 <a href="{esc(links["toss"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline price-cta">가격 확인 {SVG_ARROW}</a>
               </div>
             </div>''')
@@ -1176,7 +1196,7 @@ def build():
                 <span style="font-size:12px; color:#71717a;">카드사 즉시할인 · 무이자 할부 · 제휴 포인트 적립</span>
               </div>
               <div class="price-item-right">
-                <span class="price-sub-note">실시간 가격 확인</span>
+                {_price_display("linkprice")}
                 <a href="{esc(links["linkprice"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline price-cta">가격 확인 {SVG_ARROW}</a>
               </div>
             </div>''')
@@ -1188,7 +1208,7 @@ def build():
                 <span style="font-size:12px; color:#71717a;">장바구니·카드 쿠폰 할인 · 멤버십 추가 혜택</span>
               </div>
               <div class="price-item-right">
-                <span class="price-sub-note">실시간 가격 확인</span>
+                {_price_display("adpick")}
                 <a href="{esc(links["adpick"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-outline price-cta">가격 확인 {SVG_ARROW}</a>
               </div>
             </div>''')
@@ -1340,17 +1360,17 @@ def build():
           <h2 class="sec-h">2. 구매 전 필수 체크포인트</h2>
           <ul class="chk-list">{chk_li}</ul>
 
-          <h2 class="sec-h">3. 동급 경쟁 모델 비교</h2>
+          {f'''<h2 class="sec-h">3. 동급 경쟁 모델 비교</h2>
           <div style="overflow-x:auto; -webkit-overflow-scrolling:touch;">
             <table class="clean wide">
               <thead><tr><th>모델</th><th>참고 가격대</th><th>핵심 특징</th><th>추천 용도</th></tr></thead>
               <tbody>{alt_rows}</tbody>
             </table>
-          </div>
+          </div>''' if alt_rows else ''}
 
           <div id="price-compare" class="sec-h-row">
-            <h2>4. 판매처별 가격 비교</h2>
-            <span class="sec-h-note">{f"{esc(p_checked)} 기준 · " if p_checked else ""}쿠팡 가격 실시간 변동 가능</span>
+            <h2>{"4" if alt_rows else "3"}. 판매처별 가격 비교</h2>
+            <span class="sec-h-note">{f"{esc(p_checked)} 기준 · " if p_checked else ""}판매처 가격 실시간 변동 가능</span>
           </div>
           <div class="price-list">{"".join(price_rows)}</div>
 
