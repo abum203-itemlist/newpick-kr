@@ -656,7 +656,7 @@ footer {
   html, body { overflow-x: hidden; }
   .wrap { padding: 0 14px; }
   .head-in { flex-direction: row; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px; padding: 10px 0; }
-  nav { width: 100%; gap: 14px; font-size: 13px; padding-bottom: 2px; overflow-x: auto; white-space: nowrap; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  nav { width: 100%; justify-content: center; gap: 16px; font-size: 13px; padding-bottom: 2px; overflow-x: auto; white-space: nowrap; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
   nav::-webkit-scrollbar { display: none; }
   .manifesto { padding: 14px 0; gap: 10px; }
   .hero-sec { padding: 14px 0 18px; }
