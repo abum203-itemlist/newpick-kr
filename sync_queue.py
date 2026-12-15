@@ -236,7 +236,22 @@ def sync_affiliate_links():
         plat = str(row.get("platform") or "").strip().lower()
         link = str(row.get("url") or "").strip()
         label = str(row.get("label") or "").strip()
-        if pid not in by_id or not link.startswith("http"):
+        if pid not in by_id:
+            continue
+        if link.upper() == "REMOVE" and plat in ("coupang", "toss", "linkprice", "adpick", "naver", "official"):
+            links = by_id[pid].setdefault("links", {})
+            if links.get(plat) or links.get(f"{plat}Label") or links.get(f"{plat}Price"):
+                links[plat] = ""
+                for extra in (f"{plat}Label", f"{plat}Price", f"{plat}PriceDate"):
+                    if extra in links:
+                        links[extra] = ""
+                if plat == "coupang":
+                    by_id[pid]["coupangPrice"] = ""
+                    by_id[pid]["coupangLocked"] = False
+                changed += 1
+                print(f"[AFF-REMOVE] {pid}.{plat} cleared")
+            continue
+        if not link.startswith("http"):
             continue
         # 2nd-tier official affiliate image fallback (e.g. Toss/LinkPrice thumbnail supplied in sheet)
         if plat == "image":
