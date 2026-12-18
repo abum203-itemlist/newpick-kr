@@ -126,7 +126,15 @@
       "links": {
         "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=6685577070&itemId=29567744167&vendorItemId=95989591390&traceid=V0-153-9ed27ef3739d664f&requestid=20261218163057818118969348&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
-        "official": ""
+        "official": "",
+        "adpick": "https://bitl.bz/yfURTi",
+        "adpickLabel": "G마켓",
+        "adpickPrice": "24,500원",
+        "adpickPriceDate": "ec 18",
+        "linkprice": "https://lpweb.kr/click.php?m=lotteon&a=A100710978&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2821912579",
+        "linkpriceLabel": "롯데온",
+        "linkpricePrice": "28,930원",
+        "linkpricePriceDate": "ec 18"
       },
       "sources": [
         {
