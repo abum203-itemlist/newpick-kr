@@ -253,9 +253,29 @@ def sync_all():
                         updated += 1
                         print(f"[COUPANG-LOCKED-IMG] {p['id']} filled missing imageUrl while keeping manual Coupang link")
                 else:
+                    old_num = parse_price(p.get("coupangPrice"))
                     price = hit.get("productPrice")
+                    new_num = int(price) if price else None
                     if price:
                         p["coupangPrice"] = f"{int(price):,}원"
+                    if old_num and new_num and new_num != old_num:
+                        hist = p.setdefault("priceHistory", [])
+                        hist.append({
+                            "at": sync_ts,
+                            "from": f"{old_num:,}원",
+                            "to": f"{new_num:,}원",
+                            "diff": new_num - old_num
+                        })
+                        p["priceHistory"] = hist[-10:]
+                        if new_num < old_num:
+                            p["prevCoupangPrice"] = f"{old_num:,}원"
+                            p["priceDropAmount"] = old_num - new_num
+                            p["priceDropAt"] = sync_ts
+                        else:
+                            # Clear drop badge if price went back up
+                            p.pop("prevCoupangPrice", None)
+                            p.pop("priceDropAmount", None)
+                            p.pop("priceDropAt", None)
                     p["isRocket"] = bool(hit.get("isRocket"))
                     # Preserve verified/locked photos: daily sync updates price & Rocket status only
                     if hit.get("productImage") and not (p.get("imageLocked") and p.get("imageUrl")):

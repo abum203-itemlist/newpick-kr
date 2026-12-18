@@ -831,6 +831,25 @@ def render_card_links(p):
     return f'<div class="card-links">{"".join(pills)}</div>' if pills else ""
 
 
+def recent_price_drop(p):
+    """Return (drop_amt, prev_price, drop_at_short) if price dropped within the last 72 hours."""
+    try:
+        amt = int(p.get("priceDropAmount") or 0)
+    except Exception:
+        amt = 0
+    prev = str(p.get("prevCoupangPrice") or "").strip()
+    at_str = str(p.get("priceDropAt") or "").strip()
+    if amt <= 0 or not prev or not at_str:
+        return None
+    try:
+        dt = datetime.strptime(at_str[:16], "%Y-%m-%d %H:%M")
+        if (datetime.now() - dt).total_seconds() > 72 * 3600:
+            return None
+    except Exception:
+        pass
+    return (amt, prev, fmt_checked(at_str))
+
+
 def render_price_block(p, mode="card"):
     cp = p.get("coupangPrice") or p.get("msrp", "")
     msrp = p.get("msrp", "")
@@ -843,10 +862,12 @@ def render_price_block(p, mode="card"):
     now_cls = "price-now hero-lg" if mode == "hero" else "price-now"
     msrp_html = f'<span class="price-msrp">{esc(msrp)}</span>' if pct > 0 else ""
     pct_html = f'<span class="discount-pill">{pct}%↓</span>' if pct > 0 else ""
+    drop = recent_price_drop(p)
+    drop_html = f'<span class="discount-pill" style="background:#dcfce7;color:#15803d;">▼ {drop[0]:,}원</span>' if drop else ""
     chk_html = f'<span class="checked-at">{esc(checked_disp)} 확인</span>' if checked_disp else ""
     return (
         f'<div class="price-block">'
-        f'<div class="price-line">{msrp_html}<strong class="{now_cls}">{esc(cp)}</strong>{pct_html}{rk}</div>'
+        f'<div class="price-line">{msrp_html}<strong class="{now_cls}">{esc(cp)}</strong>{pct_html}{drop_html}{rk}</div>'
         f'{chk_html}'
         f'</div>'
     )
@@ -1399,7 +1420,9 @@ def build():
             <h2>{"4" if alt_rows else "3"}. 판매처별 가격 비교</h2>
             <span class="sec-h-note">{f"{esc(p_checked)} 기준 · " if p_checked else ""}판매처 가격 실시간 변동 가능</span>
           </div>
+          {f'<div style="background:#f0fdf4;border:1px solid #bbf7d0;color:#15803d;border-radius:8px;padding:10px 14px;font-size:13px;font-weight:600;margin-bottom:10px;">📉 직전 확인가({esc(recent_price_drop(p)[1])}) 대비 <strong>{recent_price_drop(p)[0]:,}원 내려갔어요</strong> <span style="font-weight:400;color:#166534;">({esc(recent_price_drop(p)[2])} 확인)</span></div>' if recent_price_drop(p) else ''}
           <div class="price-list">{"".join(price_rows)}</div>
+          {f'''<details style="margin-top:10px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;background:#fff;font-size:12.5px;"><summary style="cursor:pointer;font-weight:600;color:var(--ink-2);">가격 하락 이력 ({len([h for h in (p.get("priceHistory") or []) if int(h.get("diff") or 0) < 0])}건)</summary><ul style="margin:8px 0 0;padding-left:18px;color:var(--ink-2);">{"".join(f"<li>{esc(fmt_checked(h.get('at')))} : {esc(h.get('from'))} → <strong>{esc(h.get('to'))}</strong> ({abs(int(h.get('diff') or 0)):,}원↓)</li>" for h in reversed(p.get("priceHistory") or []) if int(h.get("diff") or 0) < 0)}</ul></details>''' if [h for h in (p.get("priceHistory") or []) if int(h.get("diff") or 0) < 0] else ''}
 
           {faq_section_html}
 
