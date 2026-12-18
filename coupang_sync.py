@@ -13,7 +13,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA_PATH = os.path.join(ROOT, "data", "products.json")
 KEYS_PATH = r"D:\auto(s)\api_keys.json"
 KST = timezone(timedelta(hours=9))
-MAX_PER_RUN = int(os.environ.get("COUPANG_MAX_PER_RUN", "35"))
+MAX_PER_RUN = int(os.environ.get("COUPANG_MAX_PER_RUN", "20"))
+MIN_RECHECK_HOURS = float(os.environ.get("COUPANG_MIN_RECHECK_HOURS", "2.0"))
 
 
 def load_keys():
@@ -213,8 +214,21 @@ def sync_all():
         data = json.load(f)
 
     products = data.get("products", [])
-    # Oldest-first rotation so scaling to 100s of products never exceeds rate limits
-    ordered = sorted(products, key=lambda p: p.get("priceCheckedAt") or "")
+    # Oldest-first rotation, skipping products checked within MIN_RECHECK_HOURS so scaling to 100s never hits rate limits
+    now_dt = datetime.now(KST)
+    due = []
+    for p in products:
+        chk = str(p.get("priceCheckedAt") or "").strip()
+        if not chk or not p.get("coupangPrice"):
+            due.append(p)
+            continue
+        try:
+            chk_dt = datetime.strptime(chk[:16], "%Y-%m-%d %H:%M").replace(tzinfo=KST)
+            if (now_dt - chk_dt).total_seconds() >= MIN_RECHECK_HOURS * 3600:
+                due.append(p)
+        except Exception:
+            due.append(p)
+    ordered = sorted(due, key=lambda p: p.get("priceCheckedAt") or "")
     batch = ordered[:MAX_PER_RUN]
 
     updated = 0
