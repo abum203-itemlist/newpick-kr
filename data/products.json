@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-18 10:24"
+    "lastPriceSync": "2026-12-18 11:22"
   },
   "categories": [
     {
@@ -485,7 +485,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9018751298&itemId=26441294650&vendorItemId=93478792007&traceid=V0-153-203e5525e153c2ce&clickBeacon=349d0470-fa71-11f1-9274-b869c3e8f0b2%7E3&requestid=20261218082554590223511960&token=31850C%7CMIXED&pt=1&slot=3",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9018751298&itemId=26441294650&vendorItemId=93478792007&traceid=V0-153-203e5525e153c2ce&clickBeacon=d64d9bf0-fa89-11f1-b1f9-507f7ab870d2%7E3&requestid=20261218112213729319720590&token=31850C%7CMIXED&pt=1&slot=4",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/xMKYjn",
@@ -504,7 +504,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-18 08:25"
+      "priceCheckedAt": "2026-12-18 11:22"
     },
     {
       "id": "NP-030",
