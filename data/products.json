@@ -126,7 +126,11 @@
       "links": {
         "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9088017324&itemId=26562586931&vendorItemId=93536263262&traceid=V0-153-e8d8b98de89d42a2&requestid=20261220163004715307305103&token=31850C%7CGM&pt=0&slot=1",
         "naver": "",
-        "official": ""
+        "official": "",
+        "adpick": "https://bitl.bz/FEGwDR",
+        "adpickLabel": "11번가",
+        "adpickPrice": "25,900원",
+        "adpickPriceDate": "ec 20"
       },
       "sources": [
         {
