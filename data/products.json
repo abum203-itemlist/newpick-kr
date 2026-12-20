@@ -132,7 +132,15 @@
         "naver": "https://naver.me/5fdQ5Tqd",
         "official": "",
         "naverPrice": "129,500원",
-        "naverPriceDate": "ec 21"
+        "naverPriceDate": "ec 21",
+        "adpick": "https://bitl.bz/tjhbSe",
+        "adpickLabel": "G마켓",
+        "adpickPrice": "129,000원",
+        "adpickPriceDate": "ec 21",
+        "linkprice": "https://lpweb.kr/click.php?m=lotteon&a=A100710978&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2810190883%3FsitmNo%3DLO2810190883_2810190884%26mall_no%3D1",
+        "linkpriceLabel": "롯데온",
+        "linkpricePrice": "129,000원",
+        "linkpricePriceDate": "ec 21"
       },
       "sources": [
         {
