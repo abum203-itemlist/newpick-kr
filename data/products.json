@@ -129,8 +129,10 @@
       ],
       "links": {
         "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9813327492&itemId=29389608304&vendorItemId=96300964465&traceid=V0-153-1365c82fd8350199&requestid=20261221063300409018783584&token=31850C%7CMIXED&pt=0&slot=3",
-        "naver": "",
-        "official": ""
+        "naver": "https://naver.me/5fdQ5Tqd",
+        "official": "",
+        "naverPrice": "129,500원",
+        "naverPriceDate": "ec 21"
       },
       "sources": [
         {
