@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-21 15:27"
+    "lastPriceSync": "2026-12-21 16:31"
   },
   "categories": [
     {
@@ -31,6 +31,116 @@
     }
   ],
   "products": [
+    {
+      "id": "NP-041",
+      "slug": "470ml-3",
+      "category": "living",
+      "brand": "스너글",
+      "modelName": "블루스파클 플러스 섬유탈취제 470ml 3개",
+      "title": "스너글 블루스파클 플러스 섬유탈취제 470ml, 3개",
+      "coupangKeyword": "스너글 섬유탈취제 470ml 블루스파클 플러스 3개",
+      "releaseDate": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "msrp": "17,900원",
+      "coupangPrice": "17,900원",
+      "isRocket": false,
+      "imageUrl": "https://ads-partners.coupang.com/image1/dXx8z6Axitfd8qL4dShPoe8kGnaN4wQVAj3lP5NeJ0ykz6cKBzsfviKJGjY-kszX5SISU2qS4KkVOEwrzuIFJSv2oKpoIAQ-xq7RRkQ3rICCJ3PRD0l_U9Roj8-3w071R61j41TI-jFCc0fD6_eZQKDmmikti8-ZsedViJogx_8vPkrOQpWRx39qpr-05a-3B3PWoxb8dHtmSiZjv-CAtks5wknoaw11_VHmP2lulHcwFHZufSDq0DuhJccunTxdySlWzDvKM_YJBdskaRKRgKUPjSDf8xfJZfIUbZ7ml0jNlZst7VdN3wTbanC9smaSeoTRqlcZBsVdprIO-Er9XIpaYj8yMLAkT1BLeU0Bw0EFglUPR8RO7byTIXbbUgbPBqfIVws3-kTh5uNcOKrD1Mw28LCBplb50MarlGbK7ogKk-RX1sJksQMxWQL8VJXQGIDW72uPOBLppMiHv8mu7Od288NH7Eyt0pigiZRXN84lx3t0xoNVbsD8ft-RJjcxA2HHkXIeJIdTD1hykC8vp7ek4jFapEJ6LwTYqXz2Ng9Ks50G",
+      "verdict": "처음 뿌릴 때 향이 진해서 좁은 차 안이나 출근 정장에 과할 수 있지만, 2026 올리브영 어워즈 프래그런스 부문 1위에 오른 섬유탈취제다. 매일 못 빠는 패딩·침구·소파에 스너글 특유의 포근한 비누향을 입히고 싶은 사람에게 맞는 선택이다",
+      "badge": "🔥 올리브영 어워즈 프래그런스 1위",
+      "badgeType": "pick",
+      "cautionHook": "향이 진한 편이라 향에 민감하면 처음 분사가 부담스러울 수 있고, 찌든 냄새를 지우는 탈취력보다 향을 입히는 쪽에 가깝습니다. 가까이서 뿌리면 액체가 뭉쳐 젖을 수 있어 20~30cm 떨어져 뿌려야 합니다.",
+      "tags": [],
+      "scores": {
+        "가성비": 4.4,
+        "성능·품질": 4.3,
+        "실용성": 4.5
+      },
+      "specs": [
+        [
+          "구성",
+          "470ml 본품 3개"
+        ],
+        [
+          "향",
+          "블루스파클 플러스, 포근한 비누향 계열"
+        ],
+        [
+          "용도",
+          "의류·침구·커튼·소파 등 패브릭"
+        ],
+        [
+          "표기",
+          "생활 속 냄새 탈취(담배·땀·음식·해산물), 식물유래 탈취성분(감 추출물 0.05%) 함유"
+        ],
+        [
+          "사용법",
+          "20~30cm 거리에서 고르게 분사"
+        ],
+        [
+          "가격",
+          "쿠팡 1만원대 후반 무료배송(2026-12-21 확인, 실시간 변동)"
+        ]
+      ],
+      "mediaSummary": "처음 뿌릴 때 향이 진해서 좁은 차 안이나 출근 정장에 과할 수 있지만, 2026 올리브영 어워즈 프래그런스 부문 1위에 오른 섬유탈취제다. 매일 못 빠는 패딩·침구·소파에 스너글 특유의 포근한 비누향을 입히고 싶은 사람에게 맞는 선택이다",
+      "buyerPros": [
+        "2026 올리브영 어워즈 프래그런스 부문 1위",
+        "스너글 섬유유연제 향을 옷·침구에 그대로 입힐 수 있음",
+        "470ml 대용량이라 침구·커튼·소파까지 넉넉하게 씀",
+        "분사가 고르게 퍼지고 트리거가 가볍다는 후기 반복",
+        "잔향이 오래가 자기 전 침구에 뿌리는 루틴 후기 많음"
+      ],
+      "buyerCons": [
+        "처음 뿌릴 때 향이 진해 향 민감한 사람에겐 부담",
+        "찌든 냄새 제거보다 향 입히기에 가까워 강한 악취엔 약할 수 있음",
+        "가까이서 뿌리면 액체가 뭉쳐 옷이 젖을 수 있음",
+        "분사구 잠금 기능이 없어 이동·보관 시 주의 필요",
+        "3개 묶음이라 한 번에 사는 양이 많음"
+      ],
+      "checkpoints": [
+        "470ml 3개 구성인지, 단품·2개 구성과 가격 비교하기",
+        "향 진한 제품을 괜찮아하는지 먼저 확인하기",
+        "가죽·실크·드라이 전용 옷은 안 보이는 곳에 테스트 후 사용",
+        "20~30cm 떨어져 한두 번만 뿌리고 환기하기"
+      ],
+      "alternatives": [],
+      "recommendedFor": "매일 못 빠는 패딩·침구에 포근한 향을 입히고 싶은 사람|스너글 섬유유연제 향을 좋아하는 사람|소파·커튼까지 한 번에 관리하고 싶은 사람",
+      "notRecommendedFor": "향에 민감해 진한 향이 부담스러운 사람|찌든 악취 제거가 목적인 사람|한 개만 가볍게 써보고 싶은 사람",
+      "faqs": [
+        [
+          "어디에 뿌리나요?",
+          "의류, 침구, 커튼, 소파 같은 패브릭에 씁니다. 매일 세탁하기 어려운 패딩이나 이불에 뿌리는 후기가 많습니다."
+        ],
+        [
+          "향이 강한가요?",
+          "처음 분사할 때는 진하다는 후기가 반복됩니다. 20~30cm 떨어져 한두 번 뿌리면 잔향이 포근하게 남는 편입니다."
+        ],
+        [
+          "찌든 냄새도 지워지나요?",
+          "생활 속 냄새 탈취를 표기하지만, 후기에서는 탈취보다 향을 입히는 쪽으로 평가됩니다. 강한 악취는 세탁이 먼저입니다."
+        ],
+        [
+          "왜 3개 구성인가요?",
+          "470ml 본품 3개 묶음입니다. 현관·침실·거실에 나눠 두거나 쟁여두고 쓰기 좋은 구성이지만, 처음이면 단품과 가격을 비교하세요."
+        ]
+      ],
+      "links": {
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8374192319&itemId=25012824585&vendorItemId=95952241623&traceid=V0-153-dcb4ee1ef607eced&requestid=20261221163143517278811032&token=31850C%7CMIXED&pt=0&slot=3",
+        "naver": "",
+        "official": ""
+      },
+      "sources": [
+        {
+          "name": "쿠팡 파트너스 공식 상품 정보",
+          "url": "https://www.coupang.com"
+        },
+        {
+          "name": "네이버 쇼핑 스너글 섬유탈취제 470ml 블루스파클 플러스 3개 비교 검색",
+          "url": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EB%84%88%EA%B8%80+%EC%84%AC%EC%9C%A0%ED%83%88%EC%B7%A8%EC%A0%9C+470ml+%EB%B8%94%EB%A3%A8%EC%8A%A4%ED%8C%8C%ED%81%B4+%ED%94%8C%EB%9F%AC%EC%8A%A4+3%EA%B0%9C"
+        }
+      ],
+      "imageLocked": true,
+      "priceCheckedAt": "2026-12-21 16:31"
+    },
     {
       "id": "NP-040",
       "slug": "v3-usb-c",
@@ -4203,7 +4313,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9828138782&itemId=29437110974&vendorItemId=96420523118&traceid=V0-153-74580bed4078225d&requestid=20261221094746447185606571&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9828138782&itemId=29437110974&vendorItemId=96420523118&traceid=V0-153-74580bed4078225d&requestid=20261221163153517278814130&token=31850C%7CMIXED&pt=0&slot=3",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/lTAydZ",
@@ -4222,7 +4332,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-21 09:47"
+      "priceCheckedAt": "2026-12-21 16:31"
     },
     {
       "id": "NP-010",
@@ -4300,7 +4410,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9782805056&itemId=29288184405&vendorItemId=96204512572&traceid=V0-153-ce7827892aff1870&requestid=20261221094748411179184584&token=31850C%7CMIXED&pt=0&slot=9",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9782805056&itemId=29288184405&vendorItemId=96204512572&traceid=V0-153-ce7827892aff1870&requestid=20261221163155358146985147&token=31850C%7CMIXED&pt=0&slot=8",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/RxkuUR",
@@ -4316,7 +4426,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EC%8B%AC%ED%94%8C%EB%AA%A8%EB%8D%98+%ED%8A%B8%EB%A0%89+%EC%82%AC%EC%9D%B4%EB%93%9C+%ED%95%B8%EB%93%A4+%ED%85%80%EB%B8%94%EB%9F%AC+40oz+1.18L"
         }
       ],
-      "priceCheckedAt": "2026-12-21 09:47",
+      "priceCheckedAt": "2026-12-21 16:31",
       "imageLocked": true,
       "priceHistory": [
         {
@@ -5009,7 +5119,7 @@
       "recommendedFor": "차량 내부·책상·키보드·창틀 틈새를 깔끔하게 관리하려는 운전자 및 1인 가구",
       "notRecommendedFor": "거실·방 전체를 청소하는 메인 스틱 청소기 대용",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8810716494&itemId=25665946695&vendorItemId=92996988181&traceid=V0-153-a1b1ca1db3b79a86&requestid=20261221094750551053916054&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8810716494&itemId=25665946695&vendorItemId=92996988181&traceid=V0-153-a1b1ca1db3b79a86&requestid=20261221163157384030748106&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": ""
       },
@@ -5029,7 +5139,7 @@
       "tags": [
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-21 09:47",
+      "priceCheckedAt": "2026-12-21 16:31",
       "faqs": [
         [
           "차량 매트에 박힌 모래나 반려동물 털도 잘 빨아들이나요?",
@@ -5137,7 +5247,7 @@
       "recommendedFor": "생수 페트병 쓰레기가 부담스러운 1~3인 가구·전월세 거주자",
       "notRecommendedFor": "얼음·온수가 즉시 나오는 직수 정수기 편의성이 꼭 필요한 분",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9005692286&itemId=6372091016&vendorItemId=91465472433&traceid=V0-153-dcc764ad4aefbef6&requestid=20261221094752565194704095&token=31850C%7CMIXED&pt=0&slot=7",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9005692286&itemId=6372091016&vendorItemId=91465472433&traceid=V0-153-dcc764ad4aefbef6&requestid=20261221163159487175917814&token=31850C%7CMIXED&pt=0&slot=7",
         "naver": "",
         "official": ""
       },
@@ -5157,7 +5267,7 @@
       "tags": [
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-21 09:47",
+      "priceCheckedAt": "2026-12-21 16:31",
       "faqs": [
         [
           "수돗물 소독약(염소) 냄새가 진짜 안 나나요?",
@@ -5198,7 +5308,7 @@
       "releaseDate": "2026-11-27",
       "updatedAt": "2026-12-14",
       "msrp": "36,000원",
-      "coupangPrice": "23,020원",
+      "coupangPrice": "42,100원",
       "isRocket": true,
       "imageUrl": "https://ads-partners.coupang.com/image1/nGk-fpwe44s-9O6YnPi6BhfTqiuCVlT6wT6FoXT6a8OHLqx5qgj2D-EPzvj00Q82t2ZTzjuT31POEaD9t74he-j1ytVftv0ncH9hRYXxCK93O0SJn6ScJRLoIK04v7lUMtbgTtA7ofwpQ69y0u0IXI8fKG-yAt5-UN7U3I5kIQW9VBr_QN2nMl6i_fFPNAlvs1U6wse01iq_wObjSqCj0gD8ExsObUQxctZtMKRW1ybqsZqTi36EC1JsMm40D6im6K9n69KzcYj76iEGSexq9GIjkUjk-yXRbUKMwwLM0X0NE4oRNe4wRN4x62Qm_7gOzNhgbE-F0fxo4_346DVKDfykvepJdcSAh_tCtuL5hzhOuQoewdKpN5BPO3locN5vh_iXEzZdckdDrklxHX8p8UXPEE2PJ60gkzmQgyYThfeByasGDZ2U8NoLRbKiJFBSJ7DoBkJ1jI5HweXNOWr635qOrrmJXyn4zKDE2dEalzaRK63XFs42rPbSf3BAlxBPPqEgonHcxby88F8=",
       "verdict": "물·우유를 타거나 쉐이커를 씻을 필요 없는 350ml 완제품 병에 단백질 27g을 담았다. 뚜껑을 열어 바로 마시는 RTD라 출근길·운동 직후·야간 근무 중 간편 보충에 맞지만, 한 끼 식사를 완전히 대신하기에는 열량이 낮은 편이다.",
@@ -5260,7 +5370,7 @@
       "recommendedFor": "아침 거르기 쉬운 직장인, 운동 직후·야간 근무 중 세척 없이 단백질 보충이 필요한 분",
       "notRecommendedFor": "1회당 최저 단가만 따지는 대용량 분말 보충제 사용자, 우유 알레르기가 있는 분",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9392371253&itemId=27623214656&vendorItemId=94586156196&traceid=V0-153-49fb4684cb3e9a24&requestid=20261221094754645140588297&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9468118165&itemId=28178848157&vendorItemId=95140977658&traceid=V0-153-9ee5d4012e7ebf2b&requestid=20261221163201431140583644&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": ""
       },
@@ -5281,7 +5391,7 @@
         "재택·작업 효율",
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-21 09:47",
+      "priceCheckedAt": "2026-12-21 16:32",
       "faqs": [
         [
           "물이나 우유를 따로 넣어야 하나요?",
@@ -5329,11 +5439,14 @@
           "from": "42,100원",
           "to": "23,020원",
           "diff": -19080
+        },
+        {
+          "at": "2026-12-21 16:31",
+          "from": "23,020원",
+          "to": "42,100원",
+          "diff": 19080
         }
-      ],
-      "prevCoupangPrice": "42,100원",
-      "priceDropAmount": 19080,
-      "priceDropAt": "2026-12-21 02:47"
+      ]
     },
     {
       "id": "NP-006",
