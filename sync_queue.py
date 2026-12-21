@@ -30,6 +30,28 @@ def norm_key(s):
     return re.sub(r"[\s,.\-_/()\[\]]+", "", t)
 
 
+MONTH_MAP = {
+    "jan": "01", "feb": "02", "mar": "03", "apr": "04",
+    "may": "05", "jun": "06", "jul": "07", "aug": "08",
+    "sep": "09", "oct": "10", "nov": "11", "dec": "12",
+}
+
+
+def format_mmdd(raw_date):
+    """Parse ISO or JS Date strings into 'MM.DD' without substring slicing bugs."""
+    s = str(raw_date or "").strip()
+    m = re.match(r"^\d{4}[-/.](\d{1,2})[-/.](\d{1,2})", s)
+    if m:
+        return f"{int(m.group(1)):02d}.{int(m.group(2)):02d}"
+    m = re.search(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+(\d{1,2})\b", s, re.I)
+    if m:
+        return f"{MONTH_MAP[m.group(1).lower()]}.{int(m.group(2)):02d}"
+    m = re.match(r"^(\d{1,2})\.(\d{1,2})$", s)
+    if m:
+        return f"{int(m.group(1)):02d}.{int(m.group(2)):02d}"
+    return datetime.now(KST).strftime("%m.%d")
+
+
 def fetch_queue():
     url = f"{LEDGER_URL}?action=newpick_queue"
     req = urllib.request.Request(url, headers={"User-Agent": "NewPickSync/1.0"})
@@ -275,11 +297,9 @@ def sync_affiliate_links():
         row_price = str(row.get("price") or "").strip()
         if row_price and plat in ("naver", "toss", "linkprice", "adpick") and links.get(f"{plat}Price") != row_price:
             links[f"{plat}Price"] = row_price
-            created_str = str(row.get("createdAt") or "").strip()
-            if len(created_str) >= 10:
-                links[f"{plat}PriceDate"] = created_str[5:10].replace("-", ".")
+            links[f"{plat}PriceDate"] = format_mmdd(row.get("createdAt"))
             changed += 1
-            print(f"[AFF-PRICE] {pid}.{plat}Price = {row_price}")
+            print(f"[AFF-PRICE] {pid}.{plat}Price = {row_price} ({links[f'{plat}PriceDate']})")
         # Also accept optional imageUrl field attached to any affiliate link row when product has no photo yet
         row_img = str(row.get("imageUrl") or "").strip()
         if row_img.startswith("http") and not by_id[pid].get("imageUrl"):
