@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-22 08:16"
+    "lastPriceSync": "2026-12-22 08:32"
   },
   "categories": [
     {
@@ -41,14 +41,14 @@
       "coupangKeyword": "팔도 바지락 짬뽕",
       "releaseDate": "2026-12-22",
       "updatedAt": "2026-12-22",
-      "msrp": "20,900원",
-      "coupangPrice": "19,900원",
+      "msrp": "18900",
+      "coupangPrice": "15,350원",
       "isRocket": false,
-      "imageUrl": "https://ads-partners.coupang.com/image1/sfR6YBRUwRvnHyoJse9bD2RyBleLBcGyHawhQDdxrMSx1WYpAVeKKXkTRZyHlTR5IH4amYGk64Hj6ZG-P3bKGtx8ZUYbU1ay9uQtCiTu-3xWrujNMd2qKgBElkFJ-22Q8ggh5iLbcjOMnOM0TWHCmsv-8b-RDgSvNWLP8GRUDsmWLXRb--nN3NTv4kLK_iifRhHwnePpxaAWyWiVLtzvtRcvy-C53-0cobugTvjL8aaP0Dqibhp-QbdFzirCAJ5qdbdEqqJ5jjnoOYIMhvniTzIVltO9fcB63U6YGrJV-bjtHjiVVo6bxR9_i5x4_GKY8RHGpdV0Yh7TUm3k3tw7_6tey5HD5WZf_D4JGHPkTAwswOoFjy0eC6Q9cJP1HF3FH4dlqkYPvKSvJ2UvjexDd70Y4hJLG6ny_1nOhywE5t6-sCRn0JJf6NM1IC2Y9ZoS1XUgYJODOU6MKNDIR_fPW3bHzb34QUszH0HzB-VUjzqMI-Kmm-o0xvJL6WSAFLTiYHLe_quXboqDFjQo8LE5mbmu3-JBc-KTQYLkRwbXkemS9kOEH1XTYWaKvz18iM53KUpf5zC9FJcV0XGn9WGaDp-JhZj6RtTTc4EQWXt71JbqjXlm5TFLHlsfUBu9Th6sHd3ixT2WvSyeS9b4O2w9pDQ=",
+      "imageUrl": "https://ads-partners.coupang.com/image1/jy0qe5TrtrV6O6qejwfNHK4vJBCi6ifqa6lzY3WLMaFQMiRaafS0mgvQU8TKmOag3Hw2eX6UnCR7X8592Dv-MH0x9rDRTPP0NUP2Z2zBKpQlCICGeiO6AthDc5FkB1qs5ScgCk6zMHgh_BesCGH0KuvDMSD6gFvytfsj-ep6V3mjnlAtYtUNmYjGQwb2Kq0UDdGKqSPAFljnFHTd5NzRcSBznDqXV_xsbEHV4jKsqIqV1d_cH9WPScJ9zH_GQNYiGElXxuFIO_pl4Z_13IsFQ_umprX1wTdPoTPz_3IBt8d_FwNyv8MiCw15_HUi29LI0xadwVk3_ntFnvldUz5B0OmSm8BGSf48T6BeVd_kdoxp9GOZoLEW1zTjz0SyfVingKCBRMMXKAvyXSrEQ6WfgPx4H4Oq3-lKOVxjKUnpSm6GmfsGUzbeQFdAjPlAG0lzKsoXhtp5oo3T_42eYc1AaRTc9k0kEsglJoMkDWE0VLl1WaW1dd9EeddOKBy8uBdif4w4dntW295SMRILBZ_cYTx4dssLtwct7juQTX40mKd6k18mOB_sktO89InU7HUp5dXMs72KgD6rlA6RpBQowNiM8nU=",
       "verdict": "바지락살이 한 봉지에 약 3g뿐이라 건더기 양을 기대하면 아쉽지만, 출시 3주 만에 100만 개가 팔린 데는 이유가 있다. 동결건조 바지락살·목이버섯·청경채가 실제로 씹히고, 해물의 개운함에 고기 육수의 진함이 겹친 국물이 중국집 짬뽕을 흉내 내는 수준은 넘어선다",
       "badge": "🔥 출시 3주 100만 개",
       "badgeType": "pick",
-      "cautionHook": "바지락살은 한 봉지에 약 3g이라 양이 많지 않고, 갓 삶은 바지락처럼 탱글하지는 않습니다. 쿠팡 구성은 비빔면·타올 증정이 붙은 12개 묶음이라 마트 낱개 가격과 단순 비교하면 비싸 보일 수 있어 구성부터 확인해야 합니다.",
+      "cautionHook": "바지락살은 한 봉지에 약 3g이라 양이 많지 않고, 갓 삶은 바지락처럼 탱글하지는 않습니다. 이 페이지는 12개(4입×3팩) 구성 기준으로 판매처 가격을 비교하니, 수량이 다른 묶음과 단순 비교하지 말고 구성부터 확인해야 합니다.",
       "tags": [],
       "scores": {
         "가성비": 4.4,
@@ -58,7 +58,7 @@
       "specs": [
         [
           "구성",
-          "120g 봉지라면 12개(쿠팡 구성에 비빔면 1개·다용도타올 증정 표기)"
+          "120g 봉지라면 12개(4입×3팩)"
         ],
         [
           "출시",
@@ -78,7 +78,7 @@
         ],
         [
           "가격",
-          "쿠팡 2만원대 초반 무료배송(2026-12-22 확인, 실시간 변동)"
+          "12개 구성 1만원대 후반(2026-12-22 확인, 실시간 변동)"
         ]
       ],
       "mediaSummary": "바지락살이 한 봉지에 약 3g뿐이라 건더기 양을 기대하면 아쉽지만, 출시 3주 만에 100만 개가 팔린 데는 이유가 있다. 동결건조 바지락살·목이버섯·청경채가 실제로 씹히고, 해물의 개운함에 고기 육수의 진함이 겹친 국물이 중국집 짬뽕을 흉내 내는 수준은 넘어선다",
@@ -93,11 +93,11 @@
         "바지락살이 한 봉지 약 3g이라 양은 적음",
         "동결건조라 갓 삶은 바지락처럼 탱글하지 않음",
         "칼칼한 매운맛이라 매운 것 못 먹는 사람에겐 부담",
-        "쿠팡은 증정 포함 12개 묶음이라 낱개로 맛보기 어려움",
+        "12개 묶음이라 낱개로 맛보기 어려움",
         "중국집 짬뽕을 완전히 대체할 수준은 아님"
       ],
       "checkpoints": [
-        "12개 묶음에 비빔면·타올 증정이 붙은 구성인지 확인",
+        "12개(4입×3팩) 구성인지 확인",
         "바지락 양 3g 수준을 감안하고 구매하기",
         "매운맛 정도 확인(칼칼한 편)",
         "마트 낱개 가격과 묶음 가격 비교하기"
@@ -116,7 +116,7 @@
         ],
         [
           "왜 12개 구성인가요?",
-          "쿠팡에서 비빔면 1개와 다용도타올 증정이 붙은 12개 묶음으로 판매 중입니다. 낱개는 마트에서 개당 1천원 초반대에 살 수 있다는 보도도 있으니 비교해 보세요."
+          "4입 멀티팩 3개로 이뤄진 12개(4입×3팩) 구성 기준으로 판매처 가격을 비교했습니다. 수량이 다른 묶음은 개당 가격으로 바꿔 비교해 보세요."
         ],
         [
           "출시 언제 했나요?",
@@ -124,7 +124,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29410131756&vendorItemId=96309997451&traceid=V0-153-8be79b93f8b62883&requestid=20261222063411941147748435&token=31850C%7CMIXED&pt=0&slot=7",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9818695531&itemId=29429705964&vendorItemId=96339539173&traceid=V0-153-b1d976f57203ca33&requestid=20261222083215559044466758&token=31850C%7CMIXED&pt=0&slot=10",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/KKniqV",
@@ -147,7 +147,8 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-22 06:34"
+      "priceCheckedAt": "2026-12-22 08:32",
+      "coupangLocked": false
     },
     {
       "id": "NP-041",
