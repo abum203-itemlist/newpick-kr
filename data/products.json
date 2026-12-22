@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-23 06:39"
+    "lastPriceSync": "2026-12-23 08:30"
   },
   "categories": [
     {
@@ -131,7 +131,15 @@
       "links": {
         "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9826184536&itemId=29430800522&vendorItemId=96340603374&traceid=V0-153-c1988746a1adeca6&requestid=20261223063540538058508337&token=31850C%7CGM&pt=0&slot=2",
         "naver": "",
-        "official": ""
+        "official": "",
+        "adpick": "https://bitl.bz/d1j8RF",
+        "adpickLabel": "G마켓",
+        "adpickPrice": "69,470원",
+        "adpickPriceDate": "12.23",
+        "linkprice": "https://lpweb.kr/click.php?m=lotteon&a=A100710978&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2820206783",
+        "linkpriceLabel": "롯데온",
+        "linkpricePrice": "73,900원",
+        "linkpricePriceDate": "12.23"
       },
       "sources": [
         {
@@ -357,7 +365,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261223063935289090499112&token=31850C%7CMIXED&pt=0&slot=9",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261223083038576218163879&token=31850C%7CMIXED&pt=0&slot=9",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/KKniqV",
@@ -380,7 +388,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-23 06:39",
+      "priceCheckedAt": "2026-12-23 08:30",
       "coupangLocked": false
     },
     {
@@ -1832,7 +1840,7 @@
       "releaseDate": "2026-12-16",
       "updatedAt": "2026-12-16",
       "msrp": "39,800원",
-      "coupangPrice": "23,780원",
+      "coupangPrice": "22,010원",
       "isRocket": true,
       "imageUrl": "https://ads-partners.coupang.com/image1/hDYQqeNfviFqmvS8hNNzI1VVvguemXogmjjFaK1gBB9_UaAi71b1tILoOIpSQ2y9endzR0pEIaRgoteWrEI_2-VfhP0ZjsjMFiaa-jXKcbwm2m2sWUeaw3utJdQYfBxmR89Ia182aoaDAhzpNfW5_U7xC7hVEfcpjT9LRCV4F2CMtepktT3G7SuLwN1pr9aojREbIwA81hxPwoD2BB_9OpyqsKKdph4MC46Tv8A7kCXCIOLrR5oO6pgpp5O4x0imh62f76Mrs3egMEDG2Y_PXvUx_bB24CYYcmM3cJ8Rop2rWeklrjnWG4l4OPwFBo3Nz7H9QE-Rm47qjw3PW4N6mR8K8p-4TcNXxhBtyqKoCMaerYbYIGCQ1fL7XXuEy88Isi7BkofCtPARLafv9QYELxc2bhc5VA_WEoHenXMaI8OZo1VewoqyxPFpBgSNrm1Yo1wZkWF4P1i6FOH__m1dH6Bp2SYHGndw7fqC46PaIKDBn2XIHxed-i6ykl25JOTVN2-js9aya4n9Cj3SjWkdDINXObGlQPgf",
       "verdict": "기모 넥워머라 실내외를 오가면 답답하고 세탁 로테이션까지 생각해야 하지만, 목도리처럼 풀릴 걱정 없이 목에 딱 붙는 넥게이터형에 블랙 2개 구성이라 한 장은 쓰고 한 장은 말릴 수 있다. 출근길 한파에 목부터 시린 사람에게 맞는 선택이다",
@@ -1914,7 +1922,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=7658457148&itemId=20396348354&vendorItemId=87478924469&traceid=V0-153-d50477f10635b598&clickBeacon=6bd25b50-fdfc-11f1-8c5d-d11c4a65e2ce%7E3&requestid=20261222204000665120964142&token=31850C%7CMIXED&pt=1&slot=2",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=5232824482&itemId=7370642612&vendorItemId=85549311419&traceid=V0-153-3123f95e0e9477bd&clickBeacon=ae4239c0-fe5f-11f1-8e18-ec4a6b59eb87%7E3&requestid=20261223083032315147715373&token=31850C%7CMIXED&pt=1&slot=5",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/xMKYjn",
@@ -1933,7 +1941,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-22 20:40",
+      "priceCheckedAt": "2026-12-23 08:30",
       "priceHistory": [
         {
           "at": "2026-12-19 08:44",
@@ -1970,8 +1978,17 @@
           "from": "22,010원",
           "to": "23,780원",
           "diff": 1770
+        },
+        {
+          "at": "2026-12-23 08:30",
+          "from": "23,780원",
+          "to": "22,010원",
+          "diff": -1770
         }
-      ]
+      ],
+      "prevCoupangPrice": "23,780원",
+      "priceDropAmount": 1770,
+      "priceDropAt": "2026-12-23 08:30"
     },
     {
       "id": "NP-030",
@@ -4421,7 +4438,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9863096086&itemId=29540793204&vendorItemId=96446849041&traceid=V0-153-ebe73137673e2866&requestid=20261222212651584254356673&token=31850C%7CMIXED&pt=0&slot=7",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9863096086&itemId=29540793204&vendorItemId=96446849041&traceid=V0-153-ebe73137673e2866&requestid=20261223083036675291930512&token=31850C%7CMIXED&pt=0&slot=9",
         "naver": "https://naver.me/5T0ryyy8",
         "official": "https://brand.naver.com/sonystore/products/13820521978"
       },
@@ -4447,7 +4464,7 @@
       "priceDropAmount": 83000,
       "priceDropAt": "2026-12-22 17:36",
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-22 21:26"
+      "priceCheckedAt": "2026-12-23 08:30"
     },
     {
       "id": "NP-013",
