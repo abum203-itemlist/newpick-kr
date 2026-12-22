@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-22 17:13"
+    "lastPriceSync": "2026-12-22 17:36"
   },
   "categories": [
     {
@@ -242,7 +242,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169073&vendorItemId=96221502014&traceid=V0-153-8be79b93f8b62883&requestid=20261222171349176018429383&token=31850C%7CMIXED&pt=0&slot=7",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169073&vendorItemId=96221502014&traceid=V0-153-8be79b93f8b62883&requestid=20261222173648188313408304&token=31850C%7CMIXED&pt=0&slot=7",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/KKniqV",
@@ -265,7 +265,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-22 17:13",
+      "priceCheckedAt": "2026-12-22 17:36",
       "coupangLocked": false
     },
     {
@@ -4157,9 +4157,9 @@
       "releaseDate": "2026-12-09",
       "updatedAt": "2026-12-09",
       "msrp": "109,000원",
-      "coupangPrice": "159,900원",
+      "coupangPrice": "76,900원",
       "isRocket": false,
-      "imageUrl": "https://cdnweb01.wikitree.co.kr/webdata/editor/202611/30/img_20261130164104_67cf4c14.jpg",
+      "imageUrl": "https://ads-partners.coupang.com/image1/kz8VWiSEsY_B1E2ekwPb0Fe9n1HOfkjb2CBQv1S0bveUicGclboiHmMchT3oH_nfNnq-GIfmb9UNvCVmWYbdR9HW0SyLTltOJELROmaJLoioQY7aNCHAzZ3CyP9LL7CvOtGig6eWK9Re-jgHkOToPnmo5wG3zTRD1rfOTRaTAMwXZ9AAihx-cTRRNaCYaaptPZCP_cC76f9FbLL0n1Cv9gixYyMoI1o3ILQZzttuPv86naFKN-qU0OyqnyI8SKE_r0P2Qs7KpQ1gpo2G3AlSipudHt3yRc1Cr7fm86_CToeb4iIBT4we9Ghzcr8cGsQhKyoP2oF5N9pI4cZqZA8XL5wbayXbnp7vniTm2nhwwRy5Vyty6jR6HYlfFMLyGLXnA36XQ6B8sjDZY1_KZsKrG4WUS3vbHNJHurNFJDCL_7dNx3gTEtv3wspfOzVA45o91-OK9N3yUF3HhVFYGIQMIN_TbUOupTC8FWxEm15fYKYyTnWEMSsWg9IcnVW1fG4o1svInhPNPHtMISGposSHIlYz6D74nKbey0PFt8CegYG7Dm3nmiFyIrSynWJaupuWWds8ES0_LpRTBh1ACy6rlyX4qve5cF4kDuszPM_HcA==",
       "verdict": "충전도 페어링도 없이 USB-C만 꽂으면 바로 들리는 38g 초경량 유선 헤드폰에 1979 워크맨 감성과 기묘한 이야기 한정 디자인을 더한 제품. 노캔이 없고 소리가 새는 오픈형이라는 점만 알고 산다면, 소장 욕구가 먼저인 사람에겐 제격이다",
       "badge": "검증 완료",
       "badgeType": "pick",
@@ -4264,7 +4264,7 @@
         ]
       ],
       "links": {
-        "coupang": "",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9863096086&itemId=29540793204&vendorItemId=96446849041&traceid=V0-153-ebe73137673e2866&requestid=20261222173646345237676787&token=31850C%7CMIXED&pt=0&slot=8",
         "naver": "https://naver.me/5T0ryyy8",
         "official": "https://brand.naver.com/sonystore/products/13820521978"
       },
@@ -4277,7 +4277,20 @@
           "name": "네이버 쇼핑 소니 MDR-3R 기묘한 이야기 에디션 비교 검색",
           "url": "https://search.shopping.naver.com/search/all?query=%EC%86%8C%EB%8B%88+MDR-3R+%EA%B8%B0%EB%AC%98%ED%95%9C+%EC%9D%B4%EC%95%BC%EA%B8%B0+%EC%97%90%EB%94%94%EC%85%98"
         }
-      ]
+      ],
+      "priceHistory": [
+        {
+          "at": "2026-12-22 17:36",
+          "from": "159,900원",
+          "to": "76,900원",
+          "diff": -83000
+        }
+      ],
+      "prevCoupangPrice": "159,900원",
+      "priceDropAmount": 83000,
+      "priceDropAt": "2026-12-22 17:36",
+      "imageLocked": true,
+      "priceCheckedAt": "2026-12-22 17:36"
     },
     {
       "id": "NP-013",
