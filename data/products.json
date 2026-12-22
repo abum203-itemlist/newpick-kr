@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-23 06:35"
+    "lastPriceSync": "2026-12-23 06:39"
   },
   "categories": [
     {
@@ -44,7 +44,7 @@
       "msrp": "58,900원",
       "coupangPrice": "68,900원",
       "isRocket": true,
-      "imageUrl": "https://ads-partners.coupang.com/image1/L2gfyFtjuFc3SagvL0fynBZsKr8FiCn0WScs3nIX2u0SlwhoL4pqtOk8Dd2r8IwXf-GjKt_s5aH9SiSqnEPJjLv6u_8Le9wUXKd7XVrdd8KMh8TOoWNN3gkzdYFTT_pjv9S8Slk-MefdrlCfVorpduA7L-zUkEi9Je7N4Wj47np6ep3eTgzmb74oqnhIl1oeX7F-Qt86W0XtDVPcYzn2nJshVcFJSMJQ151MRyk1FKdY8-iRNq30kQOwWcdhqJAbkCsqilzPMyeLvsFAf2E3ku-L9RkqPKmLy05NKmCBphnILeIhsDLg-Runuzpq_ws-rfENkwWySyt3uQobHa9hh9vykBj496TXlhh8q98d4XmdjQV8zHmeabXpKCxUMjeY_bm2vgLN9HpRxZPTye-uqarEIlach7EFERBCkxeHkfyvIYLBAnOkGSqcd2h9zY83CwFLRAp_dmmXfMwu-SrYgTqwg9TTuhh8zqn9cbHMlKmyjn4vIOwQglGFfhlWCPuxRtxukTkO9778dVYJKbxoDEK4BXDbRF4pOTMywIRHPA==",
+      "imageUrl": "https://ads-partners.coupang.com/image1/eWwQJMBuOSvD9QQceVFsthWr9vMbtGoWnCuJSmgwybQqq6IuJtQsnYID48esaGWBVa7wDtb0I_WevzExw9An1XFOJep_IeKmfbvrdowtqhqAdnWiiuelp9yZ-YtTWOuInYb7wOBaoWjDzO4ib163kYLzOWfrBH3UMIPETQg9WsUNmjLmJ1kNAYrSzsOuepZOpJ8PjvJBk-sSG12vpsxHSJHiKEywdPt4V5-1Z-J2lw17CZxsE7XAUL5VrGVyZmIZ6sbWXMWZEuozqIP0FP29FJoRCsYyX2a8nLFnngBxcQI3Y3rTmRLBKCRu7OjlZtmyyqWqGbfrX4NxLi8_Lq0kRYrvUoYnUpNQ41dW55HbPQuo58Wqqd7WjgkwZ3m3nr_35I7tMzqu9i1uMP980oI26nLYF3Jo9zMW_UIWQBwO_yd7xln6uy1BCAVVjIMNWEpnx4fsFN-k--yog9d9yz0EcY1yxxEMX-mHv1OSK-PEREpiwRFMErIaFZT4j0ZujjpcWz8hWqsiRyiXaEymufhhXLHBPEq2fdcisKgFad4g7NlSRSI=",
       "verdict": "손이 작거나 핑거팁 그립이면 길이 127mm 중대형 쉘이 부담스럽고, 쿠팡 판매가가 국내 출시가보다 높게 붙은 판매자도 있어 가격부터 비교해야 한다. 그래도 약 57g에 유선·2.4GHz 무선 모두 8,000Hz, PAW3950 Extreme 센서를 넣은 신상이라 FPS에서 가벼운 마우스를 찾는 사람에게는 볼 만하다",
       "badge": "🔥 57g에 유무선 8K, 잠자리 마우스 신상",
       "badgeType": "pick",
@@ -108,8 +108,8 @@
         "8K를 쓸 거면 2.4GHz 리시버 연결이 가능한 환경인지 확인"
       ],
       "alternatives": [],
-      "recommendedFor": "FPS에서 가벼운 무선 마우스를 찾는 중대형 손 사용자|유무선 8K 폴링레이트를 써보고 싶은 게이머|상위급 센서·MCU를 합리적인 가격에 원하는 사람",
-      "notRecommendedFor": "손이 작거나 핑거팁 그립을 쓰는 사람|블루투스로만 연결해 8K를 기대하는 사람|직접 잡아보지 않고 쉘 실패를 피하고 싶은 사람",
+      "recommendedFor": "FPS에서 가벼운 무선 마우스를 찾는 중대형 손 사용자, 유무선 8K 폴링레이트를 써보고 싶은 게이머, 상위급 센서·MCU를 합리적인 가격에 원하는 사람",
+      "notRecommendedFor": "손이 작거나 핑거팁 그립을 쓰는 사람, 블루투스로만 연결해 8K를 기대하는 사람, 직접 잡아보지 않고 쉘 실패를 피하고 싶은 사람",
       "faqs": [
         [
           "Extreme과 Extreme+는 뭐가 다른가요?",
@@ -357,7 +357,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261223063552308147749141&token=31850C%7CMIXED&pt=0&slot=9",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261223063935289090499112&token=31850C%7CMIXED&pt=0&slot=9",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/KKniqV",
@@ -380,7 +380,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-23 06:35",
+      "priceCheckedAt": "2026-12-23 06:39",
       "coupangLocked": false
     },
     {
@@ -4284,7 +4284,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9874018291&itemId=29580837901&vendorItemId=96485144486&traceid=V0-153-936a92e27d7c917c&requestid=20261223031925827277700377&token=31850C%7CGM&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9874018291&itemId=29580837901&vendorItemId=96485144486&traceid=V0-153-936a92e27d7c917c&requestid=20261223063917673306679366&token=31850C%7CGM&pt=0&slot=1",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/GB3Tqr",
@@ -4301,7 +4301,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-23 03:19"
+      "priceCheckedAt": "2026-12-23 06:39"
     },
     {
       "id": "NP-014",
@@ -4557,7 +4557,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9811545045&itemId=29583762353&vendorItemId=96359396983&traceid=V0-153-c332385b703c7b3e&clickBeacon=393eaf80-fe34-11f1-a8cf-6f7ea65b3b32%7E3&requestid=20261223031927690164731864&token=31850C%7CMIXED&pt=1&slot=2",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9811545045&itemId=29583762353&vendorItemId=96359396983&traceid=V0-153-c332385b703c7b3e&requestid=20261223063919561286197995&token=31850C%7CMIXED&pt=0&slot=7",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/IMkO8E",
@@ -4574,7 +4574,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-23 03:19"
+      "priceCheckedAt": "2026-12-23 06:39"
     },
     {
       "id": "NP-012",
@@ -4587,7 +4587,7 @@
       "releaseDate": "2026-12-08",
       "updatedAt": "2026-12-08",
       "msrp": "299,000원",
-      "coupangPrice": "298,680원",
+      "coupangPrice": "298,460원",
       "isRocket": true,
       "imageUrl": "https://images.samsung.com/is/image/samsung/assets/us/mobile/audio-sound/galaxy-buds/galaxy-buds-on/261028/BudsOn_Overview_SCOM-155593_SCOM_BuyPageGallery_800x600.jpg",
       "imageLocked": true,
@@ -4703,7 +4703,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9779817165&itemId=29278242465&vendorItemId=96194986212&traceid=V0-153-096c107769207613&clickBeacon=3a8d2880-fe34-11f1-adb4-3b0607ca4160%7E3&requestid=20261223031929868274824864&token=31850C%7CMIXED&pt=1&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9779817165&itemId=29278242465&vendorItemId=96194986212&traceid=V0-153-096c107769207613&requestid=20261223063921410218161491&token=31850C%7CMIXED&pt=0&slot=7",
         "naver": "https://naver.me/GIIgDnC0",
         "official": "https://www.samsung.com/sec/buds/",
         "linkprice": "https://lpweb.kr/click.php?m=himart&a=A100710978&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2Fgoods%2FgoodsDetail%3FgoodsNo%3D0073264008",
@@ -4721,14 +4721,8 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90+SM-U600N"
         }
       ],
-      "priceCheckedAt": "2026-12-23 03:19",
+      "priceCheckedAt": "2026-12-23 06:39",
       "priceHistory": [
-        {
-          "at": "2026-12-20 09:59",
-          "from": "298,750원",
-          "to": "299,000원",
-          "diff": 250
-        },
         {
           "at": "2026-12-20 15:23",
           "from": "299,000원",
@@ -4782,8 +4776,17 @@
           "from": "298,520원",
           "to": "298,680원",
           "diff": 160
+        },
+        {
+          "at": "2026-12-23 06:39",
+          "from": "298,680원",
+          "to": "298,460원",
+          "diff": -220
         }
-      ]
+      ],
+      "prevCoupangPrice": "298,680원",
+      "priceDropAmount": 220,
+      "priceDropAt": "2026-12-23 06:39"
     },
     {
       "id": "NP-011",
@@ -5118,7 +5121,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9775790316&itemId=29263947405&vendorItemId=96465561796&traceid=V0-153-8f242dcaec2ae39f&requestid=20261223031931903118563240&token=31850C%7CGM&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9775790316&itemId=29263947405&vendorItemId=96465561796&traceid=V0-153-8f242dcaec2ae39f&requestid=20261223063923718147743733&token=31850C%7CGM&pt=0&slot=1",
         "naver": "https://naver.me/539r1fwv",
         "official": "",
         "adpick": "https://bitl.bz/rmcQ1P",
@@ -5137,7 +5140,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-23 03:19",
+      "priceCheckedAt": "2026-12-23 06:39",
       "priceHistory": [
         {
           "at": "2026-12-22 01:17",
@@ -5250,7 +5253,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9795096982&itemId=29547983684&vendorItemId=96453728771&traceid=V0-153-f64ae86566e95e25&requestid=20261223031933776028897467&token=31850C%7CGM&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9795096982&itemId=29547983684&vendorItemId=96453728771&traceid=V0-153-f64ae86566e95e25&requestid=20261223063925574237670434&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": ""
       },
@@ -5264,7 +5267,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EC%8B%A0%EC%9D%BC+SEH-H800V"
         }
       ],
-      "priceCheckedAt": "2026-12-23 03:19",
+      "priceCheckedAt": "2026-12-23 06:39",
       "imageLocked": true
     },
     {
@@ -5361,7 +5364,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8438320635&itemId=24406651640&vendorItemId=91421384761&traceid=V0-153-6ef2c7aa7c3d7bc8&clickBeacon=3df90340-fe34-11f1-b6d7-1594cf748d76%7E3&requestid=20261223031935616213041747&token=31850C%7CMIXED&pt=1&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8438320635&itemId=24406651640&vendorItemId=91421384761&traceid=V0-153-6ef2c7aa7c3d7bc8&clickBeacon=29ba4cb0-fe50-11f1-9889-9785eea15f90%7E3&requestid=20261223063927557237671034&token=31850C%7CMIXED&pt=1&slot=1",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/2amhnY",
@@ -5377,7 +5380,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EB%A5%B4%EC%A0%A0+LZHD-P20"
         }
       ],
-      "priceCheckedAt": "2026-12-23 03:19",
+      "priceCheckedAt": "2026-12-23 06:39",
       "imageLocked": true,
       "priceHistory": [
         {
@@ -5511,7 +5514,7 @@
       "recommendedFor": "재택근무·엑셀·웹리서치·노트북 투잡으로 10만원대 듀얼모니터가 필요한 분",
       "notRecommendedFor": "인쇄·디자인용 정밀 색보정이나 144Hz FPS 게이밍이 목적인 분",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9491150966&itemId=28267505213&vendorItemId=95550685094&traceid=V0-153-836f6c566c3a31cc&requestid=20261223031937541197930411&token=31850C%7CGM&pt=0&slot=2",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9491150966&itemId=28267505213&vendorItemId=95550685094&traceid=V0-153-836f6c566c3a31cc&requestid=20261223063929461118564396&token=31850C%7CMIXED&pt=0&slot=7",
         "naver": "",
         "official": ""
       },
@@ -5531,7 +5534,7 @@
       "tags": [
         "재택·작업 효율"
       ],
-      "priceCheckedAt": "2026-12-23 03:19",
+      "priceCheckedAt": "2026-12-23 06:39",
       "faqs": [
         [
           "노트북 USB-C 케이블 하나만 연결해도 화면과 전원이 동시에 들어오나요?",
@@ -5632,7 +5635,7 @@
       "recommendedFor": "노트북·스마트폰·이어폰 충전기를 하나로 통합하려는 직장인·여행자",
       "notRecommendedFor": "100W 이상 고출력 게이밍 노트북 메인 어댑터 대용",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8501971941&itemId=24611924547&vendorItemId=93748804168&traceid=V0-153-f69ba702c57f12b4&requestid=20261223031939876147740924&token=31850C%7CGM&pt=0&slot=2",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8501971941&itemId=24611924547&vendorItemId=93748804168&traceid=V0-153-f69ba702c57f12b4&requestid=20261223063931379147746529&token=31850C%7CMIXED&pt=0&slot=7",
         "naver": "",
         "official": ""
       },
@@ -5653,7 +5656,7 @@
         "재택·작업 효율",
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-23 03:19",
+      "priceCheckedAt": "2026-12-23 06:39",
       "faqs": [
         [
           "3개 포트를 동시에 꽂으면 최대 65W가 그대로 유지되나요?",
@@ -6156,7 +6159,7 @@
       "recommendedFor": "겨울철 출퇴근·야간 이동·야외 대기가 잦아 양손 보온이 필요한 분",
       "notRecommendedFor": "하루 12시간 이상 충전 없이 초장시간 발열이 필요한 극한 야외 작업",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9192039458&itemId=27040677659&vendorItemId=94009139543&traceid=V0-153-163126df16ed64ad&requestid=20261223031941763306679638&token=31850C%7CGM&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9192039458&itemId=27040677659&vendorItemId=94009139543&traceid=V0-153-163126df16ed64ad&requestid=20261223063933368277708421&token=31850C%7CMIXED&pt=0&slot=5",
         "naver": "",
         "official": ""
       },
@@ -6176,7 +6179,7 @@
       "tags": [
         "겨울 방한"
       ],
-      "priceCheckedAt": "2026-12-23 03:19",
+      "priceCheckedAt": "2026-12-23 06:39",
       "faqs": [
         [
           "양쪽 분리했을 때 각각 몇 시간 정도 따뜻한가요?",
