@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-22 16:29"
+    "lastPriceSync": "2026-12-22 16:54"
   },
   "categories": [
     {
@@ -126,7 +126,15 @@
       "links": {
         "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=7164345502&itemId=17686805619&vendorItemId=80519514876&traceid=V0-153-051d9c49d2040dfe&clickBeacon=7b7b1330-fdd9-11f1-8124-6ed54e134986%7E3&requestid=20261222162954565277709636&token=31850C%7CMIXED&pt=1&slot=1",
         "naver": "",
-        "official": ""
+        "official": "",
+        "adpick": "https://bitl.bz/zBsYpC",
+        "adpickLabel": "G마켓",
+        "adpickPrice": "11,920원",
+        "adpickPriceDate": "12.22",
+        "linkprice": "https://lpweb.kr/click.php?m=lotteon&a=A100710978&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FPD55452806%3Fmall_no%3D1",
+        "linkpriceLabel": "롯데온",
+        "linkpricePrice": "14,770원",
+        "linkpricePriceDate": "12.22"
       },
       "sources": [
         {
@@ -234,7 +242,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169073&vendorItemId=96221502014&traceid=V0-153-8be79b93f8b62883&requestid=20261222163048361092963894&token=31850C%7CMIXED&pt=0&slot=7",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169073&vendorItemId=96221502014&traceid=V0-153-8be79b93f8b62883&requestid=20261222165457525023172675&token=31850C%7CMIXED&pt=0&slot=7",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/KKniqV",
@@ -257,7 +265,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-22 16:30",
+      "priceCheckedAt": "2026-12-22 16:54",
       "coupangLocked": false
     },
     {
@@ -2626,7 +2634,7 @@
       "releaseDate": "2026-12-13",
       "updatedAt": "2026-12-13",
       "msrp": "38,500원",
-      "coupangPrice": "31,000원",
+      "coupangPrice": "27,960원",
       "isRocket": true,
       "imageUrl": "https://gdimg.gmarket.co.kr/4358914995/still/1000?ver=1793824906",
       "verdict": "먼저 헷갈리는 부분부터. 2026 올리브영 어워즈 크림 부문 1위는 아토베리어365 크림 80ml이고, 이 제품은 용량 90ml에 배합이 다른 크림 플러스다. 수상작인 줄 알고 샀다가 플러스였다는 후기가 있을 만큼 이름이 비슷하니 꼭 구분해야 한다. 제형도 리치하고 무거워 지성·복합성 피부는 답답하고 트러블이 올라왔다는 후기가 많다. 그래도 세라마이드·콜레스테롤·지방산 캡슐 장벽 보습이라는 기본기는 같고, 겨울철 속건조가 심한 건성 피부에는 저녁 마무리용으로 든든하다는 평이 많다. 쿠팡 2만원대 후반 로켓배송이라 수상작 80ml와 가격·배합을 비교하고 고르는 게 맞다",
@@ -2702,7 +2710,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9846893706&itemId=29495961293&vendorItemId=96403650205&traceid=V0-153-62872f783235265b&requestid=20261222125929666219955630&token=31850C%7CMIXED&pt=0&slot=9",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8330725092&itemId=23021736099&vendorItemId=79923886105&traceid=V0-153-27817cae80fe9bc8&requestid=20261222165439882185606207&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/iEPgPw",
@@ -2721,7 +2729,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-22 12:59",
+      "priceCheckedAt": "2026-12-22 16:54",
       "priceHistory": [
         {
           "at": "2026-12-18 16:30",
@@ -2764,11 +2772,17 @@
           "from": "35,150원",
           "to": "31,000원",
           "diff": -4150
+        },
+        {
+          "at": "2026-12-22 16:54",
+          "from": "31,000원",
+          "to": "27,960원",
+          "diff": -3040
         }
       ],
-      "prevCoupangPrice": "35,150원",
-      "priceDropAmount": 4150,
-      "priceDropAt": "2026-12-22 06:34"
+      "prevCoupangPrice": "31,000원",
+      "priceDropAmount": 3040,
+      "priceDropAt": "2026-12-22 16:54"
     },
     {
       "id": "NP-024",
@@ -2871,7 +2885,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9265137760&itemId=27417019212&vendorItemId=96277025543&traceid=V0-153-4273200437e86c25&requestid=20261222125932788090496532&token=31850C%7CMIXED&pt=0&slot=8",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9265137760&itemId=27417019212&vendorItemId=96277025543&traceid=V0-153-4273200437e86c25&requestid=20261222165442922312438498&token=31850C%7CMIXED&pt=0&slot=8",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/fUGP5w",
@@ -2890,7 +2904,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-22 12:59",
+      "priceCheckedAt": "2026-12-22 16:54",
       "priceHistory": [
         {
           "at": "2026-12-19 00:47",
@@ -3030,7 +3044,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9653120842&itemId=28893182238&vendorItemId=95787283877&traceid=V0-153-470c73668d737809&clickBeacon=1a0266c0-fdbc-11f1-b87b-195f112e4031%7E3&requestid=20261222125935633313408863&token=31850C%7CMIXED&pt=1&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9653120842&itemId=28893182238&vendorItemId=95787283877&traceid=V0-153-470c73668d737809&clickBeacon=f3ca4d30-fddc-11f1-9754-f4dd8c5ae376%7E3&requestid=20261222165444913083023718&token=31850C%7CMIXED&pt=1&slot=1",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/BtSi1l",
@@ -3049,7 +3063,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-22 12:59",
+      "priceCheckedAt": "2026-12-22 16:54",
       "priceHistory": [
         {
           "at": "2026-12-19 06:33",
@@ -4719,7 +4733,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9828138782&itemId=29437110974&vendorItemId=96420523118&traceid=V0-153-74580bed4078225d&requestid=20261222125912066219959778&token=31850C%7CGM&pt=0&slot=2",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9828138782&itemId=29437110974&vendorItemId=96420523118&traceid=V0-153-74580bed4078225d&requestid=20261222165447382018424004&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/lTAydZ",
@@ -4738,7 +4752,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-22 12:59"
+      "priceCheckedAt": "2026-12-22 16:54"
     },
     {
       "id": "NP-010",
@@ -4816,7 +4830,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9782805056&itemId=29288184405&vendorItemId=96204512572&traceid=V0-153-ce7827892aff1870&requestid=20261222125914252274825941&token=31850C%7CGM&pt=0&slot=3",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9782805056&itemId=29288184405&vendorItemId=96204512572&traceid=V0-153-ce7827892aff1870&requestid=20261222165449308044465313&token=31850C%7CMIXED&pt=0&slot=8",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/RxkuUR",
@@ -4832,7 +4846,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EC%8B%AC%ED%94%8C%EB%AA%A8%EB%8D%98+%ED%8A%B8%EB%A0%89+%EC%82%AC%EC%9D%B4%EB%93%9C+%ED%95%B8%EB%93%A4+%ED%85%80%EB%B8%94%EB%9F%AC+40oz+1.18L"
         }
       ],
-      "priceCheckedAt": "2026-12-22 12:59",
+      "priceCheckedAt": "2026-12-22 16:54",
       "imageLocked": true,
       "priceHistory": [
         {
@@ -5553,7 +5567,7 @@
       "recommendedFor": "차량 내부·책상·키보드·창틀 틈새를 깔끔하게 관리하려는 운전자 및 1인 가구",
       "notRecommendedFor": "거실·방 전체를 청소하는 메인 스틱 청소기 대용",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8810716494&itemId=25665946695&vendorItemId=92996988181&traceid=V0-153-a1b1ca1db3b79a86&requestid=20261222125916202087470195&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8810716494&itemId=25665946695&vendorItemId=92996988181&traceid=V0-153-a1b1ca1db3b79a86&requestid=20261222165451509309681243&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": ""
       },
@@ -5573,7 +5587,7 @@
       "tags": [
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-22 12:59",
+      "priceCheckedAt": "2026-12-22 16:54",
       "faqs": [
         [
           "차량 매트에 박힌 모래나 반려동물 털도 잘 빨아들이나요?",
@@ -5681,7 +5695,7 @@
       "recommendedFor": "생수 페트병 쓰레기가 부담스러운 1~3인 가구·전월세 거주자",
       "notRecommendedFor": "얼음·온수가 즉시 나오는 직수 정수기 편의성이 꼭 필요한 분",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9005692286&itemId=6372091016&vendorItemId=91465472433&traceid=V0-153-dcc764ad4aefbef6&requestid=20261222125918084049408824&token=31850C%7CMIXED&pt=0&slot=7",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9005692286&itemId=6372091016&vendorItemId=91465472433&traceid=V0-153-dcc764ad4aefbef6&requestid=20261222165453517013979026&token=31850C%7CMIXED&pt=0&slot=7",
         "naver": "",
         "official": ""
       },
@@ -5701,7 +5715,7 @@
       "tags": [
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-22 12:59",
+      "priceCheckedAt": "2026-12-22 16:54",
       "faqs": [
         [
           "수돗물 소독약(염소) 냄새가 진짜 안 나나요?",
@@ -5742,7 +5756,7 @@
       "releaseDate": "2026-11-27",
       "updatedAt": "2026-12-14",
       "msrp": "36,000원",
-      "coupangPrice": "42,100원",
+      "coupangPrice": "23,310원",
       "isRocket": true,
       "imageUrl": "https://ads-partners.coupang.com/image1/nGk-fpwe44s-9O6YnPi6BhfTqiuCVlT6wT6FoXT6a8OHLqx5qgj2D-EPzvj00Q82t2ZTzjuT31POEaD9t74he-j1ytVftv0ncH9hRYXxCK93O0SJn6ScJRLoIK04v7lUMtbgTtA7ofwpQ69y0u0IXI8fKG-yAt5-UN7U3I5kIQW9VBr_QN2nMl6i_fFPNAlvs1U6wse01iq_wObjSqCj0gD8ExsObUQxctZtMKRW1ybqsZqTi36EC1JsMm40D6im6K9n69KzcYj76iEGSexq9GIjkUjk-yXRbUKMwwLM0X0NE4oRNe4wRN4x62Qm_7gOzNhgbE-F0fxo4_346DVKDfykvepJdcSAh_tCtuL5hzhOuQoewdKpN5BPO3locN5vh_iXEzZdckdDrklxHX8p8UXPEE2PJ60gkzmQgyYThfeByasGDZ2U8NoLRbKiJFBSJ7DoBkJ1jI5HweXNOWr635qOrrmJXyn4zKDE2dEalzaRK63XFs42rPbSf3BAlxBPPqEgonHcxby88F8=",
       "verdict": "물·우유를 타거나 쉐이커를 씻을 필요 없는 350ml 완제품 병에 단백질 27g을 담았다. 뚜껑을 열어 바로 마시는 RTD라 출근길·운동 직후·야간 근무 중 간편 보충에 맞지만, 한 끼 식사를 완전히 대신하기에는 열량이 낮은 편이다.",
@@ -5804,7 +5818,7 @@
       "recommendedFor": "아침 거르기 쉬운 직장인, 운동 직후·야간 근무 중 세척 없이 단백질 보충이 필요한 분",
       "notRecommendedFor": "1회당 최저 단가만 따지는 대용량 분말 보충제 사용자, 우유 알레르기가 있는 분",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9468118165&itemId=28178848157&vendorItemId=95140977658&traceid=V0-153-9ee5d4012e7ebf2b&requestid=20261222125919942175313821&token=31850C%7CMIXED&pt=0&slot=4",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9392371253&itemId=27623214656&vendorItemId=94586156196&traceid=V0-153-49fb4684cb3e9a24&requestid=20261222165455548237677229&token=31850C%7CMIXED&pt=0&slot=5",
         "naver": "",
         "official": ""
       },
@@ -5825,7 +5839,7 @@
         "재택·작업 효율",
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-22 12:59",
+      "priceCheckedAt": "2026-12-22 16:54",
       "faqs": [
         [
           "물이나 우유를 따로 넣어야 하나요?",
@@ -5879,8 +5893,17 @@
           "from": "23,020원",
           "to": "42,100원",
           "diff": 19080
+        },
+        {
+          "at": "2026-12-22 16:54",
+          "from": "42,100원",
+          "to": "23,310원",
+          "diff": -18790
         }
-      ]
+      ],
+      "prevCoupangPrice": "42,100원",
+      "priceDropAmount": 18790,
+      "priceDropAt": "2026-12-22 16:54"
     },
     {
       "id": "NP-006",
