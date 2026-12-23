@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-24 02:55"
+    "lastPriceSync": "2026-12-24 06:34"
   },
   "categories": [
     {
@@ -31,6 +31,119 @@
     }
   ],
   "products": [
+    {
+      "id": "NP-046",
+      "slug": "w-8-8",
+      "category": "food",
+      "brand": "농심",
+      "modelName": "누들핏W 사천마라탕 8개+광동짬뽕 8개",
+      "title": "농심 누들핏W 사천마라탕 8개+광동짬뽕 8개",
+      "coupangKeyword": "농심 누들핏W 사천마라탕 29.1g, 8개+누들핏W 광동짬뽕 27.3g, 8개",
+      "releaseDate": "2026-12-24",
+      "updatedAt": "2026-12-24",
+      "msrp": "26,400원 (농심몰 개당 1,650원 x 16개 기준)",
+      "coupangPrice": "",
+      "isRocket": false,
+      "imageUrl": "https://ads-partners.coupang.com/image1/uI0KoY-yVu15KJiXuLIGcBpPIYj1rXJP1ArH2cyfVS-nB3L48yIW_JTn-Iw5nPnoqZGVgZkn01vfQA1u7bXQwgfzm5aMmDel67ZHPKfOuTCCHaZpQe-LwQo3J5OKspVbBOuNDrlv7-mbkbVV52A6zfz1D4hvjHXAZENWFBowotDIpxgDzkOOr_vWrJIBCIMI3F6LWq9zVxFvxpSmhkZdCWXdYbORpwN8HI7eA9AEfWyfki-a8xlquJmS3a8Jdvs8R-_TivezlFLhxxTSkaP-Ox6AnHP0gcF5JDtrScq_im8HRvoSwjnf4oJx9fdOMCsTzUaAIUjsOoGz7HQb-DB_XUUkdVgM6X6DK5nDIb_Rs5QCa_-tFzqxhl9VSWELCww1gu3CuecJsvvc3ZM6KUnMjymCouQ6n_XrJ3E7E8GoBMK_1ewQ8tDd_-TCZnEb_arXEzklS_jAvji-SeFq6H06zuYgKMds2zilUMZ0UPoXelKAbMx2_gPmEYwth0-fy26qbq_AZVeZTM0amC2LgSyhbwgmO8y1063H-ZctY9yuN5AxE5-B",
+      "verdict": "한 컵 양이 27.3~29.1g으로 적어 한 끼 식사로는 허전하고, 고단백 표기와 달리 한 컵 단백질은 3.4~4g이라 단백질 보충용으로 보면 실망할 수 있다. 그래도 두 맛 모두 100kcal에 누들핏 처음으로 넓적한 건면을 넣어 실당면 같은 가벼운 컵면의 씹는 맛 부족을 줄인 신상이라, 밤에 국물 라면이 당길 때 가볍게 먹을 컵면을 찾는 사람에게는 볼 만하다",
+      "badge": "🔥 100kcal 넓적 건면, 누들핏 첫 W 신상",
+      "badgeType": "pick",
+      "cautionHook": "단점 먼저: 양이 적습니다. 사천마라탕 29.1g, 광동짬뽕 27.3g이라 면 양이 아쉽다는 후기가 반복되고 한 끼로는 부족할 수 있습니다. 고단백은 100g 환산 기준 표기라 한 컵 실제 단백질은 사천마라탕 4g, 광동짬뽕 3.4g입니다. 쿠팡 16개 구성 가격은 농심몰 개당 기준보다 높게 붙을 수 있어 개당 가격을 비교해야 하고, 사천마라탕은 마라 얼얼함이 있어 마라를 못 먹는 사람에게는 안 맞습니다.",
+      "tags": [],
+      "scores": {
+        "가성비": 4.4,
+        "성능·품질": 4.3,
+        "실용성": 4.5
+      },
+      "specs": [
+        [
+          "출시",
+          "2026-11-23 출시 (농심 뉴스룸)"
+        ],
+        [
+          "구성",
+          "사천마라탕 29.1g 8개 + 광동짬뽕 27.3g 8개, 총 16개"
+        ],
+        [
+          "열량",
+          "두 맛 모두 한 컵 100kcal"
+        ],
+        [
+          "단백질",
+          "사천마라탕 4g, 광동짬뽕 3.4g (100g 환산 13.7g·12.4g으로 고단백 표기 기준 충족, 농심 공식 Q&A)"
+        ],
+        [
+          "면",
+          "누들핏 브랜드 최초 넓적한 건면 W(Wide) 콘셉트"
+        ],
+        [
+          "맛",
+          "사천마라탕은 고기 육수·산초 오일·마라 얼얼함, 광동짬뽕은 홍합·멸치 해산물 육수·청양고추"
+        ],
+        [
+          "가격",
+          "농심몰 개당 1,650원 기준 16개 26,400원, 쿠팡 판매자별 상이(2026-12-24 확인, 실시간 변동)"
+        ]
+      ],
+      "mediaSummary": "한 컵 양이 27.3~29.1g으로 적어 한 끼 식사로는 허전하고, 고단백 표기와 달리 한 컵 단백질은 3.4~4g이라 단백질 보충용으로 보면 실망할 수 있다. 그래도 두 맛 모두 100kcal에 누들핏 처음으로 넓적한 건면을 넣어 실당면 같은 가벼운 컵면의 씹는 맛 부족을 줄인 신상이라, 밤에 국물 라면이 당길 때 가볍게 먹을 컵면을 찾는 사람에게는 볼 만하다",
+      "buyerPros": [
+        "두 맛 모두 100kcal라 밤에 먹어도 열량 부담이 적음",
+        "넓적한 건면이라 얇은 실당면류보다 씹는 맛이 있고 국물이 면에 잘 배는 편",
+        "사천마라탕은 얼얼한 마라 맛, 광동짬뽕은 맑고 칼칼한 해산물 국물로 맛 방향이 갈림",
+        "국물 맛과 면 쫄깃함이 좋다는 농심몰 후기가 반복됨",
+        "튀기지 않은 건면이라 가볍게 먹기 좋음"
+      ],
+      "buyerCons": [
+        "한 컵 27.3~29.1g으로 면 양이 적다는 후기가 반복됨",
+        "고단백 표기와 달리 한 컵 단백질은 3.4~4g이라 보충용으로는 적음",
+        "쿠팡 16개 구성은 개당 가격이 농심몰 기준보다 높을 수 있어 비교 필요",
+        "분말스프가 뭉쳐 면에 묻으면 잘 안 풀렸다는 후기가 있음",
+        "사천마라탕은 마라 얼얼함과 매운맛 호불호가 갈림",
+        "100kcal라도 국물까지 다 마시면 나트륨 섭취는 따로 확인 필요"
+      ],
+      "checkpoints": [
+        "구성이 사천마라탕 8개+광동짬뽕 8개 총 16개인지 옵션에서 확인",
+        "개당 가격을 농심몰 개당 1,650원 기준과 비교",
+        "한 끼 식사가 아니라 가벼운 야식·간식 양인지 확인",
+        "마라 맛을 못 먹으면 광동짬뽕 단품 구성이 나은지 확인"
+      ],
+      "alternatives": [],
+      "recommendedFor": "밤에 국물 라면이 당기지만 열량이 부담스러운 사람|얇은 실당면 같은 저칼로리 컵면 식감이 아쉬웠던 사람|마라탕 맛과 맑은 짬뽕 맛을 번갈아 가볍게 먹고 싶은 사람",
+      "notRecommendedFor": "컵라면 하나로 한 끼를 든든히 채우려는 사람|단백질 보충을 목적으로 고단백 표기만 보고 사는 사람|마라 얼얼함을 못 먹는 사람",
+      "faqs": [
+        [
+          "고단백이라 단백질이 많은가요?",
+          "한 컵 기준으로는 사천마라탕 4g, 광동짬뽕 3.4g입니다. 고단백 표기는 100g 환산 13.7g·12.4g으로 기준을 충족해 붙은 표기입니다."
+        ],
+        [
+          "양은 어느 정도인가요?",
+          "사천마라탕 29.1g, 광동짬뽕 27.3g으로 일반 컵라면보다 적습니다. 한 끼보다는 가벼운 야식으로 보는 게 맞고, 면 양이 아쉽다는 후기가 반복됩니다."
+        ],
+        [
+          "두 맛은 어떻게 다른가요?",
+          "사천마라탕은 고기 육수에 산초 오일과 마라 얼얼함을 더한 맛이고, 광동짬뽕은 홍합·멸치 해산물 육수에 청양고추를 더한 맑고 칼칼한 맛입니다."
+        ],
+        [
+          "면이 왜 넓적한가요?",
+          "누들핏 브랜드 최초로 W(Wide) 콘셉트의 넓적한 건면을 적용해 씹는 식감을 풍성하게 하고 국물이 면에 잘 배게 한 제품입니다."
+        ]
+      ],
+      "links": {
+        "coupang": "",
+        "naver": "",
+        "official": ""
+      },
+      "sources": [
+        {
+          "name": "쿠팡 파트너스 공식 상품 정보",
+          "url": "https://www.coupang.com"
+        },
+        {
+          "name": "네이버 쇼핑 농심 누들핏W 사천마라탕 29.1g, 8개+누들핏W 광동짬뽕 27.3g, 8개 비교 검색",
+          "url": "https://search.shopping.naver.com/search/all?query=%EB%86%8D%EC%8B%AC+%EB%88%84%EB%93%A4%ED%95%8FW+%EC%82%AC%EC%B2%9C%EB%A7%88%EB%9D%BC%ED%83%95+29.1g%2C+8%EA%B0%9C%2B%EB%88%84%EB%93%A4%ED%95%8FW+%EA%B4%91%EB%8F%99%EC%A7%AC%EB%BD%95+27.3g%2C+8%EA%B0%9C"
+        }
+      ]
+    },
     {
       "id": "NP-045",
       "slug": "4l-rd210",
@@ -133,7 +246,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=6746438122&itemId=15763782553&vendorItemId=82977190002&traceid=V0-153-ff9a47528c9cd5df&requestid=20261224025528696147294950&token=31850C%7CMIXED&pt=0&slot=7",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=6746438122&itemId=15763782553&vendorItemId=82977190002&traceid=V0-153-ff9a47528c9cd5df&requestid=20261224063514001213884008&token=31850C%7CMIXED&pt=0&slot=7",
         "naver": "",
         "official": "",
         "linkprice": "https://lpweb.kr/click.php?m=lotteon&a=A100710978&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2839136851",
@@ -152,7 +265,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-24 02:55"
+      "priceCheckedAt": "2026-12-24 06:35"
     },
     {
       "id": "NP-044",
@@ -252,7 +365,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9826184536&itemId=29430800522&vendorItemId=96340603374&traceid=V0-153-c1988746a1adeca6&requestid=20261224025530543015776089&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9826184536&itemId=29430800522&vendorItemId=96340603374&traceid=V0-153-c1988746a1adeca6&requestid=20261224063516070205717004&token=31850C%7CMIXED&pt=0&slot=3",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/d1j8RF",
@@ -275,7 +388,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-24 02:55"
+      "priceCheckedAt": "2026-12-24 06:35"
     },
     {
       "id": "NP-043",
@@ -370,7 +483,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=7164345502&itemId=17686805619&vendorItemId=80519514876&traceid=V0-153-051d9c49d2040dfe&clickBeacon=0c3958c0-fefa-11f1-91a3-e3ed90d773a2%7E3&requestid=20261224025532523274821886&token=31850C%7CMIXED&pt=1&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=7164345502&itemId=17686805619&vendorItemId=80519514876&traceid=V0-153-051d9c49d2040dfe&clickBeacon=bf892450-ff18-11f1-947c-ec3d1e3686f0%7E3&requestid=20261224063518210204058187&token=31850C%7CMIXED&pt=1&slot=1",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/zBsYpC",
@@ -393,7 +506,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-24 02:55"
+      "priceCheckedAt": "2026-12-24 06:35"
     },
     {
       "id": "NP-042",
@@ -488,7 +601,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261224025559728051145872&token=31850C%7CMIXED&pt=0&slot=9",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261224063520170169763052&token=31850C%7CMIXED&pt=0&slot=9",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/KKniqV",
@@ -511,7 +624,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-24 02:55",
+      "priceCheckedAt": "2026-12-24 06:35",
       "coupangLocked": false
     },
     {
@@ -607,7 +720,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8374192319&itemId=25012824585&vendorItemId=95952241623&traceid=V0-153-dcb4ee1ef607eced&clickBeacon=0d509520-fefa-11f1-ad58-1ea591001f2b%7E3&requestid=20261224025534332044462935&token=31850C%7CMIXED&pt=1&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8374192319&itemId=25012824585&vendorItemId=95952241623&traceid=V0-153-dcb4ee1ef607eced&clickBeacon=c1f1e6f0-ff18-11f1-ba97-46a5529554bf%7E3&requestid=20261224063522260178330247&token=31850C%7CMIXED&pt=1&slot=1",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/wGpWbx",
@@ -630,7 +743,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-24 02:55"
+      "priceCheckedAt": "2026-12-24 06:35"
     },
     {
       "id": "NP-040",
@@ -729,7 +842,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9813327492&itemId=29389608304&vendorItemId=96300964465&traceid=V0-153-1365c82fd8350199&requestid=20261224025536155169763068&token=31850C%7CMIXED&pt=0&slot=5",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9813327492&itemId=29389608304&vendorItemId=96300964465&traceid=V0-153-1365c82fd8350199&requestid=20261224063524165262817426&token=31850C%7CMIXED&pt=0&slot=3",
         "naver": "https://naver.me/5fdQ5Tqd",
         "official": "",
         "naverPrice": "129,500원",
@@ -754,7 +867,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-24 02:55"
+      "priceCheckedAt": "2026-12-24 06:35"
     },
     {
       "id": "NP-039",
@@ -849,7 +962,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9088017324&itemId=26562586931&vendorItemId=93536263262&traceid=V0-153-e8d8b98de89d42a2&requestid=20261224025538079286199701&token=31850C%7CGM&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9088017324&itemId=26562586931&vendorItemId=93536263262&traceid=V0-153-e8d8b98de89d42a2&requestid=20261224063526040058064424&token=31850C%7CGM&pt=0&slot=1",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/nHvVrF",
@@ -872,7 +985,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-24 02:55",
+      "priceCheckedAt": "2026-12-24 06:35",
       "priceHistory": [
         {
           "at": "2026-12-21 09:45",
@@ -990,7 +1103,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778149654&itemId=29272674593&vendorItemId=96189731607&traceid=V0-153-98e02a4f0f288ac9&requestid=20261224025539952097871904&token=31850C%7CMIXED&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778149654&itemId=29272674593&vendorItemId=96189731607&traceid=V0-153-98e02a4f0f288ac9&requestid=20261224063527893058064833&token=31850C%7CMIXED&pt=0&slot=1",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/zasJp2",
@@ -1013,7 +1126,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-24 02:55",
+      "priceCheckedAt": "2026-12-24 06:35",
       "priceHistory": [
         {
           "at": "2026-12-22 01:17",
@@ -1131,7 +1244,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=7746926863&itemId=932344784&vendorItemId=95822045376&traceid=V0-153-0b49b2713bdd717b&clickBeacon=11d95190-fefa-11f1-9176-2c9dd7e7c064%7E3&requestid=20261224025541920213889888&token=31850C%7CMIXED&pt=1&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=7746926863&itemId=932344784&vendorItemId=95822045376&traceid=V0-153-0b49b2713bdd717b&clickBeacon=c6846760-ff18-11f1-979f-523e265a06c8%7E3&requestid=20261224063529863251423825&token=31850C%7CMIXED&pt=1&slot=1",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/nfxj96",
@@ -1154,7 +1267,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-24 02:55",
+      "priceCheckedAt": "2026-12-24 06:35",
       "priceHistory": [
         {
           "at": "2026-12-21 02:47",
@@ -1286,7 +1399,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9824243224&itemId=29424620601&vendorItemId=96334576036&traceid=V0-153-9577ca61563e4b53&requestid=20261224025543847204055875&token=31850C%7CMIXED&pt=0&slot=10",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9824243224&itemId=29424620601&vendorItemId=96334576036&traceid=V0-153-9577ca61563e4b53&requestid=20261224063531990286190385&token=31850C%7CMIXED&pt=0&slot=10",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/I1LNmR",
@@ -1309,7 +1422,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-24 02:55"
+      "priceCheckedAt": "2026-12-24 06:35"
     },
     {
       "id": "NP-035",
@@ -1322,7 +1435,7 @@
       "releaseDate": "2026-12-18",
       "updatedAt": "2026-12-18",
       "msrp": "44,000원",
-      "coupangPrice": "28,190원",
+      "coupangPrice": "28,000원",
       "isRocket": false,
       "imageUrl": "https://ads-partners.coupang.com/image1/IVJPyHMycitz7X-jIbpe9mFj3dLDWfwALspOzYIxJoL3YhksjTK_jFtW_EYIg57elelLy9ipiIDqO2_M47hugJOsVK9NtrJuxplZI4p3rVlRn-c1lVd4OzoxovrbrQYMcjKhWbPesHJDkMGSXjYI1ibxCbjMzg_E2QoI0xkounp8q0t0wD68L0kmNj2OEcxIIsT02NyQD9Ze8n0ocUxwYECt7aIIpFRWaPiPB_OrQmnZgtuLuYw3jNi4wzEOMo7fdcjKJ8ta516K0JTa9yl81NQ0hbeiqW7XBEY1mxLf4Jyx52l87Qwh1D2qhGrgLSISHK9QzWk4XupyrBQDadWFEPkjARm3anMMcLmK_hTJzbdPYnRDB87O9ml9Cjm4UYoONFQ7RwOAbF4Y8LpyeXxpEqaTtGR8-QycNDAe3V94SV-Jc5BxQIW2Fm2qPWHEgOFnAUzuUEne-E5GRqz-BcTS0m5rdHeuHFrblCWqrxQ-ACnLAxyGVYkBjfgZhw3Ywwdw2AKX6LNwwN6JAt3e141pAdR4lmh5mZvy-sbqhOr-FPBy5POJrmC6UZTAjSd3T5SAHXoVQMPmkZ3C4SwrseSAvUP9ZtSbAOAE7IyEDgJb",
       "verdict": "겨울에 이 세럼만 바르면 건조할 수 있다는 점은 알고 사야 하지만, 2026 올리브영 어워즈 에센스/세럼 부문 1위를 한 수분 세럼을 본품과 리필로 넉넉히 쓰는 구성이다. 끈적이는 세럼이 싫고 속건조만 가볍게 잡고 싶은 사람에게 맞는 선택이다",
@@ -1404,7 +1517,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9254445705&itemId=18973503874&vendorItemId=93963735616&traceid=V0-153-864009e78b9b2a58&requestid=20261224025545785098020581&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=6685577070&itemId=18973503874&vendorItemId=93963735616&traceid=V0-153-9ed27ef3739d664f&requestid=20261224063533947326044678&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/yfURTi",
@@ -1427,7 +1540,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-24 02:55",
+      "priceCheckedAt": "2026-12-24 06:35",
       "priceHistory": [
         {
           "at": "2026-12-19 06:33",
@@ -1470,11 +1583,17 @@
           "from": "41,850원",
           "to": "28,190원",
           "diff": -13660
+        },
+        {
+          "at": "2026-12-24 06:34",
+          "from": "28,190원",
+          "to": "28,000원",
+          "diff": -190
         }
       ],
-      "prevCoupangPrice": "41,850원",
-      "priceDropAmount": 13660,
-      "priceDropAt": "2026-12-23 19:57"
+      "prevCoupangPrice": "28,190원",
+      "priceDropAmount": 190,
+      "priceDropAt": "2026-12-24 06:34"
     },
     {
       "id": "NP-034",
@@ -1569,7 +1688,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9753781358&itemId=29205422552&vendorItemId=96184786801&traceid=V0-153-c8f010f41ce6667a&requestid=20261224025547658286191613&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9753781358&itemId=29205422552&vendorItemId=96184786801&traceid=V0-153-c8f010f41ce6667a&requestid=20261224063536088274826645&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/FGzDSj",
@@ -1592,7 +1711,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-24 02:55",
+      "priceCheckedAt": "2026-12-24 06:35",
       "priceHistory": [
         {
           "at": "2026-12-21 02:47",
@@ -3131,8 +3250,8 @@
       "releaseDate": "2026-12-13",
       "updatedAt": "2026-12-13",
       "msrp": "169,000원",
-      "coupangPrice": "154,600원",
-      "isRocket": false,
+      "coupangPrice": "119,000원",
+      "isRocket": true,
       "imageUrl": "https://ads-partners.coupang.com/image1/1hk4GBdwTjrGmQM31gVtzJbCH_KXfjFUvqqivHtbnCPrKa6YDEEIZ8pAO9dCdyX4SXtlu_eX82r89sp7YUXuZvgSSTzrzEB-KAkI9bsbfZJuprocOnuZFCXvX4okyGBUklbQsRTuOc20nnsS2asRrChlGme57VMy4ldPngP3MUFC-CxLcTPe4wuogU0dwXJGwEot7H9kSEcwQS-ocjSa4KfMRz7N78UUFnBaafG2wziJHWQRJxVMoKQN4gEGdEwkr_M_A0eUEQMMXyvN81c5vnE3Ox-fobE_GYMlXY-kPdw-LYsPgrXXw52XdQRmfBukAOljTCSxTqnWZwkinez6TDeM8v8bTpyWy0CLRx-3gDaLYIPkkK8BSRrtZCTWMTzxwcH8LUt18QbqzZXVQUNP_NE2nuUNTeKa24E6ZJEMe6JvMHj_ribHwJrHQeZipdv_N6V-XCmEQLpVJnQxUMa6fdntK4PPPfvG_OlP1fGbV8aY-k76XcC9R2IblZej2mSNpllX5SsxN5UCyPVNEJ_ktZf-vMG8t7_yvYwy8kiKNw==",
       "verdict": "방수 표기는 보도에서 확인되지 않고 260mm 반족 370g으로 묵직하지만, RDS 인증 구스다운(솜털 80%·깃털 20%)에 메리노 울 안창, 눈길 접지력을 노린 아이슬랜딕 그립 밑창까지 갖춘 겨울 방한화. 단, 판매처별 가격 차이가 커서 백화점 채널에선 8만~9만원대에도 팔리니 아래 판매처별 가격 비교를 꼭 보고 사야 한다",
       "badge": "검증 완료",
@@ -3221,7 +3340,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9467858205&itemId=28177741476&vendorItemId=96286013475&traceid=V0-153-cc5b4784e2dc9dcc&requestid=20261223195829031217471449&token=31850C%7CGM&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9188645369&itemId=27110720486&vendorItemId=96458133492&traceid=V0-153-be02ee9f133fe966&requestid=20261224063454356058064382&token=31850C%7CMIXED&pt=0&slot=9",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/fUGP5w",
@@ -3240,7 +3359,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-23 19:58",
+      "priceCheckedAt": "2026-12-24 06:34",
       "priceHistory": [
         {
           "at": "2026-12-19 00:47",
@@ -3283,8 +3402,17 @@
           "from": "115,100원",
           "to": "154,600원",
           "diff": 39500
+        },
+        {
+          "at": "2026-12-24 06:34",
+          "from": "154,600원",
+          "to": "119,000원",
+          "diff": -35600
         }
-      ]
+      ],
+      "prevCoupangPrice": "154,600원",
+      "priceDropAmount": 35600,
+      "priceDropAt": "2026-12-24 06:34"
     },
     {
       "id": "NP-023",
@@ -3383,7 +3511,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9653120842&itemId=28893182238&vendorItemId=95787283877&traceid=V0-153-470c73668d737809&clickBeacon=18c85fa0-fefa-11f1-9603-2536eac1b36d%7E3&requestid=20261224025553563051144720&token=31850C%7CMIXED&pt=1&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9653120842&itemId=28893182238&vendorItemId=95787283877&traceid=V0-153-470c73668d737809&clickBeacon=cb5fd7b0-ff18-11f1-985b-c103c3672ef4%7E3&requestid=20261224063538038204054418&token=31850C%7CMIXED&pt=1&slot=1",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/BtSi1l",
@@ -3402,7 +3530,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-24 02:55",
+      "priceCheckedAt": "2026-12-24 06:35",
       "priceHistory": [
         {
           "at": "2026-12-19 06:33",
@@ -3609,7 +3737,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9858235493&itemId=29526769714&vendorItemId=96433232384&traceid=V0-153-bd010091f5acd3e9&requestid=20261223195830964090471993&token=31850C%7CMIXED&pt=0&slot=7",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9858235493&itemId=29526769714&vendorItemId=96433232384&traceid=V0-153-bd010091f5acd3e9&requestid=20261224063456395204050755&token=31850C%7CMIXED&pt=0&slot=7",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/wXUMXs",
@@ -3626,7 +3754,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-23 19:58",
+      "priceCheckedAt": "2026-12-24 06:34",
       "priceHistory": [
         {
           "at": "2026-12-20 15:23",
@@ -3809,7 +3937,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9846710788&itemId=29495408814&vendorItemId=96403067975&traceid=V0-153-d76a1d995edd7b50&requestid=20261223195832986237088695&token=31850C%7CGM&pt=0&slot=8",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9846710788&itemId=29495408824&vendorItemId=96403067977&traceid=V0-153-d76a1d995edd7b50&requestid=20261224063458395058065687&token=31850C%7CGM&pt=0&slot=7",
         "naver": "",
         "official": "https://www.mi.com/kr/product/xiaomi-clip/",
         "adpick": "https://bitl.bz/87V8W5",
@@ -3828,7 +3956,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-23 19:58",
+      "priceCheckedAt": "2026-12-24 06:34",
       "priceHistory": [
         {
           "at": "2026-12-22 06:34",
@@ -3956,7 +4084,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9752220950&itemId=29201666488&vendorItemId=96133899534&traceid=V0-153-0b139a42ccd04f40&requestid=20261223195834910015771942&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9752220950&itemId=29201661325&vendorItemId=96122069102&traceid=V0-153-0b139a42ccd04f40&requestid=20261224063500372129927603&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": "https://lottemartzetta.com/products/OS8802259037330/details"
       },
@@ -3971,7 +4099,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-23 19:58",
+      "priceCheckedAt": "2026-12-24 06:35",
       "priceHistory": [
         {
           "at": "2026-12-19 23:42",
@@ -4104,7 +4232,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9816326400&itemId=29399573631&vendorItemId=96310433993&traceid=V0-153-17f685a543569672&requestid=20261224025508593169767608&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9816326400&itemId=29399573631&vendorItemId=96310433993&traceid=V0-153-17f685a543569672&requestid=20261224063540081318031449&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/clTwqb",
@@ -4123,7 +4251,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-24 02:55",
+      "priceCheckedAt": "2026-12-24 06:35",
       "priceHistory": [
         {
           "at": "2026-12-19 06:33",
@@ -4230,7 +4358,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9856274201&itemId=29521138861&vendorItemId=96427863365&traceid=V0-153-62e1fb98fbebcaae&requestid=20261224025510651082849294&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9856274201&itemId=29521138861&vendorItemId=96427863365&traceid=V0-153-62e1fb98fbebcaae&requestid=20261224063542016251427797&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/3Uhe3L",
@@ -4249,7 +4377,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-24 02:55"
+      "priceCheckedAt": "2026-12-24 06:35"
     },
     {
       "id": "NP-016",
@@ -4466,7 +4594,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9874018291&itemId=29580837901&vendorItemId=96485144486&traceid=V0-153-936a92e27d7c917c&requestid=20261224025512808024447348&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9874018291&itemId=29580837901&vendorItemId=96485144486&traceid=V0-153-936a92e27d7c917c&requestid=20261224063543904098025606&token=31850C%7CGM&pt=0&slot=1",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/GB3Tqr",
@@ -4483,7 +4611,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-24 02:55"
+      "priceCheckedAt": "2026-12-24 06:35"
     },
     {
       "id": "NP-014",
@@ -4739,7 +4867,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9811545045&itemId=29583762353&vendorItemId=96499061561&traceid=V0-153-c332385b703c7b3e&requestid=20261224025515076326924247&token=31850C%7CMIXED&pt=0&slot=8",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9811545045&itemId=29583762353&vendorItemId=96499061561&traceid=V0-153-c332385b703c7b3e&requestid=20261224063545812204056875&token=31850C%7CMIXED&pt=0&slot=8",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/IMkO8E",
@@ -4756,7 +4884,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-24 02:55",
+      "priceCheckedAt": "2026-12-24 06:35",
       "priceHistory": [
         {
           "at": "2026-12-23 12:40",
@@ -4783,7 +4911,7 @@
       "releaseDate": "2026-12-08",
       "updatedAt": "2026-12-08",
       "msrp": "299,000원",
-      "coupangPrice": "298,510원",
+      "coupangPrice": "296,800원",
       "isRocket": true,
       "imageUrl": "https://images.samsung.com/is/image/samsung/assets/us/mobile/audio-sound/galaxy-buds/galaxy-buds-on/261028/BudsOn_Overview_SCOM-155593_SCOM_BuyPageGallery_800x600.jpg",
       "imageLocked": true,
@@ -4899,7 +5027,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9779817165&itemId=29278242465&vendorItemId=96194986212&traceid=V0-153-096c107769207613&clickBeacon=03038f00-fefa-11f1-aef3-e9a64d8cf3a7%7E3&requestid=20261224025517003082840539&token=31850C%7CMIXED&pt=1&slot=4",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9779817165&itemId=29278242465&vendorItemId=96194986212&traceid=V0-153-096c107769207613&requestid=20261224063547866286195324&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "https://naver.me/GIIgDnC0",
         "official": "https://www.samsung.com/sec/buds/",
         "linkprice": "https://lpweb.kr/click.php?m=himart&a=A100710978&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2Fgoods%2FgoodsDetail%3FgoodsNo%3D0073264008",
@@ -4917,14 +5045,8 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90+SM-U600N"
         }
       ],
-      "priceCheckedAt": "2026-12-24 02:55",
+      "priceCheckedAt": "2026-12-24 06:35",
       "priceHistory": [
-        {
-          "at": "2026-12-21 06:32",
-          "from": "298,590원",
-          "to": "298,530원",
-          "diff": -60
-        },
         {
           "at": "2026-12-21 09:45",
           "from": "298,530원",
@@ -4978,11 +5100,17 @@
           "from": "299,000원",
           "to": "298,510원",
           "diff": -490
+        },
+        {
+          "at": "2026-12-24 06:34",
+          "from": "298,510원",
+          "to": "296,800원",
+          "diff": -1710
         }
       ],
-      "prevCoupangPrice": "299,000원",
-      "priceDropAmount": 490,
-      "priceDropAt": "2026-12-24 02:55"
+      "prevCoupangPrice": "298,510원",
+      "priceDropAmount": 1710,
+      "priceDropAt": "2026-12-24 06:34"
     },
     {
       "id": "NP-011",
@@ -5099,7 +5227,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9768223774&itemId=29237647778&vendorItemId=96156320797&traceid=V0-153-3343e5536b411a45&clickBeacon=043b4bb0-fefa-11f1-8042-4676a3cdc935%7E3&requestid=20261224025519079110767238&token=31850C%7CMIXED&pt=1&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9768223774&itemId=29237647778&vendorItemId=96156320797&traceid=V0-153-3343e5536b411a45&clickBeacon=d2635820-ff18-11f1-ac23-8b2fb8812c24%7E3&requestid=20261224063549864044463265&token=31850C%7CMIXED&pt=1&slot=1",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/lTAydZ",
@@ -5118,7 +5246,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-24 02:55",
+      "priceCheckedAt": "2026-12-24 06:35",
       "priceHistory": [
         {
           "at": "2026-12-23 16:56",
@@ -5207,7 +5335,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9417663765&itemId=27986495566&vendorItemId=96346917080&traceid=V0-153-d4ecde76e1642c50&requestid=20261224025520921097878346&token=31850C%7CMIXED&pt=0&slot=8",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9417663765&itemId=27986495566&vendorItemId=96346917080&traceid=V0-153-d4ecde76e1642c50&requestid=20261224063551918326040561&token=31850C%7CMIXED&pt=0&slot=8",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/RxkuUR",
@@ -5223,7 +5351,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EC%8B%AC%ED%94%8C%EB%AA%A8%EB%8D%98+%ED%8A%B8%EB%A0%89+%EC%82%AC%EC%9D%B4%EB%93%9C+%ED%95%B8%EB%93%A4+%ED%85%80%EB%B8%94%EB%9F%AC+40oz+1.18L"
         }
       ],
-      "priceCheckedAt": "2026-12-24 02:55",
+      "priceCheckedAt": "2026-12-24 06:35",
       "imageLocked": true,
       "priceHistory": [
         {
@@ -5337,7 +5465,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9775790316&itemId=29263947405&vendorItemId=96499326063&traceid=V0-153-8f242dcaec2ae39f&requestid=20261223195801124237080308&token=31850C%7CGM&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9775790316&itemId=29263947405&vendorItemId=96499326063&traceid=V0-153-8f242dcaec2ae39f&requestid=20261224063502344213880260&token=31850C%7CGM&pt=0&slot=1",
         "naver": "https://naver.me/539r1fwv",
         "official": "",
         "adpick": "https://bitl.bz/rmcQ1P",
@@ -5356,7 +5484,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-23 19:58",
+      "priceCheckedAt": "2026-12-24 06:35",
       "priceHistory": [
         {
           "at": "2026-12-22 01:17",
@@ -5472,7 +5600,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9795096982&itemId=29547983684&vendorItemId=96453728771&traceid=V0-153-f64ae86566e95e25&requestid=20261223195803087001834019&token=31850C%7CMIXED&pt=0&slot=8",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9795096982&itemId=29547983684&vendorItemId=96453728771&traceid=V0-153-f64ae86566e95e25&requestid=20261224063504176082849813&token=31850C%7CMIXED&pt=0&slot=8",
         "naver": "",
         "official": ""
       },
@@ -5486,7 +5614,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EC%8B%A0%EC%9D%BC+SEH-H800V"
         }
       ],
-      "priceCheckedAt": "2026-12-23 19:58",
+      "priceCheckedAt": "2026-12-24 06:35",
       "imageLocked": true
     },
     {
@@ -5500,7 +5628,7 @@
       "releaseDate": "2026-10-15",
       "updatedAt": "2026-12-03",
       "msrp": "119,000원",
-      "coupangPrice": "79,800원",
+      "coupangPrice": "89,000원",
       "isRocket": true,
       "imageUrl": "https://ads-partners.coupang.com/image1/qqxWBOM2H5Hdydpvql0vsZuWve3I7u7eApC4XQkBbzDL1PyQGKXl4w9lBDAFqwlpMWUFR2xoC4lJYH8zk9k31-Q0dRz9Y1csk8u-FsMC3m9w53032DEqn_01J9foAlTRjpTRyUoRgnA-r3TYWAQbiiFTpd9are8OLVCeOLNwbTPxVm1bblkUJQpazLUQEWc2w0HolaICEmn7yuQASOwYrm7O6TeyB3lTsjJPzKF_LiTLHvNTFY1x6SaLZXRiwG_pQ28Cz7NNGVLj_sf-Bo6gkyvebHKIKyxTEdA_StZG0T8MwpnQIXmJUtyiENCVNLPXsanWJ8kJG8ZjsUlPT0CNhoS1JtNdZTFCEaQ64jsWgGc1y_HDt-6ImTVqMVe7khbQKMyfeybt-XkcHOsXGGVAUonYbUHmDv0i2fuf4oXrl6cLq-65llA0T9itr5NGi7N-IG_6Ab72D75ZmcQ4Z49M1IPkoACwP-zDnx8BRar60cj08K1RH0QWfpBZx2g6NUIeSclpI6MRZmm2w7Jwls_mZWsi",
       "verdict": "상부 급수와 스테인리스 수조를 적용해 냄비처럼 간편하게 닦는 세척 편의성이 가장 큰 강점. 물을 끓여 분무하는 가열식이라 위생 관리에 유리하지만, 2L 소용량 특성상 넓은 거실보다는 침실·원룸용에 맞다.",
@@ -5583,7 +5711,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8438320635&itemId=24406651640&vendorItemId=91421384761&traceid=V0-153-6ef2c7aa7c3d7bc8&requestid=20261223195804978051144817&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8438320635&itemId=24406651640&vendorItemId=91421384761&traceid=V0-153-6ef2c7aa7c3d7bc8&clickBeacon=b84825b0-ff18-11f1-9d2a-fe6e2999e452%7E3&requestid=20261224063506039262811963&token=31850C%7CMIXED&pt=1&slot=1",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/2amhnY",
@@ -5599,7 +5727,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EB%A5%B4%EC%A0%A0+LZHD-P20"
         }
       ],
-      "priceCheckedAt": "2026-12-23 19:58",
+      "priceCheckedAt": "2026-12-24 06:35",
       "imageLocked": true,
       "priceHistory": [
         {
@@ -5655,11 +5783,14 @@
           "from": "89,000원",
           "to": "79,800원",
           "diff": -9200
+        },
+        {
+          "at": "2026-12-24 06:34",
+          "from": "79,800원",
+          "to": "89,000원",
+          "diff": 9200
         }
-      ],
-      "prevCoupangPrice": "89,000원",
-      "priceDropAmount": 9200,
-      "priceDropAt": "2026-12-23 16:31"
+      ]
     },
     {
       "id": "NP-001",
@@ -5672,8 +5803,8 @@
       "releaseDate": "2026-11-28",
       "updatedAt": "2026-12-01",
       "msrp": "169,000원",
-      "coupangPrice": "221,300원",
-      "isRocket": false,
+      "coupangPrice": "78,800원",
+      "isRocket": true,
       "imageUrl": "https://ads-partners.coupang.com/image1/y3bffDb09SbiP7RYywSz2ubydLVBVBlHh6HPwauw5aIoyxKfeao7d6iK6j1EAexKqlf2zalbGbv__q5WiwhNKYFWUXVQ6ZFTzP2gJ5AytpP9uIahs68rleov0wBtvyomVqjM0twQxf1HAHmkpkDA6D5r6_UFzLs0_DWGlZrfDhPZVgR1J5duonLCv43mOS-J9H9X-hR76TV5Bg80Wx4HrcLQtGQ8i-ZrZtejuio-wuzsgobxDCY0ettsLpdCrWImgU-f-bBG9oUpfCCYhjz67mMcA5y1Xgat59pLmBrNSLv9SAuXR4QYVHqsfFXp3yIR0sk5rCas7cPn4I2CqpYrKHe84_wZCSY4WPrJ3qSg2k5jyNlrnOfF4nZxo63FJJg72sBnue98JroY_Ox2qrKSBTPV0LImmcUmGDR_52l0S9Tb1crQm8Oong0J0mgabcOjnWhRSxTRqdjv8nqxgNPaZ-X3aK_gg_pNayRkVMKa8mkFX5M8yDPi4nZIWg3vhqlwfJ-7pzsta9iC2ATMRYAH018a3f8F7ngneiAqhFQFH4qbpPqY",
       "verdict": "10만원대 예산에서 16인치 대화면 IPS와 USB-C 단일 케이블 연결을 동시에 챙긴 가성비 균형형 모델. 전문 색보정이 아니라면 재택·카페 듀얼모니터로 충분하다.",
       "scores": {
@@ -5742,7 +5873,7 @@
       "recommendedFor": "재택근무·엑셀·웹리서치·노트북 투잡으로 10만원대 듀얼모니터가 필요한 분",
       "notRecommendedFor": "인쇄·디자인용 정밀 색보정이나 144Hz FPS 게이밍이 목적인 분",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9491150966&itemId=28267505213&vendorItemId=95550685094&traceid=V0-153-836f6c566c3a31cc&requestid=20261223195807013291938634&token=31850C%7CMIXED&pt=0&slot=7",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8123826238&itemId=26677860397&vendorItemId=93650080128&traceid=V0-153-44f3d930b3bf27a3&clickBeacon=b973d470-ff18-11f1-9216-6c2627a125c9%7E3&requestid=20261224063508005051140423&token=31850C%7CMIXED&pt=1&slot=5",
         "naver": "",
         "official": ""
       },
@@ -5762,7 +5893,7 @@
       "tags": [
         "재택·작업 효율"
       ],
-      "priceCheckedAt": "2026-12-23 19:58",
+      "priceCheckedAt": "2026-12-24 06:35",
       "faqs": [
         [
           "노트북 USB-C 케이블 하나만 연결해도 화면과 전원이 동시에 들어오나요?",
@@ -5784,8 +5915,17 @@
           "from": "139,000원",
           "to": "221,300원",
           "diff": 82300
+        },
+        {
+          "at": "2026-12-24 06:34",
+          "from": "221,300원",
+          "to": "78,800원",
+          "diff": -142500
         }
-      ]
+      ],
+      "prevCoupangPrice": "221,300원",
+      "priceDropAmount": 142500,
+      "priceDropAt": "2026-12-24 06:34"
     },
     {
       "id": "NP-002",
@@ -5863,7 +6003,7 @@
       "recommendedFor": "노트북·스마트폰·이어폰 충전기를 하나로 통합하려는 직장인·여행자",
       "notRecommendedFor": "100W 이상 고출력 게이밍 노트북 메인 어댑터 대용",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8501971941&itemId=24611924547&vendorItemId=93748804168&traceid=V0-153-f69ba702c57f12b4&requestid=20261223195809109090476176&token=31850C%7CMIXED&pt=0&slot=7",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8501971941&itemId=24611924547&vendorItemId=93748804168&traceid=V0-153-f69ba702c57f12b4&requestid=20261224063510029205715034&token=31850C%7CMIXED&pt=0&slot=7",
         "naver": "",
         "official": ""
       },
@@ -5884,7 +6024,7 @@
         "재택·작업 효율",
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-23 19:58",
+      "priceCheckedAt": "2026-12-24 06:35",
       "faqs": [
         [
           "3개 포트를 동시에 꽂으면 최대 65W가 그대로 유지되나요?",
@@ -6390,7 +6530,7 @@
       "recommendedFor": "겨울철 출퇴근·야간 이동·야외 대기가 잦아 양손 보온이 필요한 분",
       "notRecommendedFor": "하루 12시간 이상 충전 없이 초장시간 발열이 필요한 극한 야외 작업",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9192039458&itemId=27040677659&vendorItemId=94009139543&traceid=V0-153-163126df16ed64ad&requestid=20261223195810973082843314&token=31850C%7CMIXED&pt=0&slot=6",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9192039458&itemId=27040677659&vendorItemId=94009139543&traceid=V0-153-163126df16ed64ad&requestid=20261224063512044097875484&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": ""
       },
@@ -6410,7 +6550,7 @@
       "tags": [
         "겨울 방한"
       ],
-      "priceCheckedAt": "2026-12-23 19:58",
+      "priceCheckedAt": "2026-12-24 06:35",
       "faqs": [
         [
           "양쪽 분리했을 때 각각 몇 시간 정도 따뜻한가요?",
