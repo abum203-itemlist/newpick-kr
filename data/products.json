@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-24 16:58"
+    "lastPriceSync": "2026-12-24 17:15"
   },
   "categories": [
     {
@@ -44,7 +44,7 @@
       "msrp": "22,000원",
       "coupangPrice": "19,800원",
       "isRocket": false,
-      "imageUrl": "https://ads-partners.coupang.com/image1/vj2FA1yZOQ1kt033vj8OPb34HQ-uzlqkDojsuRQB1n4TppTm2X78vtNAprtI5Z89jN2eMXwzRaMHE2BbSIwapodkBafCJhxMxYBOdJBYT8oG5meZNy43Uc8kbRsTX-L24tzACnXrN7hHCgET1XwixaVsyMO2_asLmGfeKI_GsT4KoEyyGBEdyFDIUQcyNERsCRn5abXV1_VkPsFvzqLXy7bwBQSCkJIo-2FZ3RmbGsBoRK5dNILCReoXOhIWbLv5sv7N7ibCjtaMluc2AVA1M5OPVtIZlmOsrFHYCzpjiAlL0LQR9QvGh1_E--4OK2PATYIZsyvzdN1NgxcClwd8C50bJA9sEq1LvK4R3l6XlZXnJfIR1akGEpFmdHPiccWlJDXRv9GAuAXQWVhwXpToVTIJI_-uZgWVABG5FTZGEG4e82t7Zz5xFosys8YJHiePghgNY0igrZefxQjLemr4ZglrMrTLaonqJ7tF9ukjYi_oZGXhci1y9izVdUiktnojNITpe-SMpN2WdRCopwbBJotLekHNqpSIwEgqGxAd-AGLhaisOZobbQPjM-N4f8PIt-cg4AUtjcX_cmX9aoqFFUbXlhua1v7odWtqKhBIOSvT9QaMNBONdBcFgZyNX6xMRtIO34zz",
+      "imageUrl": "https://img.hwahae.co.kr/products/2173461/2173461_20251119175732.jpg",
       "verdict": "단점 먼저: 되직한 단백질 크림이라 많이 바르거나 헹굼이 부족하면 머리가 무겁게 가라앉고, 두피에 닿으면 유분감·트러블 후기가 반복된다. 향도 약하지 않아 무향 선호자는 갈린다. 그래도 올리브영 어워즈 2026 헤어케어 1위, 케라틴-PF 30,000ppm 표기로 탈색·펌으로 끝이 상한 모발의 엉킴과 푸석함을 빠르게 눌러주는 쪽으로는 검증이 가장 두꺼운 선택이다",
       "badge": "🔥 올리브영 어워즈 2026 헤어케어 1위",
       "badgeType": "pick",
@@ -132,9 +132,9 @@
         "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8715570363&itemId=27536063989&vendorItemId=95961539383&traceid=V0-153-a8a327ede39d7285&clickBeacon=3ba50f60-ff6c-11f1-b7bf-b3427c15fff9%7E3&requestid=20261224163254658213882169&token=31850C%7CMIXED&pt=1&slot=1",
         "naver": "",
         "official": "",
-        "linkprice": "https://lpweb.kr/click.php?m=11st&a=A100710978&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8346168652",
-        "linkpriceLabel": "11번가",
-        "linkpricePrice": "29,100원",
+        "linkprice": "https://lpweb.kr/click.php?m=wconcept&a=A100710978&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.wconcept.co.kr%2FProduct%2F304471502",
+        "linkpriceLabel": "더블유컨셉코리아",
+        "linkpricePrice": "22,000원",
         "linkpricePriceDate": "12.24"
       },
       "sources": [
@@ -844,7 +844,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261224165846349299141712&token=31850C%7CMIXED&pt=0&slot=9",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261224171608348044574339&token=31850C%7CMIXED&pt=0&slot=9",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/KKniqV",
@@ -867,7 +867,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-24 16:58",
+      "priceCheckedAt": "2026-12-24 17:16",
       "coupangLocked": false
     },
     {
