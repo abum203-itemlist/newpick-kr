@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-26 06:57"
+    "lastPriceSync": "2026-12-26 08:30"
   },
   "categories": [
     {
@@ -126,7 +126,15 @@
       "links": {
         "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9857823927&itemId=29525674846&vendorItemId=96432210330&traceid=V0-153-a634a433177e0785&requestid=20261226063531326015771477&token=31850C%7CMIXED&pt=0&slot=1",
         "naver": "",
-        "official": ""
+        "official": "",
+        "adpick": "https://bitl.bz/d3VLAr",
+        "adpickLabel": "11번가",
+        "adpickPrice": "20,600원",
+        "adpickPriceDate": "12.26",
+        "linkprice": "https://lpweb.kr/click.php?m=lotteon&a=A100710978&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2830527149%3FsitmNo%3DLO2830527149_2830527150%26mall_no%3D1",
+        "linkpriceLabel": "롯데온",
+        "linkpricePrice": "10,080원",
+        "linkpricePriceDate": "12.26"
       },
       "sources": [
         {
@@ -1099,7 +1107,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261226065819064323881513&token=31850C%7CMIXED&pt=0&slot=9",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261226083054168044465605&token=31850C%7CMIXED&pt=0&slot=9",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/KKniqV",
@@ -1122,7 +1130,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-26 06:58",
+      "priceCheckedAt": "2026-12-26 08:30",
       "coupangLocked": false
     },
     {
