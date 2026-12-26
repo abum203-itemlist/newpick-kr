@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-26 17:02"
+    "lastPriceSync": "2026-12-26 17:04"
   },
   "categories": [
     {
@@ -42,7 +42,7 @@
       "releaseDate": "2026-12-26",
       "updatedAt": "2026-12-26",
       "msrp": "23,900원",
-      "coupangPrice": "14800",
+      "coupangPrice": "14,800원",
       "isRocket": true,
       "imageUrl": "https://ads-partners.coupang.com/image1/5Pu_ikLROZyKbhNk5OvRZIKgUjSP2twtgWduWd2NPLJUZdAmiOKUekfjbBuVGvGMihGivCV0sV2BXTh-mt5fFt__qfSMH-h2FwDedfpPuXGs1oj2yyyDYHKEMauCTfiptFMv7SfglqyAjSzmsibJ5kbrjkokERnBzDYnwcJej03vcmm1ONBH9A6tHsIj-7WuzRgzVFqJR3f3BEFcSiJqizut3dYhXHowa2EeG529zUUrLlx_x1J5EwmhqK3F_v6Jsb7Px9HsMvyl8JvUH-UGc6VGM0usu-nwvQc2t46XPS-epbdLhgTKibdirQuj1p0R59Zxy3zgEUtAKB67n4oLJKNrJyMyxzy6UM_g-Sqs8r-kF_6wxNzNJEX0XOARfpi7WdZGHfGevYnTVoH8gDbal77COFPjIZ6RMhH3pDAgzZQeh1uONv5lK38pVGujwVNFhLP5uwsiqSLgvpH1L0Cf2D-tei8I5xMwplEIR-EfdZ54z4n468u9SAQqkc8jj98mCw==",
       "verdict": "완전 차단은 아니고 측정·재단이 번거롭다는 후기가 반복되지만, 창틀 전체를 투명 비닐로 덮어 틈바람과 창가 냉기를 한 번에 줄이는 겨울 방한템이다. 문풍지만으로 부족했던 오래된 창, 창가 자리만 유독 추운 방에 맞는 선택이다",
@@ -1223,7 +1223,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261226170300896145430961&token=31850C%7CMIXED&pt=0&slot=9",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261226170506835129530226&token=31850C%7CMIXED&pt=0&slot=9",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/KKniqV",
@@ -1246,7 +1246,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-26 17:03",
+      "priceCheckedAt": "2026-12-26 17:05",
       "coupangLocked": false
     },
     {
