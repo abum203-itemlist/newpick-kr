@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-27 06:35"
+    "lastPriceSync": "2026-12-27 06:40"
   },
   "categories": [
     {
@@ -128,7 +128,7 @@
         ]
       ],
       "links": {
-        "coupang": "",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9869000540&itemId=29563509156&vendorItemId=96468514161&traceid=V0-153-b4b7cf5cce108913&requestid=20261227063246183274223946&token=31850C%7CMIXED&pt=0&slot=4",
         "naver": "",
         "official": ""
       },
@@ -141,7 +141,8 @@
           "name": "네이버 쇼핑 셀렉스 프로틴 리얼너츠바 슬림베리바 40g 비교 검색",
           "url": "https://search.shopping.naver.com/search/all?query=%EC%85%80%EB%A0%89%EC%8A%A4+%ED%94%84%EB%A1%9C%ED%8B%B4+%EB%A6%AC%EC%96%BC%EB%84%88%EC%B8%A0%EB%B0%94+%EC%8A%AC%EB%A6%BC%EB%B2%A0%EB%A6%AC%EB%B0%94+40g"
         }
-      ]
+      ],
+      "coupangLocked": true
     },
     {
       "id": "NP-052",
@@ -1335,7 +1336,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261227063639986305887073&token=31850C%7CMIXED&pt=0&slot=9",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261227064030026250029232&token=31850C%7CMIXED&pt=0&slot=9",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/KKniqV",
@@ -1358,7 +1359,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-27 06:36",
+      "priceCheckedAt": "2026-12-27 06:40",
       "coupangLocked": false
     },
     {
