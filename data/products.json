@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-26 17:04"
+    "lastPriceSync": "2026-12-26 18:07"
   },
   "categories": [
     {
@@ -1223,7 +1223,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261226170506835129530226&token=31850C%7CMIXED&pt=0&slot=9",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261226180734348044469552&token=31850C%7CMIXED&pt=0&slot=9",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/KKniqV",
@@ -1246,7 +1246,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-26 17:05",
+      "priceCheckedAt": "2026-12-26 18:07",
       "coupangLocked": false
     },
     {
@@ -2834,7 +2834,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=5232824482&itemId=7370642612&vendorItemId=85549311419&traceid=V0-153-3123f95e0e9477bd&clickBeacon=3bdd3940-00d3-11f2-a323-7c8c186ba186%7E3&requestid=20261226112244354305880517&token=31850C%7CMIXED&pt=1&slot=5",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=5232824482&itemId=7370642612&vendorItemId=85549311419&traceid=V0-153-3123f95e0e9477bd&clickBeacon=c8b30470-010b-11f2-820f-39316d6e0991%7E3&requestid=20261226180732472175007202&token=31850C%7CMIXED&pt=1&slot=2",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/xMKYjn",
@@ -2853,7 +2853,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-26 11:22",
+      "priceCheckedAt": "2026-12-26 18:07",
       "priceHistory": [
         {
           "at": "2026-12-19 11:43",
