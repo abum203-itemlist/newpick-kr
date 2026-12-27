@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-28 06:35"
+    "lastPriceSync": "2026-12-28 06:38"
   },
   "categories": [
     {
@@ -129,7 +129,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9842559122&itemId=29482680647&vendorItemId=96390772619&traceid=V0-153-664ef8adf83c9e2a&clickBeacon=6885da90-023d-11f2-b367-466db172885a%7E3&requestid=20261228063517119225904784&token=31850C%7CMIXED&pt=1&slot=2",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9832477828&itemId=29450776172&vendorItemId=96360024318&traceid=V0-153-bb60e28fe0c19ee8&clickBeacon=19767180-023d-11f2-b939-d037778e40a8%7E3&requestid=20261228063304455129928130&token=31850C%7CMIXED&pt=1&slot=3",
         "naver": "",
         "official": ""
       },
@@ -144,7 +144,8 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-28 06:35"
+      "priceCheckedAt": "2026-12-28 06:35",
+      "coupangLocked": true
     },
     {
       "id": "NP-054",
@@ -1570,7 +1571,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261228063606062129928786&token=31850C%7CMIXED&pt=0&slot=9",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261228063910473287321403&token=31850C%7CMIXED&pt=0&slot=9",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/KKniqV",
@@ -1593,7 +1594,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-28 06:36",
+      "priceCheckedAt": "2026-12-28 06:39",
       "coupangLocked": false
     },
     {
