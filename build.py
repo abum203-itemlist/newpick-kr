@@ -997,8 +997,13 @@ def build():
         search_txt = f'#{code3} {code3} {code_int} {p["id"]} {p["title"]} {p["brand"]} {p["modelName"]} {p.get("verdict","")} {tags_str}'.lower()
         hero_attr = ' data-hero="1" style="display:none;"' if p["id"] == feat["id"] else ''
         card_links_html = render_card_links(p)
+        _pnum_s = re.sub(r"[^\d]", "", str(p.get("coupangPrice") or p.get("msrp") or ""))
+        _pnum_v = int(_pnum_s) if _pnum_s else 0
+        _disc_v = discount_pct(p.get("msrp"), p.get("coupangPrice"))
+        _drop_info = recent_price_drop(p)
+        _drop_v = _drop_info[0] if _drop_info else 0
         cards.append(f"""
-        <article class="card"{hero_attr} data-code="{esc(code3)}" data-code-int="{esc(code_int)}" data-url="/p/{esc(p["slug"])}/" data-cat="{esc(p["category"])}" data-tags="{esc(tags_str)}" data-search="{esc(search_txt)}">
+        <article class="card"{hero_attr} data-idx="{idx}" data-price="{_pnum_v}" data-discount="{_disc_v}" data-drop="{_drop_v}" data-code="{esc(code3)}" data-code-int="{esc(code_int)}" data-url="/p/{esc(p["slug"])}/" data-cat="{esc(p["category"])}" data-tags="{esc(tags_str)}" data-search="{esc(search_txt)}">
           <a href="/p/{esc(p["slug"])}/" class="card-thumb">{img_tag}</a>
           <div class="card-body">
             <div class="card-top"><span><span class="num-pill">#{esc(code3)}</span>{esc(c["name"])} · {esc(p["releaseDate"])}</span>{badge_html}</div>
@@ -1016,6 +1021,32 @@ def build():
     feat_num_m = re.search(r"(\d+)", feat["id"])
     feat_code3 = feat_num_m.group(1).zfill(3) if feat_num_m else feat["id"]
 
+    # Main-page price-drop strip (top 3 biggest recent drops)
+    _all_drops = [(recent_price_drop(x), x) for x in products if x["id"] != feat["id"]]
+    _all_drops = [(dr, x) for dr, x in _all_drops if dr]
+    _all_drops.sort(key=lambda t: t[0][0], reverse=True)
+    drop_count_total = sum(1 for x in products if recent_price_drop(x))
+    _drop_strip_cards = []
+    for dr, r in _all_drops[:3]:
+        r_img = f'<img src="{esc(r["imageUrl"])}" alt="{esc(r["modelName"])}" loading="lazy" />' if r.get("imageUrl") else ""
+        _drop_strip_cards.append(f'''
+            <a href="/p/{esc(r["slug"])}/" class="rel-card">
+              <div class="rel-thumb">{r_img}</div>
+              <div class="rel-body">
+                <span style="font-size:11px; color:#15803d; font-weight:700;">▼ {dr[0]:,}원 인하</span>
+                <div class="rel-title">{esc(r["title"])}</div>
+                <div class="rel-price">{esc(r.get("coupangPrice") or r.get("msrp",""))}</div>
+              </div>
+            </a>''')
+    drop_strip_html = f'''
+    <section id="dropStripSec" style="margin:6px 0 22px;">
+      <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:10px; gap:8px;">
+        <h2 style="margin:0; font-size:16px; font-weight:800; letter-spacing:-0.02em;">📉 최근 가격 내려간 신상</h2>
+        <button type="button" class="tag-chip" onclick="toggleQuick('drop')" style="font-size:11.5px; padding:4px 10px;">전체 {drop_count_total}건 보기 →</button>
+      </div>
+      <div class="rel-grid">{"".join(_drop_strip_cards)}</div>
+    </section>''' if _drop_strip_cards else ""
+
     index_body = f"""
     <section class="manifesto">
       <div style="display:flex; align-items:center; gap:14px;">
@@ -1027,7 +1058,7 @@ def build():
       </div>
       <div class="stat-strip">
         <div class="stat-item">{stat_first}</div>
-        <div class="stat-item"><strong>3단계</strong><span>스펙·후기·대안 비교</span></div>
+        <div class="stat-item"><strong style="color:#15803d;">{drop_count_total}건</strong><span>최근 가격 인하</span></div>
         <div class="stat-item"><strong>{esc(last_sync_short)}</strong><span>최근 쿠팡가 확인</span></div>
       </div>
     </section>
@@ -1040,7 +1071,11 @@ def build():
       </div>
     </section>
     <div class="tag-bar">
-      <span style="font-size:12px; color:#71717a; font-weight:600; margin-right:4px;">상황별 찾기:</span>
+      <span style="font-size:12px; color:#71717a; font-weight:600; margin-right:4px;">빠른 보기:</span>
+      <button class="tag-chip quick-chip" data-q="drop" onclick="toggleQuick('drop')">📉 가격 인하만</button>
+      <button class="tag-chip quick-chip" data-q="u30" onclick="toggleQuick('u30')">💸 3만원 이하</button>
+      <button class="tag-chip quick-chip" data-q="disc" onclick="toggleSortDisc()">🔥 할인율 높은순</button>
+      <span style="width:1px; height:14px; background:#e4e4e7; margin:0 4px;"></span>
       {"".join(tag_btns)}
     </div>
 
@@ -1067,6 +1102,7 @@ def build():
       </div>
     </section>
     <div style="font-size:11.5px; color:#a1a1aa; margin:-4px 0 14px;">페이지 내 제휴 링크를 통해 구매 시 소정의 수수료를 제공받을 수 있으며, 판매가는 실시간 변동됩니다.</div>
+    {drop_strip_html}
 
     <section id="grid" class="grid">{"".join(cards)}</section>
     <div id="emptyState" style="display:none; text-align:center; padding:48px 16px; color:#71717a; border:1px dashed #e4e4e7; border-radius:12px; margin-bottom:24px;">
@@ -1077,6 +1113,28 @@ def build():
     <script>
       let activeCat = 'all';
       let activeTag = '';
+      let activeQuick = '';
+      let sortDisc = false;
+      function toggleQuick(mode) {{
+        activeQuick = (activeQuick === mode) ? '' : mode;
+        document.querySelectorAll('.quick-chip[data-q="drop"], .quick-chip[data-q="u30"]').forEach(b => {{
+          b.classList.toggle('active', b.dataset.q === activeQuick);
+        }});
+        applyFilter();
+      }}
+      function toggleSortDisc() {{
+        sortDisc = !sortDisc;
+        const btn = document.querySelector('.quick-chip[data-q="disc"]');
+        if (btn) btn.classList.toggle('active', sortDisc);
+        const grid = document.getElementById('grid');
+        if (!grid) return;
+        const arr = Array.from(grid.querySelectorAll('.card'));
+        arr.sort((a, b) => sortDisc
+          ? (Number(b.dataset.discount || 0) - Number(a.dataset.discount || 0))
+          : (Number(a.dataset.idx || 0) - Number(b.dataset.idx || 0)));
+        arr.forEach(el => grid.appendChild(el));
+        applyFilter();
+      }}
       function setActiveTab(cat) {{
         activeCat = cat;
         document.querySelectorAll('.tab').forEach(b => {{
@@ -1106,14 +1164,25 @@ def build():
         document.getElementById('q').value = '';
         setActiveTab('all');
         setActiveTag('');
+        activeQuick = '';
+        sortDisc = false;
+        document.querySelectorAll('.quick-chip').forEach(b => b.classList.remove('active'));
+        const grid = document.getElementById('grid');
+        if (grid) {{
+          Array.from(grid.querySelectorAll('.card'))
+            .sort((a, b) => Number(a.dataset.idx || 0) - Number(b.dataset.idx || 0))
+            .forEach(el => grid.appendChild(el));
+        }}
         applyFilter();
       }}
       function applyFilter() {{
         const raw = (document.getElementById('q').value || '').trim().toLowerCase();
         const q = raw.replace(/^#/, '');
-        const isDefault = activeCat === 'all' && !activeTag && !q;
+        const isDefault = activeCat === 'all' && !activeTag && !activeQuick && !sortDisc && !q;
         const heroEl = document.getElementById('heroSec');
         if (heroEl) heroEl.style.display = isDefault ? '' : 'none';
+        const dropEl = document.getElementById('dropStripSec');
+        if (dropEl) dropEl.style.display = isDefault ? '' : 'none';
         const isNum = /^\d+$/.test(q);
         let shown = 0;
         document.querySelectorAll('#grid .card').forEach(el => {{
@@ -1123,8 +1192,11 @@ def build():
           }}
           const okCat = activeCat === 'all' || el.dataset.cat === activeCat;
           const okTag = !activeTag || (el.dataset.tags || '').split('|').includes(activeTag);
+          const okQuick = !activeQuick
+            || (activeQuick === 'drop' && Number(el.dataset.drop || 0) > 0)
+            || (activeQuick === 'u30' && Number(el.dataset.price || 0) > 0 && Number(el.dataset.price || 0) <= 30000);
           const okQ = !q || (isNum ? (el.dataset.code === q.padStart(3, '0') || el.dataset.codeInt === String(parseInt(q, 10))) : el.dataset.search.includes(q));
-          const vis = okCat && okTag && okQ;
+          const vis = okCat && okTag && okQuick && okQ;
           el.style.display = vis ? 'flex' : 'none';
           if (vis) shown++;
         }});
