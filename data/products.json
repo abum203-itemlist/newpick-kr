@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-30 06:35"
+    "lastPriceSync": "2026-12-30 08:29"
   },
   "categories": [
     {
@@ -141,7 +141,15 @@
       "links": {
         "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9844548943&itemId=29488885029&vendorItemId=96489041443&traceid=V0-153-c20dfdf34fa82b24&requestid=20261230063537796290994096&token=31850C%7CGM&pt=0&slot=2",
         "naver": "",
-        "official": ""
+        "official": "",
+        "linkprice": "https://lpweb.kr/click.php?m=wconcept&a=A100710978&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.wconcept.co.kr%2FProduct%2F309288133",
+        "linkpriceLabel": "더블유컨셉코리아",
+        "linkpricePrice": "22,960원",
+        "linkpricePriceDate": "12.30",
+        "adpick": "https://bitl.bz/ovzDft",
+        "adpickLabel": "GS SHOP",
+        "adpickPrice": "28,000원",
+        "adpickPriceDate": "12.30"
       },
       "sources": [
         {
@@ -728,7 +736,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=339848192&itemId=18729058240&vendorItemId=85861657656&traceid=V0-153-8bfa0403b2ebeed7&clickBeacon=444521b0-03b2-11f2-a873-3c7a203ad0ab%7E3&requestid=20261230030418580006255573&token=31850C%7CMIXED&pt=1&slot=2",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=339848192&itemId=18729058240&vendorItemId=85861657656&traceid=V0-153-8bfa0403b2ebeed7&clickBeacon=c38a5580-03df-11f2-8e59-d579a5ba24bd%7E3&requestid=20261230082959488307634004&token=31850C%7CMIXED&pt=1&slot=2",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/ug6f7K",
@@ -747,7 +755,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 03:04"
+      "priceCheckedAt": "2026-12-30 08:29"
     },
     {
       "id": "NP-053",
@@ -1075,7 +1083,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9857823927&itemId=29525674846&vendorItemId=96432210330&traceid=V0-153-a634a433177e0785&requestid=20261230030420406140105872&token=31850C%7CMIXED&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9857823927&itemId=29525674846&vendorItemId=96432210330&traceid=V0-153-a634a433177e0785&requestid=20261230083001442295528476&token=31850C%7CMIXED&pt=0&slot=1",
         "naver": "",
         "official": "",
         "adpick": "",
@@ -1098,7 +1106,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 03:04"
+      "priceCheckedAt": "2026-12-30 08:30"
     },
     {
       "id": "NP-050",
@@ -1229,7 +1237,7 @@
       "updatedAt": "2026-12-25",
       "msrp": "249,900원",
       "coupangPrice": "249,900원",
-      "isRocket": false,
+      "isRocket": true,
       "imageUrl": "https://ads-partners.coupang.com/image1/Bj1JZUW8hL4MdGKrBhQhR11Xo7YJF-xDRRu0mUUBkJ-cAJ-Ng2J_55lzlZMUnlDZ7eK99Hn_l8sLUZDClIdIi0WGp5ur4MGxhL-wUX3oEfn_26xSCqd8oj5VViXUjTkDwsN_P50U-zR-OI8FP4-Xtsb8LdespaceWDOdwzO--V-RFhDNqgHsaqV1nAWGC3qtSLW08TriEsC1nIsbpjP8TcR8C33QTyuPkP-wjg0WFWtxBsu82q15OKbrLeg0LxpCpZn3WfSZSrO_JQDYGZdeXQ2-_ezaRLoQXt2VnXD-SsntdehiLLJohq5Q6D8Zc60MR3xyNJHtvOvGL-ginZG8fmL9HJF1RrCmkl7aehgQCB8QID286AR1CkkYYd7w1No4yPMMnlz2QTrqI1VPrkb4PZEeo4nY6ZoGzGmkIMJSthzkICfDdrrypYwnLf8cWFGga21F6GOr3QkjMFWbFqWfgazVm0AMuGHnPGmAPAjicWImFeNcNVIlj_uDLYS7Y9ogYR4opLBPwBCwjVOcXAW0uQYV30l03kI=",
       "verdict": "기본 저음이 과하게 부풀어 중음이 묻힌다는 리뷰가 반복되고, 노캔 켜면 배터리가 최대 30시간으로 전작·하위 모델보다 짧다. 그래도 262g에 마이크 6개와 Thus AI 칩으로 시끄러운 곳 통화 목소리를 또렷하게 보내고, 적응형 노캔 3.0과 LDAC까지 챙긴 2026년 10월 신상 헤드폰이다",
       "badge": "🔥 통화 마이크 6개, 적응형 노캔 3.0 신상",
@@ -1323,7 +1331,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9776958646&itemId=29268216336&vendorItemId=96185567129&traceid=V0-153-98a1e6400c1d2be9&clickBeacon=468af300-03b2-11f2-8115-a06308883a34%7E3&requestid=20261230030422393116408704&token=31850C%7CMIXED&pt=1&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9776958646&itemId=29268216334&vendorItemId=96185567128&traceid=V0-153-98a1e6400c1d2be9&requestid=20261230083003429307634651&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": "",
         "linkprice": "https://lpweb.kr/click.php?m=gmarket&a=A100710978&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4878853804",
@@ -1342,7 +1350,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 03:04",
+      "priceCheckedAt": "2026-12-30 08:30",
       "priceHistory": [
         {
           "at": "2026-12-25 11:37",
@@ -1456,7 +1464,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8715570363&itemId=27536063989&vendorItemId=95961539383&traceid=V0-153-a8a327ede39d7285&clickBeacon=47c2afb0-03b2-11f2-81ba-d516232a2927%7E3&requestid=20261230030424441290993675&token=31850C%7CMIXED&pt=1&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8715570363&itemId=27536063989&vendorItemId=95961539383&traceid=V0-153-a8a327ede39d7285&requestid=20261230083005537220438651&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": "",
         "linkprice": "https://lpweb.kr/click.php?m=wconcept&a=A100710978&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.wconcept.co.kr%2FProduct%2F304471502",
@@ -1475,7 +1483,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 03:04"
+      "priceCheckedAt": "2026-12-30 08:30"
     },
     {
       "id": "NP-047",
@@ -2058,7 +2066,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261230063625643037046731&token=31850C%7CMIXED&pt=0&slot=9",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261230083045335204056537&token=31850C%7CMIXED&pt=0&slot=9",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/KKniqV",
@@ -2081,7 +2089,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 06:36",
+      "priceCheckedAt": "2026-12-30 08:30",
       "coupangLocked": false
     },
     {
@@ -2733,7 +2741,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=7746926863&itemId=932344784&vendorItemId=95822045376&traceid=V0-153-0b49b2713bdd717b&clickBeacon=3b4004e0-03b2-11f2-93eb-a040bbdbc464%7E3&requestid=20261230030403433225906827&token=31850C%7CMIXED&pt=1&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=7746926863&itemId=932344784&vendorItemId=95822045376&traceid=V0-153-0b49b2713bdd717b&clickBeacon=c8509020-03df-11f2-8d24-b1bdb33a69ab%7E3&requestid=20261230083007436049846861&token=31850C%7CMIXED&pt=1&slot=1",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/nfxj96",
@@ -2756,7 +2764,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 03:04",
+      "priceCheckedAt": "2026-12-30 08:30",
       "priceHistory": [
         {
           "at": "2026-12-21 02:47",
@@ -2891,7 +2899,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9824243224&itemId=29424620601&vendorItemId=96334576036&traceid=V0-153-9577ca61563e4b53&requestid=20261230030405336140104007&token=31850C%7CGM&pt=0&slot=5",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9824243224&itemId=29424620601&vendorItemId=96334576036&traceid=V0-153-9577ca61563e4b53&requestid=20261230083009422024447752&token=31850C%7CMIXED&pt=0&slot=10",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/I1LNmR",
@@ -2914,7 +2922,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 03:04"
+      "priceCheckedAt": "2026-12-30 08:30"
     },
     {
       "id": "NP-035",
@@ -3009,7 +3017,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=6685577070&itemId=18973503874&vendorItemId=93963735616&traceid=V0-153-9ed27ef3739d664f&requestid=20261230030407662169764587&token=31850C%7CGM&pt=0&slot=2",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=6685577070&itemId=18973503874&vendorItemId=93963735616&traceid=V0-153-9ed27ef3739d664f&requestid=20261230083011338079897296&token=31850C%7CMIXED&pt=0&slot=7",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/yfURTi",
@@ -3032,7 +3040,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 03:04",
+      "priceCheckedAt": "2026-12-30 08:30",
       "priceHistory": [
         {
           "at": "2026-12-23 19:57",
@@ -3372,7 +3380,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9734718643&itemId=29132418043&vendorItemId=96056382702&traceid=V0-153-9af64ac55af7486d&clickBeacon=3f730030-03b2-11f2-a07d-418ba5d180ff%7E3&requestid=20261230030410474069991230&token=31850C%7CMIXED&pt=1&slot=5",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9734718643&itemId=29132418043&vendorItemId=96056382702&traceid=V0-153-9af64ac55af7486d&clickBeacon=cc596e30-03df-11f2-9f73-eaddf4727c7a%7E3&requestid=20261230083014247145433811&token=31850C%7CMIXED&pt=1&slot=5",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/VH0wDb",
@@ -3395,7 +3403,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 03:04",
+      "priceCheckedAt": "2026-12-30 08:30",
       "priceHistory": [
         {
           "at": "2026-12-26 11:21",
@@ -3554,7 +3562,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9796436408&itemId=29333157146&vendorItemId=96247150341&traceid=V0-153-3744b980e29826ff&requestid=20261230030412703290992004&token=31850C%7CGM&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9796436408&itemId=29333157146&vendorItemId=96247150341&traceid=V0-153-3744b980e29826ff&requestid=20261230083016119006254722&token=31850C%7CGM&pt=0&slot=1",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/PkkpWf",
@@ -3577,7 +3585,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 03:04",
+      "priceCheckedAt": "2026-12-30 08:30",
       "priceHistory": [
         {
           "at": "2026-12-19 00:47",
@@ -3876,7 +3884,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9776982284&itemId=29268293499&vendorItemId=96185638564&traceid=V0-153-a5db2f2b8ab3248f&clickBeacon=41e0a4d0-03b2-11f2-ab63-593459621783%7E3&requestid=20261230030414540290992315&token=31850C%7CMIXED&pt=1&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9776982284&itemId=29268293499&vendorItemId=96185638564&traceid=V0-153-a5db2f2b8ab3248f&clickBeacon=ce9d43b0-03df-11f2-9ec7-50b0aaa9c30c%7E3&requestid=20261230083018022154532837&token=31850C%7CMIXED&pt=1&slot=1",
         "naver": "https://naver.me/5jXSD3j5",
         "official": "",
         "naverPrice": "189,900원",
@@ -3901,7 +3909,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 03:04",
+      "priceCheckedAt": "2026-12-30 08:30",
       "priceHistory": [
         {
           "at": "2026-12-24 16:32",
@@ -4060,7 +4068,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9422484416&itemId=28283135421&vendorItemId=96042025754&traceid=V0-153-eca0130369c1a4b0&clickBeacon=4b661530-03b2-11f2-a922-74ee66716b04%7E3&requestid=20261230030430538035775764&token=31850C%7CMIXED&pt=1&slot=2",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9422484416&itemId=28283135421&vendorItemId=96042025754&traceid=V0-153-eca0130369c1a4b0&clickBeacon=cfc17860-03df-11f2-bdf6-d3b5951821c1%7E3&requestid=20261230083019912147507672&token=31850C%7CMIXED&pt=1&slot=2",
         "naver": "https://naver.me/xB7xuJ97",
         "official": "",
         "adpick": "https://bitl.bz/a1R4gt",
@@ -4085,7 +4093,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 03:04",
+      "priceCheckedAt": "2026-12-30 08:30",
       "priceHistory": [
         {
           "at": "2026-12-25 02:46",
@@ -4246,7 +4254,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9803136696&itemId=29355389685&vendorItemId=96268362752&traceid=V0-153-e735da0910078b96&clickBeacon=4c901640-03b2-11f2-bbed-1fcc78ff32ba%7E3&requestid=20261230030432491169767819&token=31850C%7CMIXED&pt=1&slot=2",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9803136696&itemId=29355389685&vendorItemId=96268362752&traceid=V0-153-e735da0910078b96&requestid=20261230083021797079899165&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": ""
       },
@@ -4261,7 +4269,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 03:04"
+      "priceCheckedAt": "2026-12-30 08:30"
     },
     {
       "id": "NP-027",
@@ -4364,7 +4372,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8369854157&itemId=24510718529&vendorItemId=91203569935&traceid=V0-153-7334e064e11c69a9&clickBeacon=4da5a4f0-03b2-11f2-b1aa-17be930b268b%7E3&requestid=20261230030434296122768415&token=31850C%7CMIXED&pt=1&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8369854157&itemId=24510718529&vendorItemId=91203569935&traceid=V0-153-7334e064e11c69a9&clickBeacon=d219c040-03df-11f2-a3bd-260a84bd2043%7E3&requestid=20261230083023851265737530&token=31850C%7CMIXED&pt=1&slot=1",
         "naver": "https://naver.me/GvWCW53d",
         "official": "",
         "adpick": "https://bitl.bz/3WLIMO",
@@ -4385,7 +4393,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 03:04",
+      "priceCheckedAt": "2026-12-30 08:30",
       "priceHistory": [
         {
           "at": "2026-12-19 23:42",
@@ -4514,7 +4522,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9737262376&itemId=29141647520&vendorItemId=96065212949&traceid=V0-153-71f4278c2bfa8f2d&requestid=20261230030436559140108001&token=31850C%7CMIXED&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9737262376&itemId=29141647520&vendorItemId=96065212949&traceid=V0-153-71f4278c2bfa8f2d&requestid=20261230083025857035771136&token=31850C%7CMIXED&pt=0&slot=1",
         "naver": "https://naver.me/GJZfXlsC",
         "official": "",
         "adpick": "https://bitl.bz/aiTmZu",
@@ -4533,7 +4541,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 03:04",
+      "priceCheckedAt": "2026-12-30 08:30",
       "priceHistory": [
         {
           "at": "2026-12-22 08:36",
@@ -5274,7 +5282,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9769527942&itemId=29241766829&vendorItemId=96160249572&traceid=V0-153-ed9880fddd5da4fc&requestid=20261230030438429310334684&token=31850C%7CGM&pt=0&slot=5",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9769527942&itemId=29241766829&vendorItemId=96160249572&traceid=V0-153-ed9880fddd5da4fc&requestid=20261230083027743204053677&token=31850C%7CMIXED&pt=0&slot=10",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/wXUMXs",
@@ -5291,7 +5299,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 03:04",
+      "priceCheckedAt": "2026-12-30 08:30",
       "priceHistory": [
         {
           "at": "2026-12-26 01:52",
@@ -5369,7 +5377,7 @@
       "releaseDate": "2026-12-11",
       "updatedAt": "2026-12-12",
       "msrp": "188,000원",
-      "coupangPrice": "167,800원",
+      "coupangPrice": "164,800원",
       "isRocket": true,
       "imageUrl": "https://i02.appmifile.com/731_operatorx_operatorx_xm/07/09/2026/b433f151a719a3cfb0b1257e7f8c7f6c.png",
       "verdict": "귀를 막지 않고 주변 소리를 들으면서 듣는 오픈형 클립 이어폰. 한쪽 5.5g 초경량과 케이스 포함 최대 38시간 배터리가 강점이지만, 노이즈 캔슬링이 없고 오픈형치고 정가가 비싸 구매 전 공식몰 혜택과 가격 비교가 필요하다",
@@ -5474,7 +5482,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9846710788&itemId=29495408824&vendorItemId=96403067977&traceid=V0-153-d76a1d995edd7b50&requestid=20261230030440252315994620&token=31850C%7CGM&pt=0&slot=7",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9846710788&itemId=29495408824&vendorItemId=96403067977&traceid=V0-153-d76a1d995edd7b50&requestid=20261230083029914178994437&token=31850C%7CGM&pt=0&slot=7",
         "naver": "",
         "official": "https://www.mi.com/kr/product/xiaomi-clip/",
         "adpick": "https://bitl.bz/87V8W5",
@@ -5493,18 +5501,24 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 03:04",
+      "priceCheckedAt": "2026-12-30 08:30",
       "priceHistory": [
         {
           "at": "2026-12-22 06:34",
           "from": "168,000원",
           "to": "167,800원",
           "diff": -200
+        },
+        {
+          "at": "2026-12-30 08:29",
+          "from": "167,800원",
+          "to": "164,800원",
+          "diff": -3000
         }
       ],
-      "prevCoupangPrice": "168,000원",
-      "priceDropAmount": 200,
-      "priceDropAt": "2026-12-22 06:34"
+      "prevCoupangPrice": "167,800원",
+      "priceDropAmount": 3000,
+      "priceDropAt": "2026-12-30 08:29"
     },
     {
       "id": "NP-019",
@@ -5621,7 +5635,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9752220950&itemId=29201522785&vendorItemId=96155157020&traceid=V0-153-0b139a42ccd04f40&clickBeacon=52680f00-03b2-11f2-ba67-d516e8e80e37%7E3&requestid=20261230030442286204055683&token=31850C%7CMIXED&pt=1&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9752220950&itemId=29201522785&vendorItemId=96155157020&traceid=V0-153-0b139a42ccd04f40&clickBeacon=d6e81130-03df-11f2-9f17-f430168728f8%7E3&requestid=20261230083031880049840974&token=31850C%7CMIXED&pt=1&slot=1",
         "naver": "",
         "official": "https://lottemartzetta.com/products/OS8802259037330/details"
       },
@@ -5636,7 +5650,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 03:04",
+      "priceCheckedAt": "2026-12-30 08:30",
       "priceHistory": [
         {
           "at": "2026-12-19 23:42",
@@ -5784,7 +5798,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9816326400&itemId=29399573631&vendorItemId=96310433993&traceid=V0-153-17f685a543569672&requestid=20261230030444525024440948&token=31850C%7CGM&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9816326400&itemId=29399573631&vendorItemId=96310433993&traceid=V0-153-17f685a543569672&requestid=20261230083033819204054707&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/clTwqb",
@@ -5803,7 +5817,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 03:04",
+      "priceCheckedAt": "2026-12-30 08:30",
       "priceHistory": [
         {
           "at": "2026-12-19 06:33",
@@ -7099,7 +7113,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9775790316&itemId=29263947405&vendorItemId=96181576106&traceid=V0-153-8f242dcaec2ae39f&requestid=20261230030446659145437176&token=31850C%7CGM&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9775790316&itemId=29263947405&vendorItemId=96181576106&traceid=V0-153-8f242dcaec2ae39f&requestid=20261230083035692307630116&token=31850C%7CGM&pt=0&slot=1",
         "naver": "https://naver.me/539r1fwv",
         "official": "",
         "adpick": "https://bitl.bz/rmcQ1P",
@@ -7118,7 +7132,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 03:04",
+      "priceCheckedAt": "2026-12-30 08:30",
       "priceHistory": [
         {
           "at": "2026-12-24 12:17",
@@ -7193,7 +7207,7 @@
       "releaseDate": "2026-10-20",
       "updatedAt": "2026-12-03",
       "msrp": "169,000원",
-      "coupangPrice": "124,000원",
+      "coupangPrice": "238,000원",
       "isRocket": true,
       "imageUrl": "https://ads-partners.coupang.com/image1/KLlyyMdX0P80of1xKAG-ebik4eXcqq2UhAbV6h0AhWXZM49N2x_ML9DAznL5lO6QR7e3bPoNT8mt0GUx-vJbzHpem1_TMdPKmxwNx70QwMNzrw9gBn2WR8fqrdd-vVRYBh9Fjil-vgVL3ZiOUEhQZysgTTKYCP7QKGdCzBoAK_SlkhGNYUh_aVnqVWMGOLSPNl8kXgPF3AwZYaqNhQULpbl6bMbyVc6eBlYwQeg7TPHQfTWVa94c8vAogC2gv-5JOeoFrVOg6AUXxc4qeVK9y-8PrFPZaL-Ol2oSr4JToimcjWJtP8-8AVfyGxCXGdUFVU4pw_Zh0wdRHeFluQ2Wju8QxttaWt3ErZAg2JzREwSbZa7OmJhxI5RYjROQo9K9h8Nlywpt6vVXgc9zEUPfx38EtWCYHS6a87xc_cMkAZthUaMoPvngne_r9p8fE6PVu7Iray96nvKUlQOv0o-spyI5XeNPP_KXIJcWMDeFEJSlUH-b7HWUjmyCSlyKa6soprsjm6NJMepzx54W38_0M5WxngCOb17wdWewjXRiULxLRw==",
       "verdict": "10초 만에 열기가 올라오는 12인치 반사판 구조와 280W/600W 저전력 2단 조절이 강점. 다리 분리로 탁상·스탠드 겸용이 가능해 원룸·책상 발밑·캠핑 보조난방에 최적화됐지만, 넓은 방 전체 난방 대용으로는 출력이 부족하다.",
@@ -7276,7 +7290,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9447714728&itemId=26947833674&vendorItemId=94216139857&traceid=V0-153-837ef115c557d3bc&requestid=20261230030449718024441645&token=31850C%7CMIXED&pt=0&slot=8",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9081008166&itemId=29145864222&vendorItemId=91555800566&traceid=V0-153-75050d9fe043a456&clickBeacon=da546120-03df-11f2-8513-e436ba33a3e1%7E3&requestid=20261230083037684295636744&token=31850C%7CMIXED&pt=1&slot=3",
         "naver": "",
         "official": ""
       },
@@ -7290,7 +7304,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EC%8B%A0%EC%9D%BC+SEH-H800V"
         }
       ],
-      "priceCheckedAt": "2026-12-30 03:04",
+      "priceCheckedAt": "2026-12-30 08:30",
       "imageLocked": true,
       "priceHistory": [
         {
@@ -7304,11 +7318,14 @@
           "from": "238,000원",
           "to": "124,000원",
           "diff": -114000
+        },
+        {
+          "at": "2026-12-30 08:29",
+          "from": "124,000원",
+          "to": "238,000원",
+          "diff": 114000
         }
-      ],
-      "prevCoupangPrice": "238,000원",
-      "priceDropAmount": 114000,
-      "priceDropAt": "2026-12-30 03:03"
+      ]
     },
     {
       "id": "NP-008",
@@ -7404,7 +7421,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8438320635&itemId=24406651640&vendorItemId=91421384761&traceid=V0-153-6ef2c7aa7c3d7bc8&clickBeacon=57e823c0-03b2-11f2-946d-ae1dee7241cd%7E3&requestid=20261230030451532169760364&token=31850C%7CMIXED&pt=1&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8438320635&itemId=24406651640&vendorItemId=91421384761&traceid=V0-153-6ef2c7aa7c3d7bc8&clickBeacon=db786ec0-03df-11f2-a979-4be8fd95a1c7%7E3&requestid=20261230083039567140101696&token=31850C%7CMIXED&pt=1&slot=1",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/2amhnY",
@@ -7420,7 +7437,7 @@
           "url": "https://search.shopping.naver.com/search/all?query=%EB%A5%B4%EC%A0%A0+LZHD-P20"
         }
       ],
-      "priceCheckedAt": "2026-12-30 03:04",
+      "priceCheckedAt": "2026-12-30 08:30",
       "imageLocked": true,
       "priceHistory": [
         {
@@ -7566,7 +7583,7 @@
       "recommendedFor": "재택근무·엑셀·웹리서치·노트북 투잡으로 10만원대 듀얼모니터가 필요한 분",
       "notRecommendedFor": "인쇄·디자인용 정밀 색보정이나 144Hz FPS 게이밍이 목적인 분",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8238773437&itemId=23711594437&vendorItemId=96026893751&traceid=V0-153-8d080851425f813c&requestid=20261230030453488178997678&token=31850C%7CGM&pt=0&slot=1",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8238773437&itemId=23711594437&vendorItemId=96026893751&traceid=V0-153-8d080851425f813c&requestid=20261230083041463154536770&token=31850C%7CMIXED&pt=0&slot=6",
         "naver": "",
         "official": ""
       },
@@ -7586,7 +7603,7 @@
       "tags": [
         "재택·작업 효율"
       ],
-      "priceCheckedAt": "2026-12-30 03:04",
+      "priceCheckedAt": "2026-12-30 08:30",
       "faqs": [
         [
           "노트북 USB-C 케이블 하나만 연결해도 화면과 전원이 동시에 들어오나요?",
@@ -7732,7 +7749,7 @@
       "recommendedFor": "노트북·스마트폰·이어폰 충전기를 하나로 통합하려는 직장인·여행자",
       "notRecommendedFor": "100W 이상 고출력 게이밍 노트북 메인 어댑터 대용",
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8501971941&itemId=24611924547&vendorItemId=93748804168&traceid=V0-153-f69ba702c57f12b4&requestid=20261230030455428122761319&token=31850C%7CGM&pt=0&slot=2",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8501971941&itemId=24611924547&vendorItemId=93748804168&traceid=V0-153-f69ba702c57f12b4&requestid=20261230083043426265730675&token=31850C%7CMIXED&pt=0&slot=7",
         "naver": "",
         "official": ""
       },
@@ -7753,7 +7770,7 @@
         "재택·작업 효율",
         "1인 가구 필수"
       ],
-      "priceCheckedAt": "2026-12-30 03:04",
+      "priceCheckedAt": "2026-12-30 08:30",
       "faqs": [
         [
           "3개 포트를 동시에 꽂으면 최대 65W가 그대로 유지되나요?",
