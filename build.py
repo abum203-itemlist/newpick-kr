@@ -1072,9 +1072,9 @@ def build():
     </section>
     <div class="tag-bar">
       <span style="font-size:12px; color:#71717a; font-weight:600; margin-right:4px;">빠른 보기:</span>
-      <button class="tag-chip quick-chip" data-q="drop" onclick="toggleQuick('drop')">📉 가격 인하만</button>
-      <button class="tag-chip quick-chip" data-q="u30" onclick="toggleQuick('u30')">💸 3만원 이하</button>
-      <button class="tag-chip quick-chip" data-q="disc" onclick="toggleSortDisc()">🔥 할인율 높은순</button>
+      <label class="tag-chip quick-chip" data-q="drop" style="cursor:pointer; display:inline-flex; align-items:center; gap:5px;"><input type="checkbox" id="chkDrop" onchange="syncQuickChecks()" style="margin:0; accent-color:#18181b; cursor:pointer;" />📉 가격 인하만</label>
+      <label class="tag-chip quick-chip" data-q="u30" style="cursor:pointer; display:inline-flex; align-items:center; gap:5px;"><input type="checkbox" id="chkU30" onchange="syncQuickChecks()" style="margin:0; accent-color:#18181b; cursor:pointer;" />💸 3만원 이하</label>
+      <label class="tag-chip quick-chip" data-q="disc" style="cursor:pointer; display:inline-flex; align-items:center; gap:5px;"><input type="checkbox" id="chkDisc" onchange="toggleSortDisc(this.checked)" style="margin:0; accent-color:#18181b; cursor:pointer;" />🔥 할인율 높은순</label>
       <span style="width:1px; height:14px; background:#e4e4e7; margin:0 4px;"></span>
       {"".join(tag_btns)}
     </div>
@@ -1113,17 +1113,27 @@ def build():
     <script>
       let activeCat = 'all';
       let activeTag = '';
-      let activeQuick = '';
+      let chkDropOn = false;
+      let chkU30On = false;
       let sortDisc = false;
       function toggleQuick(mode) {{
-        activeQuick = (activeQuick === mode) ? '' : mode;
-        document.querySelectorAll('.quick-chip[data-q="drop"], .quick-chip[data-q="u30"]').forEach(b => {{
-          b.classList.toggle('active', b.dataset.q === activeQuick);
-        }});
+        const id = mode === 'drop' ? 'chkDrop' : 'chkU30';
+        const cb = document.getElementById(id);
+        if (cb) {{ cb.checked = !cb.checked; syncQuickChecks(); }}
+      }}
+      function syncQuickChecks() {{
+        chkDropOn = !!(document.getElementById('chkDrop') && document.getElementById('chkDrop').checked);
+        chkU30On = !!(document.getElementById('chkU30') && document.getElementById('chkU30').checked);
+        const ld = document.querySelector('.quick-chip[data-q="drop"]');
+        const lu = document.querySelector('.quick-chip[data-q="u30"]');
+        if (ld) ld.classList.toggle('active', chkDropOn);
+        if (lu) lu.classList.toggle('active', chkU30On);
         applyFilter();
       }}
-      function toggleSortDisc() {{
-        sortDisc = !sortDisc;
+      function toggleSortDisc(forceVal) {{
+        sortDisc = (typeof forceVal === 'boolean') ? forceVal : !sortDisc;
+        const cb = document.getElementById('chkDisc');
+        if (cb && cb.checked !== sortDisc) cb.checked = sortDisc;
         const btn = document.querySelector('.quick-chip[data-q="disc"]');
         if (btn) btn.classList.toggle('active', sortDisc);
         const grid = document.getElementById('grid');
@@ -1164,8 +1174,10 @@ def build():
         document.getElementById('q').value = '';
         setActiveTab('all');
         setActiveTag('');
-        activeQuick = '';
+        chkDropOn = false;
+        chkU30On = false;
         sortDisc = false;
+        ['chkDrop', 'chkU30', 'chkDisc'].forEach(id => {{ const cb = document.getElementById(id); if (cb) cb.checked = false; }});
         document.querySelectorAll('.quick-chip').forEach(b => b.classList.remove('active'));
         const grid = document.getElementById('grid');
         if (grid) {{
@@ -1178,7 +1190,7 @@ def build():
       function applyFilter() {{
         const raw = (document.getElementById('q').value || '').trim().toLowerCase();
         const q = raw.replace(/^#/, '');
-        const isDefault = activeCat === 'all' && !activeTag && !activeQuick && !sortDisc && !q;
+        const isDefault = activeCat === 'all' && !activeTag && !chkDropOn && !chkU30On && !sortDisc && !q;
         const heroEl = document.getElementById('heroSec');
         if (heroEl) heroEl.style.display = isDefault ? '' : 'none';
         const dropEl = document.getElementById('dropStripSec');
@@ -1192,9 +1204,8 @@ def build():
           }}
           const okCat = activeCat === 'all' || el.dataset.cat === activeCat;
           const okTag = !activeTag || (el.dataset.tags || '').split('|').includes(activeTag);
-          const okQuick = !activeQuick
-            || (activeQuick === 'drop' && Number(el.dataset.drop || 0) > 0)
-            || (activeQuick === 'u30' && Number(el.dataset.price || 0) > 0 && Number(el.dataset.price || 0) <= 30000);
+          const okQuick = (!chkDropOn || Number(el.dataset.drop || 0) > 0)
+            && (!chkU30On || (Number(el.dataset.price || 0) > 0 && Number(el.dataset.price || 0) <= 30000));
           const okQ = !q || (isNum ? (el.dataset.code === q.padStart(3, '0') || el.dataset.codeInt === String(parseInt(q, 10))) : el.dataset.search.includes(q));
           const vis = okCat && okTag && okQuick && okQ;
           el.style.display = vis ? 'flex' : 'none';
