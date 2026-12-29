@@ -1003,7 +1003,7 @@ def build():
         sig = compute_buy_signal(p)
         b_type = p.get("badgeType", "pick")
         b_cls = "vp-strong" if b_type == "strong" else ("vp-cond" if b_type == "cond" else "vp-pick")
-        badge_html = f'<span class="verdict-pill {b_cls}">{esc(p.get("badge", "검증 완료"))} · {sig["pct"]}%</span>'
+        badge_html = f'<span class="verdict-pill {b_cls}">{esc(p.get("badge", "검증 완료"))}</span>'
         caution_html = f'<div class="caution-hook">{esc(p["cautionHook"])}</div>' if p.get("cautionHook") else ""
         tags_str = "|".join(p.get("tags", []))
         num_m = re.search(r"(\d+)", p["id"])
