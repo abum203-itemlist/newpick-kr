@@ -893,7 +893,7 @@ def layout(site, title, desc, body_html, canonical_path="/", ld_json=None, body_
   <meta name="google-site-verification" content="Jf1EddXbU1SasXWr0PgY8LExEmYtsbLtgVSDlVWWygU" />
   <meta name="naver-site-verification" content="b598a7a58fd88c54d1255d2460d2e2f1af23650e" />
   <script>(function(){{try{{if(navigator.webdriver||localStorage.getItem('sk_ignore')==='1'){{var ob=navigator.sendBeacon&&navigator.sendBeacon.bind(navigator);if(ob)navigator.sendBeacon=function(u,d){{return String(u).indexOf('cloudflareinsights')!==-1?true:ob(u,d);}};var of=window.fetch;if(of)window.fetch=function(u,o){{return String(u&&u.url||u).indexOf('cloudflareinsights')!==-1?Promise.resolve(new Response('',{{status:204}})):of.apply(this,arguments);}};document.addEventListener('DOMContentLoaded',function(){{document.querySelectorAll('script[src*="cloudflareinsights"]').forEach(function(s){{s.remove();}});}});}}}}catch(e){{}}}})();</script>
-  <script>(function(){{try{{if(/[?&](bot|sk_ignore)=1/.test(location.search)){{try{{localStorage.setItem('sk_ignore','1');}}catch(e){{}}return;}}if(navigator.webdriver||/HeadlessChrome|PhantomJS|Puppeteer|Playwright/i.test(navigator.userAgent||'')||localStorage.getItem('sk_ignore')==='1'||location.pathname.indexOf('/admin')===0)return;window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}window.gtag=gtag;gtag('js',new Date());gtag('config','G-3MNLPHVXXV');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-3MNLPHVXXV';document.head.appendChild(s);}}catch(e){{}}}})();</script>
+  <script>(function(){{try{{if(/[?&](bot|sk_ignore)=1/.test(location.search)){{try{{localStorage.setItem('sk_ignore','1');}}catch(e){{}}return;}}if(navigator.webdriver||/HeadlessChrome|PhantomJS|Puppeteer|Playwright/i.test(navigator.userAgent||'')||localStorage.getItem('sk_ignore')==='1'||location.pathname.indexOf('/admin')===0)return;window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}window.gtag=gtag;gtag('js',new Date());gtag('config','G-3MNLPHVXXV');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-3MNLPHVXXV';document.head.appendChild(s);document.addEventListener('click',function(ev){{var a=ev.target&&ev.target.closest?ev.target.closest('a[rel~="sponsored"]'):null;if(!a||!a.href)return;var h='';try{{h=new URL(a.href).hostname;}}catch(e){{}}gtag('event','affiliate_click',{{link_host:h,link_url:a.href,page_path:location.pathname,link_text:(a.textContent||'').trim().slice(0,40)}});}},true);}}catch(e){{}}}})();</script>
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <style>{CSS}</style>
   {ld_tag}
@@ -1365,6 +1365,26 @@ def build():
         related_html = f'''
         <h2 class="sec-h">함께 비교해 본 검증 신제품</h2>
         <div class="rel-grid">{"".join(rel_cards)}</div>''' if rel_cards else ""
+        # 3-2. Recent price-drop recommendations (reuse exact .rel-grid CSS)
+        drop_cands = [(recent_price_drop(x), x) for x in others if x["id"] not in {r["id"] for r in others[:3]}]
+        drop_cands = [(dr, x) for dr, x in drop_cands if dr]
+        drop_cands.sort(key=lambda t: t[0][0], reverse=True)
+        drop_cards = []
+        for dr, r in drop_cands[:3]:
+            r_img = f'<img src="{esc(r["imageUrl"])}" alt="{esc(r["modelName"])}" loading="lazy" />' if r.get("imageUrl") else ""
+            drop_cards.append(f'''
+            <a href="/p/{esc(r["slug"])}/" class="rel-card">
+              <div class="rel-thumb">{r_img}</div>
+              <div class="rel-body">
+                <span style="font-size:11px; color:#15803d; font-weight:700;">▼ {dr[0]:,}원 인하</span>
+                <div class="rel-title">{esc(r["title"])}</div>
+                <div class="rel-price">{esc(r.get("coupangPrice") or r.get("msrp",""))}</div>
+              </div>
+            </a>''')
+        if drop_cards:
+            related_html += f'''
+        <h2 class="sec-h">📉 최근 가격 내려간 신상</h2>
+        <div class="rel-grid">{"".join(drop_cards)}</div>'''
 
         back_bar_top = '<div class="back-row"><button type="button" class="back-btn" onclick="if(history.length>1&&document.referrer){history.back()}else{location.href=\'/\'}">← 뒤로가기</button><a href="/" class="back-btn">전체 리뷰 목록</a></div>'
         back_bar_bottom = '<div class="back-row back-row-bottom"><button type="button" class="back-btn" onclick="if(history.length>1&&document.referrer){history.back()}else{location.href=\'/\'}">← 뒤로가기</button><a href="/" class="back-btn">전체 리뷰 목록 →</a></div>'
@@ -1683,7 +1703,7 @@ ADMIN_TEMPLATE = """<!DOCTYPE html>
   <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;">
     <div>
       <h1>신상콕 관리자</h1>
-      <p class="sub" style="margin-bottom:0;">방문자 통계 (Cloudflare Web Analytics) · 이 페이지는 검색에 노출되지 않아요</p>
+      <p class="sub" style="margin-bottom:0;">방문자 통계 (GA4 실제 방문 기준) · 이 페이지는 검색에 노출되지 않아요</p>
     </div>
     <a href="/" style="display:inline-block; padding:9px 14px; border-radius:8px; background:#fff; border:1px solid #d4d4d8; color:#18181b; text-decoration:none; font-size:13px; font-weight:700;">← 신상콕 홈으로</a>
   </div>
