@@ -317,22 +317,30 @@ nav a:hover { color: var(--ink); }
   margin: 0 0 8px;
   font-weight: 700;
   letter-spacing: -0.02em;
-}
-.card-desc {
-  font-size: 13px;
-  color: var(--muted);
-  margin: 0 0 16px;
+  word-break: keep-all;
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
-  flex: 1;
+  min-height: 2.9em;
+}
+.card-desc {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+  margin: 0 0 14px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  max-height: 3em;
 }
 .card-foot {
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
   gap: 8px;
+  margin-top: auto;
   padding-top: 12px;
   border-top: 1px solid #f4f4f5;
   font-size: 14px;
