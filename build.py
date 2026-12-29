@@ -1114,6 +1114,10 @@ def build():
     </section>
     <div style="font-size:11.5px; color:#a1a1aa; margin:-4px 0 14px;">페이지 내 제휴 링크를 통해 구매 시 소정의 수수료를 제공받을 수 있으며, 판매가는 실시간 변동됩니다.</div>
     {drop_strip_html}
+    <div id="filterBanner" style="display:none; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin:4px 0 14px; padding:10px 14px; background:#f4f4f5; border:1px solid #e4e4e7; border-radius:10px;">
+      <span id="filterBannerText" style="font-size:13px; font-weight:700; color:#18181b;"></span>
+      <button type="button" onclick="resetFilters()" class="btn-outline" style="cursor:pointer; padding:6px 12px; font-size:12.5px; background:#fff;">← 전체 화면으로 돌아가기</button>
+    </div>
 
     <section id="grid" class="grid">{"".join(cards)}</section>
     <div id="emptyState" style="display:none; text-align:center; padding:48px 16px; color:#71717a; border:1px dashed #e4e4e7; border-radius:12px; margin-bottom:24px;">
@@ -1171,6 +1175,10 @@ def build():
         }});
       }}
       function filterCat(cat, btn) {{
+        if (cat === 'all') {{
+          resetFilters();
+          return;
+        }}
         setActiveTab(cat);
         if (activeTag) setActiveTag('');
         applyFilter();
@@ -1224,6 +1232,26 @@ def build():
         }});
         const emptyEl = document.getElementById('emptyState');
         if (emptyEl) emptyEl.style.display = shown === 0 ? 'block' : 'none';
+        const fb = document.getElementById('filterBanner');
+        const fbt = document.getElementById('filterBannerText');
+        if (fb && fbt) {{
+          if (isDefault) {{
+            fb.style.display = 'none';
+          }} else {{
+            const parts = [];
+            if (activeCat !== 'all') {{
+              const tabBtn = document.querySelector('.tab.active');
+              if (tabBtn) parts.push(tabBtn.textContent.trim());
+            }}
+            if (activeTag) parts.push('#' + activeTag);
+            if (chkDropOn) parts.push('📉 가격 인하만');
+            if (chkU30On) parts.push('💸 3만원 이하');
+            if (sortDisc) parts.push('🔥 할인율 높은순');
+            if (q) parts.push('검색: "' + raw + '"');
+            fbt.textContent = (parts.length ? parts.join(' · ') + ' — ' : '') + shown + '건 표시 중';
+            fb.style.display = 'flex';
+          }}
+        }}
       }}
       function openExactMatch() {{
         const visible = Array.from(document.querySelectorAll('#grid .card')).filter(el => el.style.display !== 'none');
