@@ -3,6 +3,7 @@ import json
 import os
 import re
 import shutil
+import urllib.parse
 from datetime import datetime
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -291,6 +292,7 @@ nav a:hover { color: var(--ink); }
 }
 .card:hover { border-color: #a1a1aa; transform: translateY(-2px); }
 .card-thumb {
+  position: relative;
   height: 200px;
   background: #fff;
   border-bottom: 1px solid var(--line);
@@ -298,6 +300,19 @@ nav a:hover { color: var(--ink); }
   align-items: center;
   justify-content: center;
   padding: 16px;
+}
+.thumb-corner-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: #dc2626;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.4;
 }
 .card-thumb img { max-width: 100%; max-height: 100%; object-fit: contain; }
 .card-body { padding: 18px; display: flex; flex-direction: column; flex: 1; }
@@ -389,8 +404,8 @@ nav a:hover { color: var(--ink); }
 .price-block { display: flex; flex-direction: column; gap: 2px; }
 .price-line { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
 .price-msrp { font-size: 12px; color: #a1a1aa; text-decoration: line-through; font-weight: 500; }
-.price-now { font-size: 15px; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; }
-.price-now.hero-lg { font-size: 20px; }
+.price-now { font-size: 19px; font-weight: 800; color: var(--ink); letter-spacing: -0.03em; }
+.price-now.hero-lg { font-size: 22px; }
 .discount-pill {
   display: inline-block;
   font-size: 11px;
@@ -687,7 +702,8 @@ footer {
   .search-box { width: 100%; padding: 9px 14px; }
   .search-box input { font-size: 16px; }
   .grid, .rel-grid { grid-template-columns: 1fr; gap: 14px; }
-  .card-thumb { height: 180px; }
+  .card-thumb { height: 160px; padding: 12px; }
+  .drop-nav-btn { width: 36px !important; height: 36px !important; font-size: 16px !important; }
   #dropStripSec .rel-thumb { height: 165px; padding: 12px; }
   .card-body { padding: 14px; }
   .article-wrap { padding: 16px 0 40px; }
@@ -1019,11 +1035,15 @@ def build():
         _disc_v = discount_pct(p.get("msrp"), p.get("coupangPrice"))
         _drop_info = recent_price_drop(p)
         _drop_v = _drop_info[0] if _drop_info else 0
+        _corner_badge = '<span class="thumb-corner-badge">▼ 인하</span>' if _drop_v > 0 else ''
+        _brand_txt = str(p.get("brand") or "").strip()
+        _brand_html = f'<div style="font-size:11.5px; color:#71717a; font-weight:600; margin-bottom:2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">{esc(_brand_txt)}</div>' if _brand_txt else ''
         cards.append(f"""
         <article class="card"{hero_attr} data-idx="{idx}" data-price="{_pnum_v}" data-discount="{_disc_v}" data-drop="{_drop_v}" data-code="{esc(code3)}" data-code-int="{esc(code_int)}" data-url="/p/{esc(p["slug"])}/" data-cat="{esc(p["category"])}" data-tags="{esc(tags_str)}" data-search="{esc(search_txt)}">
-          <a href="/p/{esc(p["slug"])}/" class="card-thumb">{img_tag}</a>
+          <a href="/p/{esc(p["slug"])}/" class="card-thumb">{_corner_badge}{img_tag}</a>
           <div class="card-body">
             <div class="card-top"><span><span class="num-pill">#{esc(code3)}</span>{esc(c["name"])} · {esc(p["releaseDate"])}</span>{badge_html}</div>
+            {_brand_html}
             <h2><a href="/p/{esc(p["slug"])}/">{esc(p["title"])}</a></h2>
             <p class="card-desc">{esc(p.get("verdict", ""))}</p>
             {caution_html}
@@ -1061,10 +1081,10 @@ def build():
             </a>''')
     _drop_pages = max(1, (len(_all_drops) + 2) // 3)
     _drop_nav = f'''<div style="display:flex; align-items:center; justify-content:center; gap:8px; margin-top:12px;">
-            <button type="button" onclick="shiftDropPage(-1)" aria-label="이전 3개" style="width:28px; height:28px; border-radius:999px; border:1px solid #fca5a5; background:#fff; color:#dc2626; font-weight:800; cursor:pointer; line-height:1;">‹</button>
+            <button type="button" class="drop-nav-btn" onclick="shiftDropPage(-1)" aria-label="이전 상품" style="width:28px; height:28px; border-radius:999px; border:1px solid #fca5a5; background:#fff; color:#dc2626; font-weight:800; cursor:pointer; line-height:1;">‹</button>
             <span id="dropPageInfo" style="font-size:12px; color:#7f1d1d; font-weight:700; min-width:36px; text-align:center;">1 / {_drop_pages}</span>
-            <button type="button" onclick="shiftDropPage(1)" aria-label="다음 3개" style="width:28px; height:28px; border-radius:999px; border:1px solid #fca5a5; background:#fff; color:#dc2626; font-weight:800; cursor:pointer; line-height:1;">›</button>
-          </div>''' if len(_all_drops) > 3 else ""
+            <button type="button" class="drop-nav-btn" onclick="shiftDropPage(1)" aria-label="다음 상품" style="width:28px; height:28px; border-radius:999px; border:1px solid #fca5a5; background:#fff; color:#dc2626; font-weight:800; cursor:pointer; line-height:1;">›</button>
+          </div>''' if len(_all_drops) > 1 else ""
     drop_strip_html = f'''
     <section id="dropStripSec" style="margin:6px 0 26px; padding:16px 18px; background:#fef2f2; border:1px solid #fecaca; border-radius:14px;">
       <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:12px; gap:8px; flex-wrap:wrap;">
@@ -1149,7 +1169,9 @@ def build():
       let dropPage = 0;
       let dropPaused = false;
       function getDropPerPage() {{
-        return window.innerWidth <= 640 ? 1 : 3;
+        if (window.innerWidth <= 640) return 1;
+        if (window.innerWidth <= 860) return 2;
+        return 3;
       }}
       function renderDropPage() {{
         const slides = Array.from(document.querySelectorAll('#dropStripSec .drop-slide'));
@@ -1342,11 +1364,19 @@ def build():
         }}
       }}
       (function() {{
-        const p = new URLSearchParams(window.location.search).get('q');
+        const params = new URLSearchParams(window.location.search);
+        const cat = params.get('cat');
+        const p = params.get('q');
+        let changed = false;
+        if (cat && document.querySelector(`.tab[onclick*="'${{cat}}'"]`)) {{
+          setActiveTab(cat);
+          changed = true;
+        }}
         if (p) {{
           document.getElementById('q').value = p;
-          applyFilter();
+          changed = true;
         }}
+        if (changed) applyFilter();
       }})();
     </script>"""
 
@@ -1593,13 +1623,14 @@ def build():
         <h2 class="sec-h">📉 최근 가격 내려간 신상</h2>
         <div class="rel-grid">{"".join(drop_cards)}</div>'''
 
-        back_bar_top = '<div class="back-row"><button type="button" class="back-btn" onclick="if(history.length>1&&document.referrer){history.back()}else{location.href=\'/\'}">← 뒤로가기</button><a href="/" class="back-btn">전체 리뷰 목록</a></div>'
-        back_bar_bottom = '<div class="back-row back-row-bottom"><button type="button" class="back-btn" onclick="if(history.length>1&&document.referrer){history.back()}else{location.href=\'/\'}">← 뒤로가기</button><a href="/" class="back-btn">전체 리뷰 목록 →</a></div>'
+        _brand_q = urllib.parse.quote(str(p.get("brand") or ""))
+        back_bar_top = f'<div class="back-row"><button type="button" class="back-btn" onclick="if(history.length>1&&document.referrer){{history.back()}}else{{location.href=\'/\'}}">← 뒤로가기</button><a href="/?cat={esc(p["category"])}" class="back-btn">{esc(c["name"])} 더보기</a><a href="/" class="back-btn">전체 목록</a></div>'
+        back_bar_bottom = f'<div class="back-row back-row-bottom"><button type="button" class="back-btn" onclick="if(history.length>1&&document.referrer){{history.back()}}else{{location.href=\'/\'}}">← 뒤로가기</button><a href="/?cat={esc(p["category"])}" class="back-btn">{esc(c["name"])} 더보기</a><a href="/" class="back-btn">전체 목록 →</a></div>'
 
         detail_body = f"""
         <article class="article-wrap">
           {back_bar_top}
-          <div class="crumb"><a href="/">홈</a> &nbsp;/&nbsp; {esc(c["name"])} &nbsp;/&nbsp; {esc(p["brand"])}</div>
+          <div class="crumb"><a href="/">홈</a> &nbsp;/&nbsp; <a href="/?cat={esc(p["category"])}">{esc(c["name"])}</a> &nbsp;/&nbsp; <a href="/?q={esc(_brand_q)}">{esc(p["brand"])}</a></div>
           <div class="kicker">{esc(c["name"])} · UPDATED {esc(p.get("updatedAt", p["releaseDate"]))}</div>
           <h1 class="article-title">{esc(p["title"])}</h1>
           <div class="verdict-box">{render_buy_gauge_html(p)}<div>{MAGPIE_VERDICT_HTML} <strong>에디터 결론</strong> — {esc(p.get("verdict", ""))}</div></div>
