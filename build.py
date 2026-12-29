@@ -1030,19 +1030,25 @@ def build():
     for dr, r in _all_drops[:3]:
         r_img = f'<img src="{esc(r["imageUrl"])}" alt="{esc(r["modelName"])}" loading="lazy" />' if r.get("imageUrl") else ""
         _drop_strip_cards.append(f'''
-            <a href="/p/{esc(r["slug"])}/" class="rel-card">
+            <a href="/p/{esc(r["slug"])}/" class="rel-card" style="background:#fff; border-color:#dcfce7;">
               <div class="rel-thumb">{r_img}</div>
               <div class="rel-body">
-                <span style="font-size:11px; color:#15803d; font-weight:700;">▼ {dr[0]:,}원 인하</span>
+                <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                  <span style="font-size:11px; color:#15803d; font-weight:700;">▼ {dr[0]:,}원 인하</span>
+                  <span style="font-size:10.5px; color:#71717a; font-weight:600;">{esc(cats.get(r["category"], {"name": r["category"]})["name"])}</span>
+                </div>
                 <div class="rel-title">{esc(r["title"])}</div>
                 <div class="rel-price">{esc(r.get("coupangPrice") or r.get("msrp",""))}</div>
               </div>
             </a>''')
     drop_strip_html = f'''
-    <section id="dropStripSec" style="margin:6px 0 22px;">
-      <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:10px; gap:8px;">
-        <h2 style="margin:0; font-size:16px; font-weight:800; letter-spacing:-0.02em;">📉 최근 가격 내려간 신상</h2>
-        <button type="button" class="tag-chip" onclick="toggleQuick('drop')" style="font-size:11.5px; padding:4px 10px;">전체 {drop_count_total}건 보기 →</button>
+    <section id="dropStripSec" style="margin:6px 0 26px; padding:16px 18px; background:#f0fdf4; border:1px solid #bbf7d0; border-radius:14px;">
+      <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:12px; gap:8px; flex-wrap:wrap;">
+        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+          <span style="display:inline-block; padding:3px 8px; border-radius:999px; background:#15803d; color:#fff; font-size:11px; font-weight:700; letter-spacing:0.02em;">PRICE DROP</span>
+          <h2 style="margin:0; font-size:16px; font-weight:800; letter-spacing:-0.02em; color:#14532d;">📉 최근 가격 내려간 신상</h2>
+        </div>
+        <button type="button" class="tag-chip" onclick="toggleQuick('drop')" style="font-size:11.5px; padding:4px 10px; background:#fff; border-color:#86efac; color:#15803d;">전체 {drop_count_total}건 보기 →</button>
       </div>
       <div class="rel-grid">{"".join(_drop_strip_cards)}</div>
     </section>''' if _drop_strip_cards else ""
@@ -1456,10 +1462,13 @@ def build():
         for dr, r in drop_cands[:3]:
             r_img = f'<img src="{esc(r["imageUrl"])}" alt="{esc(r["modelName"])}" loading="lazy" />' if r.get("imageUrl") else ""
             drop_cards.append(f'''
-            <a href="/p/{esc(r["slug"])}/" class="rel-card">
+            <a href="/p/{esc(r["slug"])}/" class="rel-card" style="background:#fff; border-color:#dcfce7;">
               <div class="rel-thumb">{r_img}</div>
               <div class="rel-body">
-                <span style="font-size:11px; color:#15803d; font-weight:700;">▼ {dr[0]:,}원 인하</span>
+                <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                  <span style="font-size:11px; color:#15803d; font-weight:700;">▼ {dr[0]:,}원 인하</span>
+                  <span style="font-size:10.5px; color:#71717a; font-weight:600;">{esc(cats.get(r["category"], {"name": r["category"]})["name"])}</span>
+                </div>
                 <div class="rel-title">{esc(r["title"])}</div>
                 <div class="rel-price">{esc(r.get("coupangPrice") or r.get("msrp",""))}</div>
               </div>
