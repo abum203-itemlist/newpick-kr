@@ -1146,14 +1146,18 @@ def build():
     <script>
       let dropPage = 0;
       let dropPaused = false;
+      function getDropPerPage() {{
+        return window.innerWidth <= 640 ? 1 : 3;
+      }}
       function renderDropPage() {{
         const slides = Array.from(document.querySelectorAll('#dropStripSec .drop-slide'));
         if (!slides.length) return;
-        const totalP = Math.max(1, Math.ceil(slides.length / 3));
+        const per = getDropPerPage();
+        const totalP = Math.max(1, Math.ceil(slides.length / per));
         dropPage = ((dropPage % totalP) + totalP) % totalP;
-        const start = dropPage * 3;
+        const start = dropPage * per;
         slides.forEach((el, i) => {{
-          el.style.display = (i >= start && i < start + 3) ? 'flex' : 'none';
+          el.style.display = (i >= start && i < start + per) ? 'flex' : 'none';
         }});
         const info = document.getElementById('dropPageInfo');
         if (info) info.textContent = (dropPage + 1) + ' / ' + totalP;
@@ -1167,10 +1171,38 @@ def build():
         if (!sec) return;
         sec.addEventListener('mouseenter', () => {{ dropPaused = true; }});
         sec.addEventListener('mouseleave', () => {{ dropPaused = false; }});
+        let tx = 0, ty = 0;
+        sec.addEventListener('touchstart', (e) => {{
+          if (e.touches && e.touches[0]) {{
+            tx = e.touches[0].clientX;
+            ty = e.touches[0].clientY;
+            dropPaused = true;
+          }}
+        }}, {{ passive: true }});
+        sec.addEventListener('touchend', (e) => {{
+          if (e.changedTouches && e.changedTouches[0]) {{
+            const dx = e.changedTouches[0].clientX - tx;
+            const dy = e.changedTouches[0].clientY - ty;
+            if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {{
+              shiftDropPage(dx < 0 ? 1 : -1);
+            }}
+          }}
+          dropPaused = false;
+        }}, {{ passive: true }});
+        let lastPer = getDropPerPage();
+        window.addEventListener('resize', () => {{
+          const curPer = getDropPerPage();
+          if (curPer !== lastPer) {{
+            lastPer = curPer;
+            dropPage = 0;
+            renderDropPage();
+          }}
+        }});
+        renderDropPage();
         const totalSlides = sec.querySelectorAll('.drop-slide').length;
-        if (totalSlides > 3) {{
+        if (totalSlides > 1) {{
           setInterval(() => {{
-            if (!dropPaused && sec.style.display !== 'none') shiftDropPage(1);
+            if (!dropPaused && sec.style.display !== 'none' && totalSlides > getDropPerPage()) shiftDropPage(1);
           }}, 5000);
         }}
       }})();
