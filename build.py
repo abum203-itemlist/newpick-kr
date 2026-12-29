@@ -629,6 +629,9 @@ table.clean th { background: var(--surface); font-weight: 700; color: var(--ink-
 .rel-card:hover { border-color: #a1a1aa; transform: translateY(-2px); }
 .rel-thumb { height: 120px; background: #fff; border-bottom: 1px solid var(--line); display: flex; align-items: center; justify-content: center; padding: 10px; }
 .rel-thumb img { max-width: 100%; max-height: 100%; object-fit: contain; }
+#dropStripSec .rel-thumb { height: 195px; padding: 14px; }
+#dropStripSec .rel-title { font-size: 14.5px; }
+#dropStripSec .rel-price { font-size: 15.5px; }
 .rel-body { padding: 12px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
 .rel-title { font-size: 13.5px; font-weight: 700; line-height: 1.4; color: var(--ink); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .rel-price { margin-top: auto; font-size: 13px; font-weight: 800; color: var(--ink); display: flex; align-items: baseline; gap: 5px; }
