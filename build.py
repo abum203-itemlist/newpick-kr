@@ -1032,10 +1032,11 @@ def build():
     _all_drops.sort(key=lambda t: t[0][0], reverse=True)
     drop_count_total = sum(1 for x in products if recent_price_drop(x))
     _drop_strip_cards = []
-    for dr, r in _all_drops[:3]:
+    for _di, (dr, r) in enumerate(_all_drops):
         r_img = f'<img src="{esc(r["imageUrl"])}" alt="{esc(r["modelName"])}" loading="lazy" />' if r.get("imageUrl") else ""
+        _init_hide = ' style="background:#fff; border-color:#fee2e2; display:none;"' if _di >= 3 else ' style="background:#fff; border-color:#fee2e2;"'
         _drop_strip_cards.append(f'''
-            <a href="/p/{esc(r["slug"])}/" class="rel-card" style="background:#fff; border-color:#fee2e2;">
+            <a href="/p/{esc(r["slug"])}/" class="rel-card drop-slide"{_init_hide}>
               <div class="rel-thumb">{r_img}</div>
               <div class="rel-body">
                 <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
@@ -1046,6 +1047,12 @@ def build():
                 <div class="rel-price">{esc(r.get("coupangPrice") or r.get("msrp",""))}</div>
               </div>
             </a>''')
+    _drop_pages = max(1, (len(_all_drops) + 2) // 3)
+    _drop_nav = f'''<div style="display:inline-flex; align-items:center; gap:4px;">
+            <button type="button" onclick="shiftDropPage(-1)" aria-label="이전 3개" style="width:26px; height:26px; border-radius:6px; border:1px solid #fca5a5; background:#fff; color:#dc2626; font-weight:800; cursor:pointer; line-height:1;">‹</button>
+            <span id="dropPageInfo" style="font-size:11.5px; color:#7f1d1d; font-weight:700; min-width:34px; text-align:center;">1 / {_drop_pages}</span>
+            <button type="button" onclick="shiftDropPage(1)" aria-label="다음 3개" style="width:26px; height:26px; border-radius:6px; border:1px solid #fca5a5; background:#fff; color:#dc2626; font-weight:800; cursor:pointer; line-height:1;">›</button>
+          </div>''' if len(_all_drops) > 3 else ""
     drop_strip_html = f'''
     <section id="dropStripSec" style="margin:6px 0 26px; padding:16px 18px; background:#fef2f2; border:1px solid #fecaca; border-radius:14px;">
       <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:12px; gap:8px; flex-wrap:wrap;">
@@ -1053,7 +1060,10 @@ def build():
           <span style="display:inline-block; padding:3px 8px; border-radius:999px; background:#dc2626; color:#fff; font-size:11px; font-weight:700; letter-spacing:0.02em;">PRICE DROP</span>
           <h2 style="margin:0; font-size:16px; font-weight:800; letter-spacing:-0.02em; color:#7f1d1d;">📉 최근 가격 내려간 신상</h2>
         </div>
-        <button type="button" class="tag-chip" onclick="toggleQuick('drop')" style="font-size:11.5px; padding:4px 10px; background:#fff; border-color:#fca5a5; color:#dc2626;">전체 {drop_count_total}건 보기 →</button>
+        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+          {_drop_nav}
+          <button type="button" class="tag-chip" onclick="toggleQuick('drop')" style="font-size:11.5px; padding:4px 10px; background:#fff; border-color:#fca5a5; color:#dc2626;">전체 {drop_count_total}건 보기 →</button>
+        </div>
       </div>
       <div class="rel-grid">{"".join(_drop_strip_cards)}</div>
     </section>''' if _drop_strip_cards else ""
@@ -1126,6 +1136,36 @@ def build():
     </div>
 
     <script>
+      let dropPage = 0;
+      let dropPaused = false;
+      function renderDropPage() {{
+        const slides = Array.from(document.querySelectorAll('#dropStripSec .drop-slide'));
+        if (!slides.length) return;
+        const totalP = Math.max(1, Math.ceil(slides.length / 3));
+        dropPage = ((dropPage % totalP) + totalP) % totalP;
+        const start = dropPage * 3;
+        slides.forEach((el, i) => {{
+          el.style.display = (i >= start && i < start + 3) ? 'flex' : 'none';
+        }});
+        const info = document.getElementById('dropPageInfo');
+        if (info) info.textContent = (dropPage + 1) + ' / ' + totalP;
+      }}
+      function shiftDropPage(delta) {{
+        dropPage += delta;
+        renderDropPage();
+      }}
+      (function() {{
+        const sec = document.getElementById('dropStripSec');
+        if (!sec) return;
+        sec.addEventListener('mouseenter', () => {{ dropPaused = true; }});
+        sec.addEventListener('mouseleave', () => {{ dropPaused = false; }});
+        const totalSlides = sec.querySelectorAll('.drop-slide').length;
+        if (totalSlides > 3) {{
+          setInterval(() => {{
+            if (!dropPaused && sec.style.display !== 'none') shiftDropPage(1);
+          }}, 5000);
+        }}
+      }})();
       let activeCat = 'all';
       let activeTag = '';
       let chkDropOn = false;
