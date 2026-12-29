@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-29 16:52"
+    "lastPriceSync": "2026-12-29 16:55"
   },
   "categories": [
     {
@@ -1923,7 +1923,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261229165231700323671697&token=31850C%7CMIXED&pt=0&slot=9",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261229165524520147291781&token=31850C%7CMIXED&pt=0&slot=9",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/KKniqV",
@@ -1946,7 +1946,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-29 16:52",
+      "priceCheckedAt": "2026-12-29 16:55",
       "coupangLocked": false
     },
     {
@@ -3472,8 +3472,8 @@
       "releaseDate": "2026-12-16",
       "updatedAt": "2026-12-16",
       "msrp": "39,800원",
-      "coupangPrice": "16,890원",
-      "isRocket": true,
+      "coupangPrice": "14,180원",
+      "isRocket": false,
       "imageUrl": "https://ads-partners.coupang.com/image1/hDYQqeNfviFqmvS8hNNzI1VVvguemXogmjjFaK1gBB9_UaAi71b1tILoOIpSQ2y9endzR0pEIaRgoteWrEI_2-VfhP0ZjsjMFiaa-jXKcbwm2m2sWUeaw3utJdQYfBxmR89Ia182aoaDAhzpNfW5_U7xC7hVEfcpjT9LRCV4F2CMtepktT3G7SuLwN1pr9aojREbIwA81hxPwoD2BB_9OpyqsKKdph4MC46Tv8A7kCXCIOLrR5oO6pgpp5O4x0imh62f76Mrs3egMEDG2Y_PXvUx_bB24CYYcmM3cJ8Rop2rWeklrjnWG4l4OPwFBo3Nz7H9QE-Rm47qjw3PW4N6mR8K8p-4TcNXxhBtyqKoCMaerYbYIGCQ1fL7XXuEy88Isi7BkofCtPARLafv9QYELxc2bhc5VA_WEoHenXMaI8OZo1VewoqyxPFpBgSNrm1Yo1wZkWF4P1i6FOH__m1dH6Bp2SYHGndw7fqC46PaIKDBn2XIHxed-i6ykl25JOTVN2-js9aya4n9Cj3SjWkdDINXObGlQPgf",
       "verdict": "기모 넥워머라 실내외를 오가면 답답하고 세탁 로테이션까지 생각해야 하지만, 목도리처럼 풀릴 걱정 없이 목에 딱 붙는 넥게이터형에 블랙 2개 구성이라 한 장은 쓰고 한 장은 말릴 수 있다. 출근길 한파에 목부터 시린 사람에게 맞는 선택이다",
       "badge": "🔥 출근길 한파 필수템",
@@ -3554,7 +3554,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=8401432983&itemId=24285765381&vendorItemId=91301327650&traceid=V0-153-b3fc9d44185ad15e&requestid=20261229112539147271810412&token=31850C%7CMIXED&pt=0&slot=10",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=4597225412&itemId=5665287301&vendorItemId=83599967381&traceid=V0-153-4f6dc9721417f3d2&clickBeacon=332102f0-035d-11f2-9b49-4c6f0440b046%7E3&requestid=20261229165522580295528611&token=31850C%7CMIXED&pt=1&slot=5",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/xMKYjn",
@@ -3573,14 +3573,8 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-29 11:25",
+      "priceCheckedAt": "2026-12-29 16:55",
       "priceHistory": [
-        {
-          "at": "2026-12-22 12:58",
-          "from": "22,010원",
-          "to": "23,780원",
-          "diff": 1770
-        },
         {
           "at": "2026-12-22 16:29",
           "from": "23,780원",
@@ -3634,8 +3628,17 @@
           "from": "14,180원",
           "to": "16,890원",
           "diff": 2710
+        },
+        {
+          "at": "2026-12-29 16:55",
+          "from": "16,890원",
+          "to": "14,180원",
+          "diff": -2710
         }
-      ]
+      ],
+      "prevCoupangPrice": "16,890원",
+      "priceDropAmount": 2710,
+      "priceDropAt": "2026-12-29 16:55"
     },
     {
       "id": "NP-030",
