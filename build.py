@@ -679,6 +679,7 @@ footer {
   .search-box input { font-size: 16px; }
   .grid, .rel-grid { grid-template-columns: 1fr; gap: 14px; }
   .card-thumb { height: 180px; }
+  #dropStripSec .rel-thumb { height: 165px; padding: 12px; }
   .card-body { padding: 14px; }
   .article-wrap { padding: 16px 0 40px; }
   .article-title { font-size: 21px; line-height: 1.32; }
@@ -1048,10 +1049,10 @@ def build():
               </div>
             </a>''')
     _drop_pages = max(1, (len(_all_drops) + 2) // 3)
-    _drop_nav = f'''<div style="display:inline-flex; align-items:center; gap:4px;">
-            <button type="button" onclick="shiftDropPage(-1)" aria-label="이전 3개" style="width:26px; height:26px; border-radius:6px; border:1px solid #fca5a5; background:#fff; color:#dc2626; font-weight:800; cursor:pointer; line-height:1;">‹</button>
-            <span id="dropPageInfo" style="font-size:11.5px; color:#7f1d1d; font-weight:700; min-width:34px; text-align:center;">1 / {_drop_pages}</span>
-            <button type="button" onclick="shiftDropPage(1)" aria-label="다음 3개" style="width:26px; height:26px; border-radius:6px; border:1px solid #fca5a5; background:#fff; color:#dc2626; font-weight:800; cursor:pointer; line-height:1;">›</button>
+    _drop_nav = f'''<div style="display:flex; align-items:center; justify-content:center; gap:8px; margin-top:12px;">
+            <button type="button" onclick="shiftDropPage(-1)" aria-label="이전 3개" style="width:28px; height:28px; border-radius:999px; border:1px solid #fca5a5; background:#fff; color:#dc2626; font-weight:800; cursor:pointer; line-height:1;">‹</button>
+            <span id="dropPageInfo" style="font-size:12px; color:#7f1d1d; font-weight:700; min-width:36px; text-align:center;">1 / {_drop_pages}</span>
+            <button type="button" onclick="shiftDropPage(1)" aria-label="다음 3개" style="width:28px; height:28px; border-radius:999px; border:1px solid #fca5a5; background:#fff; color:#dc2626; font-weight:800; cursor:pointer; line-height:1;">›</button>
           </div>''' if len(_all_drops) > 3 else ""
     drop_strip_html = f'''
     <section id="dropStripSec" style="margin:6px 0 26px; padding:16px 18px; background:#fef2f2; border:1px solid #fecaca; border-radius:14px;">
@@ -1060,12 +1061,10 @@ def build():
           <span style="display:inline-block; padding:3px 8px; border-radius:999px; background:#dc2626; color:#fff; font-size:11px; font-weight:700; letter-spacing:0.02em;">PRICE DROP</span>
           <h2 style="margin:0; font-size:16px; font-weight:800; letter-spacing:-0.02em; color:#7f1d1d;">📉 최근 가격 내려간 신상</h2>
         </div>
-        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-          {_drop_nav}
-          <button type="button" class="tag-chip" onclick="toggleQuick('drop')" style="font-size:11.5px; padding:4px 10px; background:#fff; border-color:#fca5a5; color:#dc2626;">전체 {drop_count_total}건 보기 →</button>
-        </div>
+        <button type="button" class="tag-chip" onclick="toggleQuick('drop')" style="font-size:11.5px; padding:4px 10px; background:#fff; border-color:#fca5a5; color:#dc2626;">전체 {drop_count_total}건 보기 →</button>
       </div>
       <div class="rel-grid">{"".join(_drop_strip_cards)}</div>
+      {_drop_nav}
     </section>''' if _drop_strip_cards else ""
 
     index_body = f"""
@@ -1096,7 +1095,7 @@ def build():
       <label class="tag-chip quick-chip" data-q="drop" style="cursor:pointer; display:inline-flex; align-items:center; gap:5px;"><input type="checkbox" id="chkDrop" onchange="syncQuickChecks()" style="margin:0; accent-color:#18181b; cursor:pointer;" />📉 가격 인하만</label>
       <label class="tag-chip quick-chip" data-q="u30" style="cursor:pointer; display:inline-flex; align-items:center; gap:5px;"><input type="checkbox" id="chkU30" onchange="syncQuickChecks()" style="margin:0; accent-color:#18181b; cursor:pointer;" />💸 3만원 이하</label>
       <label class="tag-chip quick-chip" data-q="disc" style="cursor:pointer; display:inline-flex; align-items:center; gap:5px;"><input type="checkbox" id="chkDisc" onchange="toggleSortDisc(this.checked)" style="margin:0; accent-color:#18181b; cursor:pointer;" />🔥 할인율 높은순</label>
-      <span style="width:1px; height:14px; background:#e4e4e7; margin:0 4px;"></span>
+      <span style="width:1px; height:14px; background:#e4e4e7; margin:0 4px; flex-shrink:0;"></span>
       {"".join(tag_btns)}
     </div>
 
