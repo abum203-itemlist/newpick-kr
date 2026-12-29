@@ -303,7 +303,9 @@ nav a:hover { color: var(--ink); }
 .card-body { padding: 18px; display: flex; flex-direction: column; flex: 1; }
 .card-top {
   display: flex;
-  justify-content: space-between;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
   font-size: 11px;
   color: var(--muted);
   margin-bottom: 8px;
