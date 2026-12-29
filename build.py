@@ -922,6 +922,7 @@ def layout(site, title, desc, body_html, canonical_path="/", ld_json=None, body_
         <a href="/about/">편집 원칙</a>
         <a href="/privacy/">개인정보처리방침</a>
         <a href="/contact/">제보 · 문의</a>
+        <a href="/admin/" rel="nofollow">관리자</a>
       </nav>
     </div>
   </header>
