@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-30 08:41"
+    "lastPriceSync": "2026-12-30 08:45"
   },
   "categories": [
     {
@@ -44,7 +44,7 @@
       "msrp": "28,000원",
       "coupangPrice": "22,800원",
       "isRocket": false,
-      "imageUrl": "https://ads-partners.coupang.com/image1/oxuvOjxqJr_UqCrTox69c6LmgASEoUEIDA_eRJ5i8Mw5VKKGbgOGdupy_KEf1_xY-_cybriI7kDEpPqDF6Ul5RXsaG8crRIYxjVY4i4C0bajnJ-I0VQWr6tsaXVRWhJk2fRqQchOiIxvc_AN5nog3eXmz-aiHn32PvB1j3Q8Ca8BakH5cp-DZS0rt58mme7T2Ep3PcDnX8W91B21JLAplJy78yey2gSC0LRng0RPE0md0cPhLZoosG8_4ATdrPFQ8G-mUMLOoyyeXjyFZsHUw8Q0RjxkTQUH2eE_QUQgXT4A7k-Pi_HNIJ5UHTf9e0-uRetJWfGUL2DL0vsicyYVcrZLO5z16U3mkTg1UoxL44c0h4AUqXUVCZffM_k_sbXbbYD3yt2vh7TwQf0CZaVqjcX6PX_vtmtMvLHciQqXj0hLYAbOHkjq-z9vG2VKwuT5cPhpAE-acCvl2hEPPuFD6QGYIo8icCJA3tHtHICW3jDr_lCoBpWQsvL52u06EQddZkDbQDm9owJtR4cf4Dbce_CxcLrJzwuzTT749vVlsGHG",
+      "imageUrl": "https://ads-partners.coupang.com/image1/VnYfIGsrEkWQ0bNMVsPM6NkX_Y4VbhP5PlkkjLttqz-8RDY_LmxfImWvqWe-nLq-glEyt0c6MxYrC4WcCB3nzv67MDcfgyymkK9Eojg831FZpZdX0HjOB9Ezr34rSlhiskSsBmE6Q4AxLbNo6KyQUCshpDiyRWxg7M1Hu_JfYQpw6ufwfhqnwr8pScorD1suVRphf206ACbwZGSRZ3EWBZ7YhKCoIJh_Kx0suOAFpXEPbOcChZK0oboh4DgVFWPoWwYUG1dIPIVlml5pNNz-pU4T82lub4VVQwsJrJJjwOBHnqzZvw5-c_EX_JJos8xdeWdFKCazULCivQ9TctTxuF-KkIMTcvheH5_mnNGgKkQ0yZZU3A00ikMLP4K9bBREbTd5WUzUmCRjQ-o21G_b44_6LWW_1gDH7uOLwGTelUfxTLIaIbnQ_8a9MoW6QR_r-GPKZAIUh7agm9_HHHWYR6NAwXIgP2RwDtZA7GdF-KTchx50BP2TrKxTCL5BY9OfR9dS_067lYt-8il8RC6qsgtsa-xyTqgtEWcApyf2xk4=",
       "verdict": "머리 말리는 시간이 절반으로 줄지는 않고 모발에 따라 체감 차이가 크다는 후기가 반복되지만, 샴푸만 바꿔 건조를 앞당긴다는 발상 자체가 신선한 제품이다. 전자신문 실측에서도 기존 샴푸 6분 51초에서 5분 40초로 약 17% 빨랐고, 긴 머리·숱 많은 머리라 아침 드라이가 부담인 사람에게 맞는 선택이다",
       "badge": "🔥 사전판매 24분 완판",
       "badgeType": "pick",
@@ -2066,7 +2066,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261230084228120116408197&token=31850C%7CMIXED&pt=0&slot=8",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261230084607996079896914&token=31850C%7CMIXED&pt=0&slot=8",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/KKniqV",
@@ -2089,7 +2089,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-30 08:42",
+      "priceCheckedAt": "2026-12-30 08:46",
       "coupangLocked": false
     },
     {
