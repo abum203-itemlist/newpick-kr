@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-29 17:57"
+    "lastPriceSync": "2026-12-29 18:12"
   },
   "categories": [
     {
@@ -44,7 +44,7 @@
       "msrp": "12,800원",
       "coupangPrice": "6,900원",
       "isRocket": true,
-      "imageUrl": "https://ads-partners.coupang.com/image1/Y6WEzkg-MjfqcENVYxCPmUFdNHfr1zPnwxr7gpbudL1iOu9kmdCFABaR8_bzZwh1Gt9RC4Z3mwNwnGvxbQRNySZZ5EPGxsv71VjHtrziv640WCbUCYLp4R9ayKqcCqiZ3NzxXmQ2aqLGouyg1ICMUohytu0E2WBkOsuniZhMs875iHZ2wDTg6V3BnJvKbw2jeWq3p_4ISsoMEPrQiyFvxlVV7icDFGQjA61QgdM3lcUcfoxT9hcAEorbHCaeJA1znF_58zfPbZc9trc_c26xnwYvMoNXgS0IVZ-nuTy5CSydlFClBRIG1-WPHUaSEj9ogMlMvMG5on3IfzBuRIORspBqteeXy_lac7sPR-onBMc69LnfaSernO0-PQ6msz_SVklDqoaNqiDsyiLYkidGUKCokts3g2_cvFGYyVvRvzllGC6pbDdj_LehoL-OE2Tc2RdP7-M69ZC8Ld4jDAwkPeLbCLYtKb7FYAyxBid1hzj4N5u-6qKaywo8Y2SR1qDfWYkMdayaWWBwjPrFDlYZfwA=",
+      "imageUrl": "https://image.hmall.com/static/5/4/04/57/2257044555_0.jpg",
       "verdict": "세탁을 대신해 주는 제품은 아니고, 처음 뿌렸을 때 향이 진하게 느껴질 수 있다. 그래도 SNS에서 화제인 화이트머스크향을 옷·침구에 바로 뿌리는 탈취제로 가져온 신상이라, 빨래 쉰내와 음식 냄새가 신경 쓰이는 날 꺼내 쓰기 좋다",
       "badge": "🔥 2026-11-26 출시 화이트머스크 섬유탈취제 신상",
       "badgeType": "pick",
@@ -127,9 +127,9 @@
         "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9273239756&itemId=27448581695&vendorItemId=94413969705&traceid=V0-153-9093791ecda72460&requestid=20261229172517831225652441&token=31850C%7CGM&pt=0&slot=9",
         "naver": "",
         "official": "",
-        "linkprice": "https://lpweb.kr/click.php?m=emart&a=A100710978&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000896053152%26siteNo%3D7024%26salestrNo%3D6005",
-        "linkpriceLabel": "SSG",
-        "linkpricePrice": "15,480원",
+        "linkprice": "https://lpweb.kr/click.php?m=lotteon&a=A100710978&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2820187980%3FsitmNo%3DLO2820187980_2820187981%26mall_no%3D1",
+        "linkpriceLabel": "롯데온",
+        "linkpricePrice": "15,310원",
         "linkpricePriceDate": "12.29",
         "adpick": "https://bitl.bz/K8jpIO",
         "adpickLabel": "Hmall",
@@ -1933,7 +1933,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261229175723376145436256&token=31850C%7CMIXED&pt=0&slot=9",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261229181214325122768416&token=31850C%7CMIXED&pt=0&slot=9",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/KKniqV",
@@ -1956,7 +1956,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-29 17:57",
+      "priceCheckedAt": "2026-12-29 18:12",
       "coupangLocked": false
     },
     {
