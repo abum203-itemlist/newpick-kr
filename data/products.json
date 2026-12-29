@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-29 17:21"
+    "lastPriceSync": "2026-12-29 17:25"
   },
   "categories": [
     {
@@ -42,9 +42,9 @@
       "releaseDate": "2026-12-29",
       "updatedAt": "2026-12-29",
       "msrp": "12,800원",
-      "coupangPrice": "",
-      "isRocket": false,
-      "imageUrl": "https://ads-partners.coupang.com/image1/llpQ36MItVTAjsShlrsOng6N_CMUVNG4r9sMsIA5f8xhNkb42twSvG9ooA5u2cKyMVId0fTk17H7jSDKNZW9QIQFlqrurl_MZpyDUV-nwoHd7XL3wgTB71kBQ3Stfd9hYdlPzzYHSHdww6UtMVbReS_aJ21DQtEabhtORI6zRBzL-JxLn0JPU4F3enLVftSjsXY_qsOLis9jg4KR_NgFwhutELvQGC54eGUTNg-onMoheFt2i9kIbTlf_81Bh5v9dxbis6sn-43hmTOmpuc-rQ0Lt9Lh6JXTycvZ-jyXq4DYQ86fizEivWwze6t34ub2ctJZfVuTVJy9OFzc8ftHKk7LTbYmNNfBKvqkGcTNTw-CGLd8CnwnH3VgdurA8PujO2DCvernMd2BMUWbgSVF0Ek2Gsivd3_okJJBw0ohoC-GSszNBpdBMhcWmplUti3dLL96DbLBdK1IupRLYAi4K9QgcMcsYU0t3fNwqPVW3o8AOX5kQ4GV7gcngzYJtU62A_bc5C6_V54r6c1rQZH39wuFrg==",
+      "coupangPrice": "6,900원",
+      "isRocket": true,
+      "imageUrl": "https://ads-partners.coupang.com/image1/Y6WEzkg-MjfqcENVYxCPmUFdNHfr1zPnwxr7gpbudL1iOu9kmdCFABaR8_bzZwh1Gt9RC4Z3mwNwnGvxbQRNySZZ5EPGxsv71VjHtrziv640WCbUCYLp4R9ayKqcCqiZ3NzxXmQ2aqLGouyg1ICMUohytu0E2WBkOsuniZhMs875iHZ2wDTg6V3BnJvKbw2jeWq3p_4ISsoMEPrQiyFvxlVV7icDFGQjA61QgdM3lcUcfoxT9hcAEorbHCaeJA1znF_58zfPbZc9trc_c26xnwYvMoNXgS0IVZ-nuTy5CSydlFClBRIG1-WPHUaSEj9ogMlMvMG5on3IfzBuRIORspBqteeXy_lac7sPR-onBMc69LnfaSernO0-PQ6msz_SVklDqoaNqiDsyiLYkidGUKCokts3g2_cvFGYyVvRvzllGC6pbDdj_LehoL-OE2Tc2RdP7-M69ZC8Ld4jDAwkPeLbCLYtKb7FYAyxBid1hzj4N5u-6qKaywo8Y2SR1qDfWYkMdayaWWBwjPrFDlYZfwA=",
       "verdict": "세탁을 대신해 주는 제품은 아니고, 처음 뿌렸을 때 향이 진하게 느껴질 수 있다. 그래도 SNS에서 화제인 화이트머스크향을 옷·침구에 바로 뿌리는 탈취제로 가져온 신상이라, 빨래 쉰내와 음식 냄새가 신경 쓰이는 날 꺼내 쓰기 좋다",
       "badge": "🔥 2026-11-26 출시 화이트머스크 섬유탈취제 신상",
       "badgeType": "pick",
@@ -124,7 +124,7 @@
         ]
       ],
       "links": {
-        "coupang": "",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9273239756&itemId=27448581695&vendorItemId=94413969705&traceid=V0-153-9093791ecda72460&requestid=20261229172517831225652441&token=31850C%7CGM&pt=0&slot=9",
         "naver": "",
         "official": ""
       },
@@ -137,7 +137,9 @@
           "name": "네이버 쇼핑 피지 모락셀라 섬유탈취제 화이트머스크향 본품 비교 검색",
           "url": "https://search.shopping.naver.com/search/all?query=%ED%94%BC%EC%A7%80+%EB%AA%A8%EB%9D%BD%EC%85%80%EB%9D%BC+%EC%84%AC%EC%9C%A0%ED%83%88%EC%B7%A8%EC%A0%9C+%ED%99%94%EC%9D%B4%ED%8A%B8%EB%A8%B8%EC%8A%A4%ED%81%AC%ED%96%A5+%EB%B3%B8%ED%92%88"
         }
-      ]
+      ],
+      "imageLocked": true,
+      "priceCheckedAt": "2026-12-29 17:25"
     },
     {
       "id": "NP-057",
@@ -1923,7 +1925,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261229172126674296862777&token=31850C%7CMIXED&pt=0&slot=9",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306169068&vendorItemId=96221502008&traceid=V0-153-8be79b93f8b62883&requestid=20261229172531191087612143&token=31850C%7CMIXED&pt=0&slot=9",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/KKniqV",
@@ -1946,7 +1948,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-29 17:21",
+      "priceCheckedAt": "2026-12-29 17:25",
       "coupangLocked": false
     },
     {
