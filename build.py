@@ -1940,6 +1940,7 @@ ADMIN_TEMPLATE = """<!DOCTYPE html>
     </div>
     <div class="box"><h2>많이 본 페이지</h2><table id="pages"></table></div>
     <div class="box"><h2>유입 경로</h2><table id="refs"></table></div>
+    <div class="box"><h2>기기별 방문 (모바일 / PC / 태블릿)</h2><table id="devs"></table></div>
     <p class="note" id="srcNote">· ✓ 현재 브라우저는 방문자 통계에서 자동 제외 설정됐어요.<br>· GA4 실제 방문자(1:1 정확한 수치, 봇·비서 자동 제외) 기준이에요. (방금 연동한 경우 첫 데이터 반영까지 최대 몇 시간 걸릴 수 있어요.)<br>· 방문은 한 사람이 여러 페이지를 봐도 1번으로 세고, 조회는 페이지를 연 횟수예요.</p>
   </div>
 </div>
@@ -2004,6 +2005,14 @@ ADMIN_TEMPLATE = """<!DOCTYPE html>
     document.getElementById('labels').innerHTML = last.map(x => '<span>' + esc(x.date.slice(5)) + '</span>').join('');
     document.getElementById('pages').innerHTML = (d.pages||[]).map(x => '<tr><td>' + esc(NAMES[x.path] || x.path) + '<div style="font-size:11px;color:#a1a1aa;">' + esc(x.path) + '</div></td><td class="n">' + val(x.views) + '</td></tr>').join('') || '<tr><td>데이터 없음</td></tr>';
     document.getElementById('refs').innerHTML = (d.refs||[]).map(x => '<tr><td>' + esc(x.host) + '</td><td class="n">' + val(x.views) + '</td></tr>').join('') || '<tr><td>데이터 없음</td></tr>';
+    const dLabels = { mobile: '모바일 📱', desktop: 'PC 💻', tablet: '태블릿 📱' };
+    const devRows = d.devices || [];
+    const devTot = devRows.reduce((a, x) => a + Number(x.visits || 0), 0) || 1;
+    document.getElementById('devs').innerHTML = devRows.map(x => {
+      const v = Number(x.visits || 0);
+      const pct = Math.round(v / devTot * 100);
+      return '<tr><td>' + esc(dLabels[x.name] || x.name) + '</td><td class="n" style="width:90px;">' + v + '명 (' + pct + '%)</td></tr>';
+    }).join('') || '<tr><td>데이터 없음</td></tr>';
   }
 </script>
 </body>
