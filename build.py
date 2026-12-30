@@ -1438,6 +1438,8 @@ def build():
             msrp_del = f'<span class="price-msrp">{esc(p.get("msrp"))}</span>' if p_pct > 0 else ""
             pct_tag = f'<span class="discount-pill">{p_pct}%↓</span>' if p_pct > 0 else ""
             cp_low = '<span class="discount-pill" style="background:#dcfce7;color:#15803d;">최저가</span>' if (_min_p and _all_p.get("coupang") == _min_p) else ""
+            cp_is_min = (not _min_p) or (_all_p.get("coupang") == _min_p)
+            cp_btn_txt = "최저가 보기" if cp_is_min else "가격 보기"
             price_rows.append(f'''<div class="price-item">
               <div class="price-item-left">
                 <div><strong>쿠팡</strong>{rk}</div>
@@ -1445,7 +1447,7 @@ def build():
               </div>
               <div class="price-item-right">
                 <div style="display:flex; align-items:baseline; gap:6px;">{msrp_del}<strong style="font-size:16px;">{esc(p.get("coupangPrice") or "실시간 확인")}</strong>{pct_tag}{cp_low}</div>
-                <a href="{esc(links["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-primary price-cta">최저가 보기 {SVG_ARROW}</a>
+                <a href="{esc(links["coupang"])}" target="_blank" rel="nofollow sponsored noopener" class="btn-primary price-cta">{cp_btn_txt} {SVG_ARROW}</a>
               </div>
             </div>''')
         if naver_aff_url(links):
