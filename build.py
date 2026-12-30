@@ -881,24 +881,48 @@ def recent_price_drop(p):
     return (amt, prev, fmt_checked(at_str))
 
 
+def get_best_offer(p):
+    """Return (price_str, mall_label, is_coupang, checked_str) for the lowest priced linked mall."""
+    lk = p.get("links") or {}
+    cands = []
+    def _num(v):
+        ds = re.sub(r"[^\d]", "", str(v or ""))
+        return int(ds) if ds else 0
+    if lk.get("coupang") and _num(p.get("coupangPrice")):
+        cands.append((_num(p.get("coupangPrice")), str(p.get("coupangPrice")), "쿠팡", True, fmt_checked(p.get("priceCheckedAt"))))
+    for pk, default_lbl in (("naver", "네이버"), ("toss", "토스쇼핑"), ("linkprice", "제휴몰"), ("adpick", "오픈마켓")):
+        has_link = bool(naver_aff_url(lk)) if pk == "naver" else bool(lk.get(pk))
+        pv = str(lk.get(f"{pk}Price") or "").strip()
+        if has_link and _num(pv):
+            lbl = lk.get(f"{pk}Label") or default_lbl
+            pd = str(lk.get(f"{pk}PriceDate") or "").strip() or fmt_checked(p.get("priceCheckedAt"))
+            cands.append((_num(pv), pv, lbl, False, pd))
+    if not cands:
+        fallback = str(p.get("coupangPrice") or p.get("msrp") or "")
+        return (fallback, "쿠팡", True, fmt_checked(p.get("priceCheckedAt")))
+    cands.sort(key=lambda t: t[0])
+    _, pstr, lbl, is_cp, chk = cands[0]
+    return (pstr, lbl, is_cp, chk)
+
+
 def render_price_block(p, mode="card"):
-    cp = p.get("coupangPrice") or p.get("msrp", "")
+    best_p, best_lbl, is_cp, best_chk = get_best_offer(p)
     msrp = p.get("msrp", "")
-    pct = discount_pct(msrp, p.get("coupangPrice"))
-    checked = fmt_checked(p.get("priceCheckedAt"))
+    pct = discount_pct(msrp, best_p)
     # On cards, show clean date-only ("12.02 확인") to avoid repetitive minute stamps; hero/detail keep full time
-    checked_disp = checked[:5] if (mode == "card" and len(checked) >= 5) else checked
+    checked_disp = best_chk[:5] if (mode == "card" and len(best_chk) >= 5) else best_chk
     rk_label = "로켓배송" if mode == "hero" else "로켓"
-    rk = f'<span class="rocket-tag">{rk_label}</span>' if p.get("isRocket") else ""
+    rk = f'<span class="rocket-tag">{rk_label}</span>' if (is_cp and p.get("isRocket")) else ""
     now_cls = "price-now hero-lg" if mode == "hero" else "price-now"
     msrp_html = f'<span class="price-msrp">{esc(msrp)}</span>' if pct > 0 else ""
     pct_html = f'<span class="discount-pill">{pct}%↓</span>' if pct > 0 else ""
     drop = recent_price_drop(p)
     drop_html = f'<span class="discount-pill" style="background:#fee2e2;color:#dc2626;">▼ {drop[0]:,}원</span>' if drop else ""
-    chk_html = f'<span class="checked-at">{esc(checked_disp)} 확인</span>' if checked_disp else ""
+    mall_prefix = f'{esc(best_lbl)} 최저 · ' if not is_cp else ''
+    chk_html = f'<span class="checked-at">{mall_prefix}{esc(checked_disp)} 확인</span>' if (mall_prefix or checked_disp) else ""
     return (
         f'<div class="price-block">'
-        f'<div class="price-line">{msrp_html}<strong class="{now_cls}">{esc(cp)}</strong>{pct_html}{drop_html}{rk}</div>'
+        f'<div class="price-line">{msrp_html}<strong class="{now_cls}">{esc(best_p)}</strong>{pct_html}{drop_html}{rk}</div>'
         f'{chk_html}'
         f'</div>'
     )
@@ -1556,15 +1580,17 @@ def build():
               </div>
               <div style="width:100%; font-size:11px; color:#a1a1aa; border-top:1px solid #f4f4f5; padding-top:8px; margin-top:2px;">{esc(primary_note)}</div>
             </div>'''
-            st_pct = f'<span class="discount-pill">{p_pct}%↓</span>' if p_pct > 0 else ""
-            st_rk = '<span class="rocket-tag">로켓</span>' if (p.get("isRocket") and links.get("coupang")) else ""
+            _bp, _blbl, _bcp, _bchk = get_best_offer(p)
+            st_pct_v = discount_pct(p.get("msrp"), _bp)
+            st_pct = f'<span class="discount-pill">{st_pct_v}%↓</span>' if st_pct_v > 0 else ""
+            st_rk = '<span class="rocket-tag">로켓</span>' if (_bcp and p.get("isRocket") and links.get("coupang")) else ""
             sticky_bar_html = f'''
             <div class="mobile-sticky-bar">
               <div style="display:flex; flex-direction:column; gap:2px;">
                 <div style="display:flex; align-items:baseline; gap:5px;">
-                  <strong style="font-size:16px;">{esc(p.get("coupangPrice") or p.get("msrp",""))}</strong>{st_pct}{st_rk}
+                  <strong style="font-size:16px;">{esc(_bp)}</strong>{st_pct}{st_rk}
                 </div>
-                <span class="checked-at">{f"{esc(p_checked)} 확인" if p_checked else "실시간 가격"}</span>
+                <span class="checked-at">{f"{esc(_blbl)} 최저 · " if not _bcp else ""}{f"{esc(_bchk)} 확인" if _bchk else "실시간 가격"}</span>
               </div>
               <a href="{esc(primary_url)}" target="_blank" rel="nofollow sponsored noopener" class="btn-primary" style="padding:9px 16px; white-space:nowrap;">{esc(primary_sticky_cta)} {SVG_ARROW}</a>
             </div>'''
