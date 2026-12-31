@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-31 16:57"
+    "lastPriceSync": "2026-12-31 17:13"
   },
   "categories": [
     {
@@ -44,7 +44,7 @@
       "msrp": "20,000원",
       "coupangPrice": "19,800원",
       "isRocket": false,
-      "imageUrl": "https://ads-partners.coupang.com/image1/QBbD1EG4oNdpW1zPQAVmnQoegZsTpVs3kXQWRV3J-BDU03zQt0pNJ9W0iMhs6vXNj-w3uFtFM7aGbW2aL78t1879lhYy29-T7hEIsrJM_QGXWdy6rDqh0HHQNMBW98hGlWwNSTSxNca_oRkwl1WHFtAdQnioPK4q6Q7zjSltwJUm8WUq0b8Nt4l3-xNNBHepO5eIi5WImdvg6FKZXKLDq9z-OHm0xPKt5ieojWyW6n0UUoT7bKlLjzgRYzKhCYmNpRhEBJRvZtJPb8xd2ra_XUb9uwRTVsAfwXdhW0bXEqFTrlrUC65Yw2fxNsVtiMslABjSeLzoWv8UNsV_SIVMS9hIwp5gTUKDe3CBI0kX0_gClmLD3ZwvFl4BGH3z9V7h2bvJMScDQawFPMashzpiQ-4lL6B_NlUf6VKH8RVZ0FBfAWN5Pel0MBk6p_t-JhqmaA9cUZbwQLOCczIFEygAj8RgKARMoBtXat9fh3RQHZyn9jt9KfAAsaxPdVCSyN5luy0n82T8cpNW5Soj4xT69GVIhYsHzNVk2N-MeEz8jNiAIhlzWU71ufIdAL5hJkMObj15uXoRX6VxgFRJgAs787w1PGuh3vnUIF0iB34Fow==",
+      "imageUrl": "https://t1a.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/e422/332ced2f242cd9e78bf55b5be37ce830fa9a58775178275db961b4042f73.png",
       "verdict": "개수 대비 가격이 비싸고 매일 쓰면 부담이 크다는 점은 감안해야 하지만, 풀을 바르고 말리는 과정 없이 가닥을 톡톡 붙이기만 하면 되는 노글루 방식이 속눈썹 초보의 가장 큰 불편을 눈에 띄게 줄여준다. 2026 올리브영 어워즈 미용소품 부문 1위를 한 제품이라 반응 근거도 확실하다",
       "badge": "🏆 2026 올리브영 어워즈 미용소품 1위",
       "badgeType": "pick",
@@ -100,7 +100,7 @@
       "checkpoints": [
         "쿠팡 리스팅이 코링코 톡톡하라 노글루 속눈썹 라이트인지 확인",
         "원하는 디자인(퓨어·체리콕·뮤즈 등) 옵션인지 결제 전 확인",
-        "트위저가 있는지 확인(없으면 별도 구매가 편함)",
+        "트위저는 구성에 포함되지 않으니 있는지 확인(없으면 별도 구매가 편함)",
         "눈이 예민하면 장시간 착용 전 짧게 테스트",
         "구매 전 가격 재확인(쿠팡가 실시간 변동, 기획 구성별 차이 큼)"
       ],
@@ -2507,7 +2507,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306168962&vendorItemId=96221501960&traceid=V0-153-8be79b93f8b62883&requestid=20261231165804812298505608&token=31850C%7CMIXED&pt=0&slot=8",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306168962&vendorItemId=96221501960&traceid=V0-153-8be79b93f8b62883&requestid=20261231171324280204050383&token=31850C%7CMIXED&pt=0&slot=8",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/KKniqV",
@@ -2530,7 +2530,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-31 16:58",
+      "priceCheckedAt": "2026-12-31 17:13",
       "coupangLocked": false
     },
     {
