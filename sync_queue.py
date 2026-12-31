@@ -171,6 +171,14 @@ def run():
             slug = f"{slug}-{pid.lower()}"
 
         cat = (draft.get("category") or item.get("category") or "it").strip().lower()
+        cat_alias = {
+            "beauty": "living", "뷰티": "living", "화장품": "living", "미용": "living",
+            "스킨케어": "living", "헤어": "living", "헤어케어": "living", "리빙": "living",
+            "생활": "living", "패션": "living", "잡화": "living",
+            "식품": "food", "음식": "food", "음료": "food", "간식": "food", "푸드": "food",
+            "가전": "it", "디지털": "it", "it/가전": "it", "it·가전": "it",
+        }
+        cat = cat_alias.get(cat, cat)
         if cat not in valid_cats:
             cat = "it"
         kw = (draft.get("coupangKeyword") or f"{brand} {model}").strip()
