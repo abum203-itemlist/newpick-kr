@@ -6,7 +6,7 @@
     "baseUrl": "https://sinsangkok.pages.dev",
     "contactEmail": "",
     "ftcNotice": "신상콕의 편집 기준은 판매처와 무관하며, 페이지 내 제휴 링크(쿠팡 파트너스·네이버 쇼핑커넥트·링크프라이스 등)를 통해 구매가 이루어질 경우 소정의 수수료를 제공받을 수 있습니다.",
-    "lastPriceSync": "2026-12-31 16:35"
+    "lastPriceSync": "2026-12-31 16:57"
   },
   "categories": [
     {
@@ -132,7 +132,15 @@
       "links": {
         "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9486856869&itemId=26892260644&vendorItemId=93861745345&traceid=V0-153-c6b50db6b95998e7&requestid=20261231162912840056334816&token=31850C%7CMIXED&pt=0&slot=2",
         "naver": "",
-        "official": ""
+        "official": "",
+        "linkprice": "https://lpweb.kr/click.php?m=wconcept&a=A100710978&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.wconcept.co.kr%2FProduct%2F309056951",
+        "linkpriceLabel": "더블유컨셉코리아",
+        "linkpricePrice": "16,000원",
+        "linkpricePriceDate": "12.31",
+        "adpick": "https://bitl.bz/hNKXTd",
+        "adpickLabel": "11번가",
+        "adpickPrice": "19,830원",
+        "adpickPriceDate": "12.31"
       },
       "sources": [
         {
@@ -2499,7 +2507,7 @@
         ]
       ],
       "links": {
-        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306168962&vendorItemId=96221501960&traceid=V0-153-8be79b93f8b62883&requestid=20261231163539139298500609&token=31850C%7CMIXED&pt=0&slot=8",
+        "coupang": "https://link.coupang.com/re/AFFSDP?lptag=AF1137243&pageKey=9778472837&itemId=29306168962&vendorItemId=96221501960&traceid=V0-153-8be79b93f8b62883&requestid=20261231165804812298505608&token=31850C%7CMIXED&pt=0&slot=8",
         "naver": "",
         "official": "",
         "adpick": "https://bitl.bz/KKniqV",
@@ -2522,7 +2530,7 @@
         }
       ],
       "imageLocked": true,
-      "priceCheckedAt": "2026-12-31 16:35",
+      "priceCheckedAt": "2026-12-31 16:58",
       "coupangLocked": false
     },
     {
