@@ -24,6 +24,32 @@ def make_slug(brand, model, fallback_id):
     return fallback_id.lower()
 
 
+VALID_CATS = {"it", "living", "food", "global"}
+CAT_ALIAS = {
+    "beauty": "living", "뷰티": "living", "화장품": "living", "미용": "living",
+    "스킨케어": "living", "헤어": "living", "헤어케어": "living", "리빙": "living",
+    "생활": "living", "패션": "living", "잡화": "living",
+    "식품": "food", "음식": "food", "음료": "food", "간식": "food", "푸드": "food",
+    "가전": "it", "디지털": "it", "it/가전": "it", "it·가전": "it",
+}
+
+
+def normalize_category(raw_cat):
+    cat = str(raw_cat or "it").strip().lower()
+    cat = CAT_ALIAS.get(cat, cat)
+    return cat if cat in VALID_CATS else "it"
+
+
+def format_krw(raw_val):
+    s = str(raw_val or "").strip()
+    if not s:
+        return ""
+    ds = re.sub(r"[^\d]", "", s)
+    if s.replace(",", "").replace(" ", "").replace("원", "").isdigit() and ds:
+        return f"{int(ds):,}원"
+    return s
+
+
 def norm_key(s):
     t = str(s or "").lower()
     t = re.sub(r"\d+(?:\.\d+)?\s*(?:kg|g|ml|l|개입|입|매|포|팩|ea|p|box|박스|세대)", "", t)
@@ -120,12 +146,27 @@ def run():
         except Exception:
             draft = {}
         model = (draft.get("modelName") or item.get("modelName") or "").strip()
-        if item.get("status") == "수정반영" and norm_key(model) in existing_models:
-            target = next((p for p in products if norm_key(p.get("modelName")) == norm_key(model)), None)
+        target = None
+        if item.get("status") == "수정반영":
+            pid_hint = str(draft.get("productId") or item.get("productId") or "").strip().upper()
+            if pid_hint:
+                target = next((p for p in products if str(p.get("id") or "").upper() == pid_hint), None)
+            if not target and model:
+                target = next((p for p in products if norm_key(p.get("modelName")) == norm_key(model)), None)
+            if not target and (draft.get("title") or item.get("title")):
+                tk = norm_key(draft.get("title") or item.get("title"))
+                target = next((p for p in products if norm_key(p.get("title")) == tk), None)
             if target:
-                for k in ("title", "msrp", "coupangPrice", "imageUrl", "verdict", "cautionHook", "recommendedFor", "notRecommendedFor", "badge", "badgeType", "specs", "buyerPros", "buyerCons", "checkpoints", "alternatives", "faqs", "tags", "coupangKeyword"):
+                for k in ("title", "imageUrl", "verdict", "cautionHook", "recommendedFor", "notRecommendedFor", "badge", "badgeType", "specs", "buyerPros", "buyerCons", "checkpoints", "alternatives", "faqs", "tags", "coupangKeyword"):
                     if draft.get(k):
                         target[k] = draft[k]
+                if draft.get("msrp"):
+                    target["msrp"] = format_krw(draft["msrp"])
+                if draft.get("coupangPrice"):
+                    target["coupangPrice"] = format_krw(draft["coupangPrice"])
+                raw_upd_cat = draft.get("category") or item.get("category")
+                if raw_upd_cat:
+                    target["category"] = normalize_category(raw_upd_cat)
                 if draft.get("verdict"):
                     target["mediaSummary"] = draft["verdict"]
                 if draft.get("imageUrl"):
@@ -143,7 +184,7 @@ def run():
                 target["updatedAt"] = today
                 added += 1
                 mark_published(item.get("id"))
-                print(f"[UPDATE] {item.get('id')} -> {target.get('id')} ({target.get('title')})")
+                print(f"[UPDATE] {item.get('id')} -> {target.get('id')} ({target.get('title')}) cat={target.get('category')} msrp={target.get('msrp')}")
                 continue
         title = (draft.get("title") or item.get("title") or "").strip()
         brand = (draft.get("brand") or item.get("brand") or "").strip()
@@ -153,9 +194,7 @@ def run():
         if not model or not title or len(verdict) < 15 or len(pros) < 2 or len(cons) < 2:
             print(f"[SKIP-INCOMPLETE] {item.get('id')}: missing verdict/pros/cons")
             continue
-        raw_msrp = (draft.get("msrp") or item.get("msrp") or "").strip()
-        if raw_msrp.isdigit():
-            raw_msrp = f"{int(raw_msrp):,}원"
+        raw_msrp = format_krw(draft.get("msrp") or item.get("msrp") or "")
         if norm_key(model) in existing_models:
             print(f"[DUP] {item.get('id')} ({model}): already in products.json")
             try:
@@ -170,17 +209,7 @@ def run():
         if slug in existing_slugs:
             slug = f"{slug}-{pid.lower()}"
 
-        cat = (draft.get("category") or item.get("category") or "it").strip().lower()
-        cat_alias = {
-            "beauty": "living", "뷰티": "living", "화장품": "living", "미용": "living",
-            "스킨케어": "living", "헤어": "living", "헤어케어": "living", "리빙": "living",
-            "생활": "living", "패션": "living", "잡화": "living",
-            "식품": "food", "음식": "food", "음료": "food", "간식": "food", "푸드": "food",
-            "가전": "it", "디지털": "it", "it/가전": "it", "it·가전": "it",
-        }
-        cat = cat_alias.get(cat, cat)
-        if cat not in valid_cats:
-            cat = "it"
+        cat = normalize_category(draft.get("category") or item.get("category") or "it")
         kw = (draft.get("coupangKeyword") or f"{brand} {model}").strip()
         naver_q = urllib.parse.quote_plus(kw)
 
